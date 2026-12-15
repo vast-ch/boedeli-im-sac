@@ -1,0 +1,4475 @@
+{
+ "scrapedAt": "2026-12-15T22:46:20.077Z",
+ "events": [
+  {
+   "id": "939",
+   "sacId": 939,
+   "title": "Altjahrshöck",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "startTime": "19:00",
+   "dateText": "Mo 28. Dezember 2026 19:00 Uhr",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Grizzlys",
+    "emails": [],
+    "phones": []
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "meetingPoint": "Futura, Kirchgemeindehaus Unterseen",
+   "description": "gemütlicher Jahresausklang bei Züpfe und Hobelkäse.\n\nAlle sind willkommen, keine Anmeldung notwendig."
+  },
+  {
+   "id": "2026-12-31-jeudistensilvester",
+   "title": "Jeudisten-Silvester",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "dateText": "Do 31. Dezember 2026",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Jost Beatrice",
+    "emails": [
+     "gebejost@bluewin.ch"
+    ],
+    "phones": [
+     "033 676 31 23"
+    ]
+   },
+   "meetingPoint": "wird noch bekannt gegeben",
+   "cost": "Kosten fürs Essen und Getränke werden noch bekannt gegeben\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Wie bereits im vergangenen Jahr werden wir wieder im kleinen Kreis (max 12 Pers.) gemeinsam den Jahreswechsel bei uns zu Hause zelebrieren. Mit feinem Essen, Plaudern und Lotto spielen.",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpBy": "2026-11-30",
+   "signUpTo": "Jost Beatrice, beatrice.jost47@bluewin.ch oder +41 79 648 23 36 oder +41 33 676 31 32",
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "944",
+   "sacId": 944,
+   "title": "SAC Silvester",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "dateText": "Do 31. Dezember - Fr. 1. Januar 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Dick Martin",
+    "emails": [
+     "mardick@gmx.ch"
+    ],
+    "phones": [
+     "+41 78 753 66 64"
+    ]
+   },
+   "published": true,
+   "full": true,
+   "waitlist": true,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/944/Ausschreibung%20Silvester%20Wintr%C3%B6sch%202026.pdf"
+  },
+  {
+   "id": "1414",
+   "sacId": 1414,
+   "title": "Bouldertraining Grizzlis – 16 bis 18 Uhr",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "startTime": "16:00",
+   "dateText": "Mi 6. Januar 2027 16:00 Uhr",
+   "grade": "Für alle",
+   "activities": [
+    "bouldering"
+   ],
+   "groups": [
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Hosner Felix",
+    "emails": [
+     "datenschutz@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 31 782 12 01",
+     "+41 79 285 35 01"
+    ]
+   },
+   "meetingPoint": "ORBIT INTERLAKEN – Wilderswil",
+   "description": "Im Mittelpunkt stehen die Grundlagen für sicheres, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge und Bewegungsabläufe mitgeben, mit denen du deine persönlichen Kletterfähigkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll nicht nur während des Trainings funktionieren: Du sollst die Übungen und Techniken anschliessend auch beim selbständigen Bouldern und Klettern anwenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "ausschreibungen",
+    "grizzlis"
+   ]
+  },
+  {
+   "id": "1415",
+   "sacId": 1415,
+   "title": "Bouldertraining Grizzlis – 18 bis 20 Uhr",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "startTime": "18:00",
+   "dateText": "Mi 6. Januar 2027 18:00 Uhr",
+   "grade": "Für alle",
+   "activities": [
+    "bouldering"
+   ],
+   "groups": [
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Hosner Felix",
+    "emails": [
+     "datenschutz@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 31 782 12 01",
+     "+41 79 285 35 01"
+    ]
+   },
+   "meetingPoint": "ORBIT INTERLAKEN – Wilderswil",
+   "description": "Im Mittelpunkt stehen die Grundlagen für sicheres, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge und Bewegungsabläufe mitgeben, mit denen du deine persönlichen Kletterfähigkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll nicht nur während des Trainings funktionieren: Du sollst die Übungen und Techniken anschliessend auch beim selbständigen Bouldern und Klettern anwenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "ausschreibungen",
+    "grizzlis"
+   ]
+  },
+  {
+   "id": "2027-01-07-winterwanderungoderschneeschuhtour",
+   "title": "Winterwanderung oder Schneeschuhtour",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "dateText": "Do 7. Januar 2027",
+   "activities": [
+    "snowshoe",
+    "hiking"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Hinz Ursula",
+    "emails": [
+     "Ursula.hinz@gmail.com"
+    ],
+    "phones": [
+     "+41 77 423 22 44",
+     "021 691 69 67"
+    ]
+   },
+   "description": "Details folgen, je nach den Verhältnissen.",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "1204",
+   "sacId": 1204,
+   "title": "meet&greet",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "dateText": "Fr 8. Januar 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Fedrigo Andrea",
+    "emails": [
+     "andrea.fedrigo1@gmail.com"
+    ],
+    "phones": [
+     "+41 79 915 02 48"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "meetingPoint": "vakant",
+   "cost": "Getränk und Mahlzeiten\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Möchtest du\n\n- einen gemütlichen Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsam mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir treffen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge Interlaken Ost)"
+  },
+  {
+   "id": "1291",
+   "sacId": 1291,
+   "title": "Einsteigerskitour wos am besten ist",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "dateText": "Sa 9. Januar 2027",
+   "grade": "S/WS",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Theiler Tobias",
+    "emails": [
+     "tobias.theiler@gmx.de"
+    ],
+    "phones": [
+     "+41 77 257 52 66"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "cost": "Spesen und Fahrtkosten.\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Leichte Skitour, um mit Selbstbewusstsein wieder in die Saison zu starten. Wir wiederholen die Basics, gehen auf individuelle Themen ein und erreichen hoffentlich auch ein L-/WS-Tourenziel – dort, wo die Bedingungen am besten sind (rund um Interlaken, Haslital oder Diemtigtal)."
+  },
+  {
+   "id": "1013",
+   "sacId": 1013,
+   "title": "Eisklettern (mit JO)",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "dateText": "So 10. Januar 2027",
+   "grade": "EK*/WS",
+   "activities": [
+    "ice",
+    "climbing"
+   ],
+   "groups": [
+    "sektion",
+    "jo"
+   ],
+   "leader": {
+    "name": "Grossniklaus Kaspar",
+    "emails": [
+     "kaspar.grossniklaus@bluewin.ch"
+    ],
+    "phones": [
+     "+41 76 321 25 11",
+     "+41 33 841 10 86"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ]
+  },
+  {
+   "id": "1014",
+   "sacId": 1014,
+   "title": "Schneeschuhtour wo's am Schönsten ist",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "dateText": "So 10. Januar 2027",
+   "grade": "SS/max. WT3",
+   "activities": [
+    "snowshoe"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Balmer Monika",
+    "emails": [
+     "monika.balmer@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 423 81 62"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "cost": "Reisespesen (ÖV oder PW)\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Abendberg im Diemtigtal",
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1014/20270110%20Abendberg.pdf"
+  },
+  {
+   "id": "1280",
+   "sacId": 1280,
+   "title": "Jassmorgen",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "startTime": "09:30",
+   "dateText": "Di 12. Januar 2027 9:30 Uhr",
+   "activities": [
+    "cards"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 33 822 78 45",
+     "+41 78 828 15 29"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "description": "Immer am 2. Dienstag des Monats treffen wir uns zum Jassen. Alle sind herzlich willkommen."
+  },
+  {
+   "id": "2027-01-14-vondervorsassüberdenchüemattentrailnachwaldegg",
+   "title": "Von der Vorsass über den Chüemattentrail nach Waldegg",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "dateText": "Do 14. Januar 2027",
+   "activities": [],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Leuenberger Max",
+    "emails": [
+     "leuenberger@quicknet.ch"
+    ],
+    "phones": [
+     "+41 79 464 43 73"
+    ]
+   },
+   "description": "Schneeschuhtour bei Beatenberg.\n\nDistanz 11 km, 460 m Aufstieg, 820 m Abstieg, Dauer ca 5.5 Stunden ohne die Pausen.",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "1244",
+   "sacId": 1244,
+   "title": "Ski Weekend - Magic Pass Time im Val d'Anniviers",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "dateText": "Fr 15. - So. 17. Januar 2027",
+   "grade": "Einfach",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Jung Jacqueline",
+    "emails": [
+     "jackyholleman@outlook.de"
+    ],
+    "phones": [
+     "+41 79 480 24 21"
+    ]
+   },
+   "published": true,
+   "full": true,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "meetingPoint": "St.Luc / Val d'Anniviers",
+   "cost": "Übernachtung im Mehrbettzimmer inkl. Halbpension ca. CHF 200 pro Person (ohne Tourenleiterspesen und weitere Ausgaben vor Ort). Diese Skigebiete sind im Magic Pass inbegriffen. Wer keinen Magic Pass besitzt, kann vor Ort Tageskarten lösen.\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Gemeinsam geniessen wir die wunderschönen Skipisten in St.Luc, Chandolin, Grimentz und Zinal. Zwei Übernachtungen in der Cabane Illhorn SAC-CAS, welche sich direkt auf der Skipiste am Fusse des Illhorns befindet.",
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1244/Ski-Weekend_Val_dAnniviers_15-17_01_2027.pdf"
+  },
+  {
+   "id": "2027-01-21-schneeschuhtourchänelegg",
+   "title": "Schneeschuhtour Chänelegg",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "dateText": "Do 21. Januar 2027",
+   "grade": "T 2",
+   "activities": [
+    "hiking",
+    "snowshoe"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Jost Beatrice",
+    "emails": [
+     "beatrice.jost47@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 676 31 32",
+     "+41 79 648 23 36"
+    ]
+   },
+   "meetingPoint": "wird noch bekanntgegeben",
+   "cost": "Reise- und Einkehrkosten\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Rundtour. Ab Mürren via Mittelberg zur Chänelegg und Abstieg nach Mürren. ca 4 km, auf und ab: 240 m ca. 2,5 Std.",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpBy": "2027-01-19",
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "1330",
+   "sacId": 1330,
+   "title": "Tour planen mit der Plattform Skitouren-Guru",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "dateText": "Fr 22. Januar 2027",
+   "grade": "Ausbildung",
+   "activities": [
+    "course",
+    "ski"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "jo"
+   ],
+   "leader": {
+    "name": "Eymann Claudia",
+    "emails": [
+     "claudia.eymann@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 33 822 68 45",
+     "+41 76 422 68 45"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "meetingPoint": "Futura (Kirchgemeindehaus Unterseen), Beginn 18.30h",
+   "cost": "Für aktive TourenleiterInnen gratis.\n\nSektions-Mitglieder Fr. 10.-\n\nJO: Fr. 5.-\n\nNicht Sektionsmitglieder Fr. 30.-\ndie Kosten sind inklusiv Spesen der Tourenleitung.",
+   "description": "Der Entwlickler und Betreiber Günter Schmudlach stellt das Projekt vor. - Was bietet die Plattform?\n\n- Wie nutzt man sie?\n\n- Wie funktioniert Skitourenguru?\n\n- Worin liegen Chancen und Risiken der Plattform?",
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1330/2025_Skitourenguru_Workshop.pdf"
+  },
+  {
+   "id": "1012",
+   "sacId": 1012,
+   "title": "Skitour im Haslital",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "dateText": "Sa 23. Januar 2027",
+   "grade": "S/WS",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Ruef Hugo",
+    "emails": [
+     "ruef.schluep@bluewin.ch"
+    ],
+    "phones": [
+     "+41 79 589 59 57"
+    ]
+   },
+   "published": true,
+   "full": true,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "description": "Wir wollen den Giebel 2036 besteigen (Eckberg an der Grenze vom Haslital zur Zentralschweiz). Die Aufstiegsroute hängt von den aktuellen Schnee- und Lawinenverhältnissen ab. Dies kann erst kurzfristig entschieden werden.",
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1012/Haslital.pdf"
+  },
+  {
+   "id": "999",
+   "sacId": 999,
+   "title": "Ausbildungstag Winter",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "dateText": "So 24. Januar 2027",
+   "grade": "Ausbildung*",
+   "activities": [
+    "course"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "jo"
+   ],
+   "leader": {
+    "name": "Schoch Monika",
+    "emails": [
+     "monika.schoch@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 822 39 93",
+     "+41 79 756 02 81"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [
+    "ich kann fahren",
+    "Niveau",
+    "Schneesportgerät"
+   ],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/999/24_01_2027_Winterausbildung_2027.pdf"
+  },
+  {
+   "id": "1261",
+   "sacId": 1261,
+   "title": "Skitour Troneggrat",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "dateText": "Mi 27. Januar 2027",
+   "grade": "S/WS+",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Dick Martin",
+    "emails": [
+     "mardick@gmx.ch"
+    ],
+    "phones": [
+     "+41 78 753 66 64"
+    ]
+   },
+   "published": true,
+   "full": true,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1261/Skitour%20Troneggrat%2027.Januar%202027.pdf"
+  },
+  {
+   "id": "2027-01-28-winterwanderungoderschneeschuhtour",
+   "title": "Winterwanderung oder Schneeschuhtour",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "dateText": "Do 28. Januar 2027",
+   "activities": [
+    "snowshoe",
+    "hiking"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Wenger Ruth",
+    "emails": [
+     "sissa@quicknet.ch"
+    ],
+    "phones": [
+     "+41 33 821 18 50",
+     "+41 79 252 94 55"
+    ]
+   },
+   "description": "Details folgen, je nach den Verhältnissen",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "938",
+   "sacId": 938,
+   "title": "154. Hauptversammlung",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "startTime": "17:00",
+   "dateText": "Sa 30. Januar 2027 17:00 Uhr",
+   "activities": [
+    "social",
+    "meeting"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "jo"
+   ],
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [
+    "Menu 1: Szegediner Gulasch mit Schweinefleisch",
+    "Menu 2: Gemüsecurry",
+    "Allergien/Unverträglichkeiten"
+   ],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "meetingPoint": "Kirchgemeindehaus Matten",
+   "description": "Für die HV ohne Nachtessen braucht es keine Anmeldung."
+  },
+  {
+   "id": "2027-02-03-bouldertraininggrizzlis16bis18uhr",
+   "title": "Bouldertraining Grizzlis – 16 bis 18 Uhr",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "startTime": "16:00",
+   "dateText": "Mi 3. Februar 2027 16:00 Uhr",
+   "grade": "Für alle",
+   "activities": [
+    "bouldering"
+   ],
+   "groups": [
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Hosner Felix",
+    "emails": [
+     "datenschutz@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 31 782 12 01",
+     "+41 79 285 35 01"
+    ]
+   },
+   "meetingPoint": "ORBIT INTERLAKEN – Wilderswil",
+   "description": "Im Mittelpunkt stehen die Grundlagen für sicheres, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge und Bewegungsabläufe mitgeben, mit denen du deine persönlichen Kletterfähigkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll nicht nur während des Trainings funktionieren: Du sollst die Übungen und Techniken anschliessend auch beim selbständigen Bouldern und Klettern anwenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "grizzlis"
+   ]
+  },
+  {
+   "id": "2027-02-03-bouldertraininggrizzlis18bis20uhr",
+   "title": "Bouldertraining Grizzlis – 18 bis 20 Uhr",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "startTime": "18:00",
+   "dateText": "Mi 3. Februar 2027 18:00 Uhr",
+   "grade": "Für alle",
+   "activities": [
+    "bouldering"
+   ],
+   "groups": [
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Hosner Felix",
+    "emails": [
+     "datenschutz@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 31 782 12 01",
+     "+41 79 285 35 01"
+    ]
+   },
+   "meetingPoint": "ORBIT INTERLAKEN – Wilderswil",
+   "description": "Im Mittelpunkt stehen die Grundlagen für sicheres, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge und Bewegungsabläufe mitgeben, mit denen du deine persönlichen Kletterfähigkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll nicht nur während des Trainings funktionieren: Du sollst die Übungen und Techniken anschliessend auch beim selbständigen Bouldern und Klettern anwenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "grizzlis"
+   ]
+  },
+  {
+   "id": "1230",
+   "sacId": 1230,
+   "title": "Freetouring",
+   "start": "2027-02-04",
+   "end": "2027-02-07",
+   "dateText": "Do 4. - So. 7. Februar 2027",
+   "grade": "S/WS*",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Nyffeler Christian",
+    "emails": [
+     "ch_nyffeler@me.com"
+    ],
+    "phones": [
+     "+41 79 573 80 56"
+    ]
+   },
+   "published": true,
+   "full": true,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1230/Freetouring_04_02-07_02_2027.pdf"
+  },
+  {
+   "id": "1409",
+   "sacId": 1409,
+   "title": "Schneeschuhtour Mariannenhubel",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "dateText": "Do 4. Februar 2027",
+   "grade": "max. WT3",
+   "activities": [
+    "snowshoe"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Balmer Monika",
+    "emails": [
+     "monika.balmer@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 423 81 62"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "cost": "Reisespesen ÖV\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1409/20270204%20Mariannenhubel.pdf"
+  },
+  {
+   "id": "2027-02-05-meetgreet",
+   "title": "meet&greet",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "dateText": "Fr 5. Februar 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Fedrigo Andrea",
+    "emails": [
+     "andrea.fedrigo1@gmail.com"
+    ],
+    "phones": [
+     "+41 79 915 02 48"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "vakant",
+   "cost": "Getränk und Mahlzeit\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Möchtest du\n\n- einen gemütlichen Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsam mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir treffen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge Interlaken Ost)"
+  },
+  {
+   "id": "1197",
+   "sacId": 1197,
+   "title": "Steinige Matte (Hohgant)",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "dateText": "Sa 6. - So. 7. Februar 2027",
+   "grade": "SS/max.WT3",
+   "activities": [
+    "snowshoe"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Teuscher-Streit Ruth",
+    "emails": [
+     "rteuscherstreit@hotmail.com"
+    ],
+    "phones": [
+     "+41 33 853 32 57",
+     "+41 79 285 73 56"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "meetingPoint": "Interlaken West, Bahnhof",
+   "cost": "Kosten für Billet und Übernachtung Wintröschhütte (freiwillig)\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "von der Lombachalp aus zur Wintröschhütte und am Sonntag, 7. Februar auf die Steinige Matte (Mittelgipfel des Hohgant) und je nach Schneeverhältnissen Abstieg bis Habkern oder wieder auf die Lombachalp zurück.\n\nEs ist auch möglich am Sonntag Morgen dazuzustossen.",
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1197/Schneeschuhtour_Steinige%20Matte_06-07_02_2027.pdf"
+  },
+  {
+   "id": "1223",
+   "sacId": 1223,
+   "title": "Skitour Adelboden",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "dateText": "So 7. Februar 2027",
+   "grade": "S/WS+",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Schoch Monika",
+    "emails": [
+     "monika.schoch@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 822 39 93",
+     "+41 79 756 02 81"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1223/Skitour_Adelboden_07_02_2027.pdf"
+  },
+  {
+   "id": "2027-02-09-jassmorgen",
+   "title": "Jassmorgen",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "startTime": "09:30",
+   "dateText": "Di 9. Februar 2027 9:30 Uhr",
+   "activities": [
+    "cards"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 78 828 15 29",
+     "+41 33 822 78 45"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Immer am 2. Dienstag des Monats treffen wir uns zum Jassen. Alle sind herzlich willkommen."
+  },
+  {
+   "id": "2027-02-11-schneeschuhtourbeigrindelwald",
+   "title": "Schneeschuhtour bei Grindelwald",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "dateText": "Do 11. Februar 2027",
+   "grade": "T 1 und T 2",
+   "activities": [
+    "hiking",
+    "snowshoe"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Jost Beatrice",
+    "emails": [
+     "beatrice.jost47@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 676 31 32",
+     "+41 79 648 23 36"
+    ]
+   },
+   "meetingPoint": "wird noch bekannt gegeben",
+   "cost": "Kosten für Reise und Einkehr\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Je nach Schneeverhältnissen machen wir den Aspentrail zur Brandegg, oder Brandegg - Holenstein",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-02-12-inklusiveskitourentagediemtigtal",
+   "title": "inklusive Skitourentage Diemtigtal",
+   "start": "2027-02-12",
+   "end": "2027-02-13",
+   "dateText": "Fr 12. - Sa. 13. Februar 2027",
+   "grade": "S/L*",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "von Känel Nicole",
+    "emails": [
+     "nicole.vonkaenel@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 824 31 37"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "Diemtigtal",
+   "cost": "Übernachtung mit Halbpension, Bergführerkosten werden zu Anteilen auf die Teilnehmenden aufgeteilt. Der SAC übernimmt zudem einen Anteil daran.\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Wir gehen am Freitag und Samstag auf kurze und einfache Touren im Diemtigtal. Es besteht die Möglichkeit, allenfalls auch erst am Freitag Abend anzureisen und Samstag mitzukommen"
+  },
+  {
+   "id": "1202",
+   "sacId": 1202,
+   "title": "Beatenberger Skisafari",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "dateText": "So 14. Februar 2027",
+   "grade": "S/WS",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Wullschleger Peter",
+    "emails": [
+     "peter@2-radler.ch"
+    ],
+    "phones": [
+     "+41 33 530 03 70",
+     "+41 79 663 62 20"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "description": "Mit Postauto und Seilbahn aufs Niederhorn. Von dort sind es nur wenige Hm auf den Burgfeldstand, wo unsere erste Abfahrt wartet. Anschliessend aufs Gemmenalphorn und je nach Verhältnissen Abfahrt nach Beatenberg Waldegg, oder Habkern.\n\n600-800Hm (je nach Variante und TN)"
+  },
+  {
+   "id": "2027-02-18-winterwanderungheiligenschwendibluemeaeschlen",
+   "title": "Winterwanderung Heiligenschwendi - Blueme - Aeschlen",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "dateText": "Do 18. Februar 2027",
+   "grade": "W/T1-T2",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Tritten Res",
+    "emails": [
+     "tritten.res@bluewin.ch"
+    ],
+    "phones": [
+     "+41 79 209 40 95"
+    ]
+   },
+   "description": "Von der Heiligenschwendi wandern wir zur Blueme und dann hinab nach Aeschlen.\n\nDetails folgen im Chat.",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-02-20-vollmondtourmitfonduebussalpsteintor",
+   "title": "Vollmondtour mit Fondue Bussalp / Steintor",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "dateText": "Sa 20. Februar 2027",
+   "grade": "S/WS+",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Dick Martin",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "1255",
+   "sacId": 1255,
+   "title": "Winterklettern",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "dateText": "So 21. Februar 2027",
+   "grade": "K/ab 5a",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Wäny Martin",
+    "emails": [
+     "martin@waeny.com"
+    ],
+    "phones": [
+     "0795596813"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "meetingPoint": "Martigny, Sion, Brig, oder ähnlich.",
+   "cost": "Anreise per ÖV, anteil Mobility Auto, je nach Gebiet.\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Entsprechend der Tradition, nutzen wir die ausgeprägte Schneemangellage im Februar zur Klettersaison Eröffnung an warmem sonnigen Fels. Voraussichtlich werden wir an den Sonnenverwöhnten Walliser Südhängen fündig werden. Das genaue Gebiet wählen wir aus, je nach Teilnehmern und Wetter. Anreise per ÖV und Mobility. Treffpunkt Martigny, Sion oder Brig. Schwierigkeit je nach Teilnehmer."
+  },
+  {
+   "id": "2027-02-24-schwalmere",
+   "title": "Schwalmere",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "dateText": "Mi 24. Februar 2027",
+   "grade": "S/ZS",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Werner Rolf",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-02-25-leiterhorntrailbeiwengen",
+   "title": "Leiterhorntrail bei Wengen",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "dateText": "Do 25. Februar 2027",
+   "activities": [],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Leuenberger Silvia",
+    "emails": [
+     "silvleuenberger.58@gmail.com"
+    ],
+    "phones": []
+   },
+   "description": "Von Wengen gehts über 5 km Distanz zum Leiterhorn und zurück.\n\nAuf- und Abstieg 260 m. Dauer ca 3 Stunden ohne die Pausen.",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "1278",
+   "sacId": 1278,
+   "title": "Schneeschuhtour Axalphorn",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "dateText": "Sa 27. Februar 2027",
+   "grade": "SS/WT2",
+   "activities": [
+    "snowshoe"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Balmer Monika",
+    "emails": [
+     "monika.balmer@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 423 81 62"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "cost": "Reisespesen PW, Kosten Sesselbahn\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1278/20270227%20Axalphorn.pdf"
+  },
+  {
+   "id": "1262",
+   "sacId": 1262,
+   "title": "Wildgärst von Schwarzwaldalp",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "dateText": "Sa 27. Februar 2027",
+   "grade": "S/WS",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Theiler Tobias",
+    "emails": [
+     "tobias.theiler@gmx.de"
+    ],
+    "phones": [
+     "+41 77 257 52 66"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "meetingPoint": "Interlaken Ost",
+   "cost": "Anfahrt\ndie Kosten sind inklusiv Spesen der Tourenleitung.",
+   "description": "Hauptziel Wildgärst, Abfahrt durch das Wischbääch und zurück zur Schwarzwaldalp."
+  },
+  {
+   "id": "1222",
+   "sacId": 1222,
+   "title": "Skitourenwoche Langtaufer (Vinschgau, It)",
+   "start": "2027-02-28",
+   "end": "2027-03-05",
+   "dateText": "So 28. Februar - Fr. 5. März 2027",
+   "grade": "S/ZS*",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Ruef Hugo",
+    "emails": [
+     "ruef.schluep@bluewin.ch"
+    ],
+    "phones": [
+     "+41 79 589 59 57"
+    ]
+   },
+   "published": true,
+   "full": true,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "description": "Unsere Woche verbringen wir mitten im Skitouren-Eldorado im schneesicheren Langtaufertal. Seine unzähligen 3.000er rund um die Weisskugel bieten uns viele Tourenmöglichkeiten. Übernachten werden wir in der Mountain Lodge in Melag.",
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1222/Skitourenwoche_28_02-05_03_2027.pdf"
+  },
+  {
+   "id": "2027-03-03-schneeschuhwandernimurnerlandzweitägig34märz27",
+   "title": "Schneeschuhwandern im Urnerland (zweitägig) 3./4. März 27",
+   "start": "2027-03-03",
+   "end": "2027-03-04",
+   "dateText": "Mi 3. - Do. 4. März 2027",
+   "grade": "T 1 und T 2",
+   "activities": [
+    "hiking",
+    "snowshoe"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Jost Beatrice",
+    "emails": [
+     "beatrice.jost47@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 676 31 32",
+     "+41 79 648 23 36"
+    ]
+   },
+   "meetingPoint": "wird noch bekannt gegeben",
+   "cost": "wird noch bekannt gegeben\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Am 1. Tag Schneeschuhtour am Arnisee mit Übernachten im Alpenblick (Arni). Am 2. Tag Fahrt nach Schattdorf und mit Bahn zum Haldi. Dort machen wir den ausgeschilderten Schneeschuhtrail. Nähere Angaben und Übernachtungskosten folgen später",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-03-03-bouldertraininggrizzlis16bis18uhr",
+   "title": "Bouldertraining Grizzlis – 16 bis 18 Uhr",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "startTime": "16:00",
+   "dateText": "Mi 3. März 2027 16:00 Uhr",
+   "grade": "Für alle",
+   "activities": [
+    "bouldering"
+   ],
+   "groups": [
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Hosner Felix",
+    "emails": [
+     "datenschutz@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 31 782 12 01",
+     "+41 79 285 35 01"
+    ]
+   },
+   "meetingPoint": "ORBIT INTERLAKEN – Wilderswil",
+   "description": "Im Mittelpunkt stehen die Grundlagen für sicheres, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge und Bewegungsabläufe mitgeben, mit denen du deine persönlichen Kletterfähigkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll nicht nur während des Trainings funktionieren: Du sollst die Übungen und Techniken anschliessend auch beim selbständigen Bouldern und Klettern anwenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "grizzlis"
+   ]
+  },
+  {
+   "id": "2027-03-03-bouldertraininggrizzlis18bis20uhr",
+   "title": "Bouldertraining Grizzlis – 18 bis 20 Uhr",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "startTime": "18:00",
+   "dateText": "Mi 3. März 2027 18:00 Uhr",
+   "grade": "Für alle",
+   "activities": [
+    "bouldering"
+   ],
+   "groups": [
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Hosner Felix",
+    "emails": [
+     "datenschutz@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 31 782 12 01",
+     "+41 79 285 35 01"
+    ]
+   },
+   "meetingPoint": "ORBIT INTERLAKEN – Wilderswil",
+   "description": "Im Mittelpunkt stehen die Grundlagen für sicheres, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge und Bewegungsabläufe mitgeben, mit denen du deine persönlichen Kletterfähigkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll nicht nur während des Trainings funktionieren: Du sollst die Übungen und Techniken anschliessend auch beim selbständigen Bouldern und Klettern anwenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "grizzlis"
+   ]
+  },
+  {
+   "id": "2027-03-05-meetgreet",
+   "title": "meet&greet",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "dateText": "Fr 5. März 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Fedrigo Andrea",
+    "emails": [
+     "andrea.fedrigo1@gmail.com"
+    ],
+    "phones": [
+     "+41 79 915 02 48"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "vakant",
+   "cost": "Getränk und Mahlzeit\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Möchtest du\n\n- einen gemütlichen Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsam mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir treffen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge Interlaken Ost)"
+  },
+  {
+   "id": "1292",
+   "sacId": 1292,
+   "title": "Lauener-Rothore",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "dateText": "So 7. März 2027",
+   "grade": "S/WS+",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Schoch Monika",
+    "emails": [
+     "monika.schoch@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 822 39 93",
+     "+41 79 756 02 81"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1292/Skitour_Lauener_Rothorn_07_03_2027.pdf"
+  },
+  {
+   "id": "1228",
+   "sacId": 1228,
+   "title": "Plaisir-Tourenwoche Bivio",
+   "start": "2027-03-08",
+   "end": "2027-03-15",
+   "dateText": "Mo 8. - Mo. 15. März 2027",
+   "grade": "S/bis ZS*",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Paepke Daniela",
+    "emails": [
+     "pepgut@gmx.ch"
+    ],
+    "phones": [
+     "+41 79 778 94 74"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1228/Plaisirtourenwoche%20Bivio%2008.-15.03.2027.pdf"
+  },
+  {
+   "id": "2027-03-09-jassmorgen",
+   "title": "Jassmorgen",
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "startTime": "09:30",
+   "dateText": "Di 9. März 2027 9:30 Uhr",
+   "activities": [
+    "cards"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 78 828 15 29",
+     "+41 33 822 78 45"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Immer am 2. Dienstag des Monats treffen wir uns zum Jassen. Alle sind herzlich willkommen."
+  },
+  {
+   "id": "1224",
+   "sacId": 1224,
+   "title": "Brisen",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "dateText": "Mi 10. März 2027",
+   "grade": "S/ZS",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Schoch Monika",
+    "emails": [
+     "monika.schoch@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 822 39 93",
+     "+41 79 756 02 81"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1224/Skitour_Brisen_10_03_2027.pdf"
+  },
+  {
+   "id": "2027-03-11-vomjaunpassrundumdiebäderegg",
+   "title": "Vom Jaunpass rund um die Bäderegg",
+   "start": "2027-03-11",
+   "end": "2027-03-11",
+   "dateText": "Do 11. März 2027",
+   "activities": [],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Siegfried Lena",
+    "emails": [
+     "lsiegfried@bluewin.ch"
+    ],
+    "phones": [
+     "+41 76 559 50 72",
+     "+41 31 829 50 72"
+    ]
+   },
+   "description": "Wir gehen vom Jaunpass zum Bädermoos und rund um die Bäderegg.\n\nDistanz: 8 km, je 240 m Auf- und Abstieg. Dauer ca 3.5 Stunden ohne die Pausen.",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "1293",
+   "sacId": 1293,
+   "title": "Ausbildungs-WE Skihochtouren",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "dateText": "Sa 13. - So. 14. März 2027",
+   "grade": "S/ZS*",
+   "activities": [
+    "course",
+    "ski",
+    "alpine"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Urfer Stefan",
+    "emails": [
+     "stefan.urfer@gmx.ch"
+    ],
+    "phones": [
+     "+41 79 481 61 20"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1293/AusbildungswochenendeWi25.pdf"
+  },
+  {
+   "id": "2027-03-13-inklusiverklettertagimwallisoderindoor",
+   "title": "Inklusiver Klettertag im Wallis oder Indoor",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "dateText": "Sa 13. März 2027",
+   "grade": "K/ 4c bis 6a",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "von Känel Nicole",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-03-18-vondenaprikosenblütenzudenadonisröschen",
+   "title": "Von den Aprikosenblüten zu den Adonisröschen",
+   "start": "2027-03-18",
+   "end": "2027-03-18",
+   "dateText": "Do 18. März 2027",
+   "grade": "W/ T 1 - T 2",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Jost Beatrice",
+    "emails": [
+     "beatrice.jost47@bluewin.ch"
+    ],
+    "phones": [
+     "+41 79 648 23 36",
+     "+41 33 676 31 32"
+    ]
+   },
+   "meetingPoint": "wird noch bekanntgegeben",
+   "cost": "Reise- und Einkehrkosten\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Schöne Wanderung von Saxon durch die Aprikosenkulturen und via Adonisröschenweg nach Charrat.\n\nca 8,8 km 350 m auf- und abwärts, ca. 4,5 Std. in eher gemütlichen Tempo. Die Tour kann am Schluss abgekürzt werden.\n\nLeider ca 1/4 der Strecke auf Asphalt.",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "1219",
+   "sacId": 1219,
+   "title": "Klettern im Tessin",
+   "start": "2027-03-20",
+   "end": "2027-03-22",
+   "dateText": "Sa 20. - Mo. 22. März 2027",
+   "grade": "K/ab 5a",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 33 822 78 45",
+     "+41 78 828 15 29"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "cost": "ÖV und Hotel\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Ponte Brolla und sonnige Platten warten wieder auf uns."
+  },
+  {
+   "id": "1274",
+   "sacId": 1274,
+   "title": "Skitourenwochenende Liedernenhütte (Sektion und JO)",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "dateText": "Sa 20. - So. 21. März 2027",
+   "grade": "S/WS+",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion",
+    "jo"
+   ],
+   "leader": {
+    "name": "Ruef Hugo",
+    "emails": [
+     "ruef.schluep@bluewin.ch"
+    ],
+    "phones": [
+     "0000"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "description": "Aufstieg zur Liedernenhütte. Touren nach Verhältnissen in der Umgebung der Hütte am Samstag und am Sonntag. Für die JO ist Rahel Ruef mit dabei.",
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1274/Lidernenh%C3%BCtte_20-21_03_2027.pdf"
+  },
+  {
+   "id": "2027-03-25-winterwanderungoderschneeschuhtour",
+   "title": "Winterwanderung oder Schneeschuhtour",
+   "start": "2027-03-25",
+   "end": "2027-03-25",
+   "dateText": "Do 25. März 2027",
+   "activities": [
+    "snowshoe",
+    "hiking"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Gilgen Barbara",
+    "emails": [
+     "b.gilgen@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 823 08 44"
+    ]
+   },
+   "description": "Details folgen, je nach den Verhältnissen.",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "1226",
+   "sacId": 1226,
+   "title": "Karfreitagswanderung",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "dateText": "Fr 26. März 2027",
+   "grade": "W/ T 1 und T 2",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Jost Beatrice",
+    "emails": [
+     "beatrice.jost47@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 676 31 32",
+     "+41 79 648 23 36"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen",
+    "jeudisten"
+   ],
+   "meetingPoint": "wird noch bekannt gegeben",
+   "cost": "Einkehr- und Reisekosten\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Je nach Verhältnissen eine schöne, ca 4-stündige Wanderung im Baselbiet, im Aargauerjura oder im Wallis (Haupttal) im Bereich von T 1 – T2.",
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1226/Ausschreibung%20Karfreitagswanderung26_03_2027.pdf",
+   "signUpBy": "2027-03-22",
+   "signUpTo": "Jost Beatrice, beatrice.jost47@bluewin.ch oder +41 33 676 31 32 oder +41 79 648 23 36"
+  },
+  {
+   "id": "2027-04-02-meetgreet",
+   "title": "meet&greet",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "dateText": "Fr 2. April 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Fedrigo Andrea",
+    "emails": [
+     "andrea.fedrigo1@gmail.com"
+    ],
+    "phones": [
+     "+41 79 915 02 48"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "vakant",
+   "cost": "Getränk und Mahlzeit\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Möchtest du\n\n- einen gemütlichen Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsam mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir treffen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge Interlaken Ost)"
+  },
+  {
+   "id": "1200",
+   "sacId": 1200,
+   "title": "Kletterwoche Sperlonga",
+   "start": "2027-04-10",
+   "end": "2027-04-18",
+   "dateText": "Sa 10. - So. 18. April 2027",
+   "grade": "K/5b bis 6b",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Schoch Monika",
+    "emails": [
+     "monika.schoch@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 822 39 93",
+     "+41 79 756 02 81"
+    ]
+   },
+   "published": true,
+   "full": true,
+   "waitlist": true,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1200/10-18_03_2027_Sperlongo.pdf"
+  },
+  {
+   "id": "1231",
+   "sacId": 1231,
+   "title": "Skitourenlager Fiesch (JO und Sektion)",
+   "start": "2027-04-10",
+   "end": "2027-04-17",
+   "dateText": "Sa 10. - Sa. 17. April 2027",
+   "grade": "S/WS-S*",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion",
+    "jo"
+   ],
+   "leader": {
+    "name": "Anderegg Beat",
+    "emails": [
+     "jo@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 693 86 75"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1231/10-17_04_2027_STW%20Fiesch.pdf"
+  },
+  {
+   "id": "2027-04-13-jassmorgen",
+   "title": "Jassmorgen",
+   "start": "2027-04-13",
+   "end": "2027-04-13",
+   "startTime": "09:30",
+   "dateText": "Di 13. April 2027 9:30 Uhr",
+   "activities": [
+    "cards"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 33 822 78 45",
+     "+41 78 828 15 29"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Immer am 2. Dienstag des Monats treffen wir uns zum Jassen. Alle sind herzlich willkommen."
+  },
+  {
+   "id": "2027-04-15-wanderungimemmental",
+   "title": "Wanderung im Emmental",
+   "start": "2027-04-15",
+   "end": "2027-04-15",
+   "dateText": "Do 15. April 2027",
+   "grade": "W/ T 1 - T 2",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Jost Beatrice",
+    "emails": [
+     "beatrice.jost47@bluewin.ch"
+    ],
+    "phones": [
+     "+41 79 648 23 36",
+     "+41 33 676 31 32"
+    ]
+   },
+   "meetingPoint": "wird noch bekannt gegeben",
+   "cost": "Reise und Einkehrkosten\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Ziel wird noch bekannt gegeben, je nach Verhältnissen T 1 und T 2",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpBy": "2027-04-11",
+   "signUpTo": "Jost Beatrice, beatrice.jost47@bluewin.ch oder +41 79 648 23 36 oder +41 33 676 31 32",
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "1203",
+   "sacId": 1203,
+   "title": "Älplistock",
+   "start": "2027-04-23",
+   "end": "2027-04-23",
+   "dateText": "Fr 23. April 2027",
+   "grade": "S/WS+",
+   "activities": [
+    "ski"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Wullschleger Peter",
+    "emails": [
+     "peter@2-radler.ch"
+    ],
+    "phones": [
+     "+41 33 530 03 70",
+     "+41 79 663 62 20"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "description": "Anfahrt mit dem Auto in Richtung Räterichsbodensee beim Grimsel, soweit wie die Passtrasse geöffnet ist. 1100Hm Aufstieg zur Ostgratschulter des Älplistock. Über die weiten Hänge der Bächliplatten geht’s auf hoffentlich perfektem Sulz zurück zum Ausgangspunkt."
+  },
+  {
+   "id": "1241",
+   "sacId": 1241,
+   "title": "Klettern Jura, Grandval",
+   "start": "2027-04-26",
+   "end": "2027-04-26",
+   "dateText": "Mo 26. April 2027",
+   "grade": "K/5b bis 6a",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Wäny Lengweiler Monika",
+    "emails": [
+     "monika.waeny@lengweiler.ch"
+    ],
+    "phones": [
+     "+41 61 971 36 30",
+     "+41 79 573 97 47"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [
+    "ich kann fahren",
+    "ich bringe ein Seil mit"
+   ],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "meetingPoint": "wird noch vereinbart",
+   "cost": "Fahrkosten\ndie Kosten sind inklusiv Spesen der Tourenleitung.",
+   "description": "Mehrseillängenklassiker an der dritten Kette des Faltenjuras hoch über dem Dorf Grandval in griffigem und löchrigen Fels"
+  },
+  {
+   "id": "2027-05-01-kletterninderregionmitausbildung",
+   "title": "Klettern in der Region mit Ausbildung",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "dateText": "Sa 1. Mai 2027",
+   "grade": "K",
+   "activities": [
+    "climbing",
+    "course"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Hosner Felix",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-05-07-meetgrill",
+   "title": "meet&grill",
+   "start": "2027-05-07",
+   "end": "2027-05-07",
+   "dateText": "Fr 7. Mai 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Fedrigo Andrea",
+    "emails": [
+     "andrea.fedrigo1@gmail.com"
+    ],
+    "phones": [
+     "+41 79 915 02 48"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "vakant",
+   "cost": "Getränk, Grillgut und Unkosten Platz\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Möchtest du\n\n- einen gemütlichen Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsam mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&grill. Wir treffen uns beim Grillplatz ab 18.30 Uhr."
+  },
+  {
+   "id": "2027-05-11-jassmorgen",
+   "title": "Jassmorgen",
+   "start": "2027-05-11",
+   "end": "2027-05-11",
+   "startTime": "09:30",
+   "dateText": "Di 11. Mai 2027 9:30 Uhr",
+   "activities": [
+    "cards"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 33 822 78 45",
+     "+41 78 828 15 29"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Immer am 2. Dienstag des Monats treffen wir uns zum Jassen. Alle sind herzlich willkommen."
+  },
+  {
+   "id": "1294",
+   "sacId": 1294,
+   "title": "Skihochtour Pfingsten mit JO",
+   "start": "2027-05-14",
+   "end": "2027-05-17",
+   "dateText": "Fr 14. - Mo. 17. Mai 2027",
+   "grade": "S/ZS*",
+   "activities": [
+    "ski",
+    "alpine"
+   ],
+   "groups": [
+    "sektion",
+    "jo"
+   ],
+   "leader": {
+    "name": "Urfer Stefan",
+    "emails": [
+     "stefan.urfer@gmx.ch"
+    ],
+    "phones": [
+     "+41 79 481 61 20"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "pdf": "https://sac-interlaken.ch/dokumente/ausschreibungen/1294/Skihochtour%20Panossie%CC%80re.pdf"
+  },
+  {
+   "id": "2027-05-23-ausbildungstagsommer",
+   "title": "Ausbildungstag Sommer",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "dateText": "So 23. Mai 2027",
+   "grade": "H*",
+   "activities": [
+    "course",
+    "alpine"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "jo"
+   ],
+   "leader": {
+    "name": "Nyffeler Christian",
+    "emails": [
+     "ch_nyffeler@me.com"
+    ],
+    "phones": [
+     "+41 79 573 80 56"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Schwerpunkt"
+  },
+  {
+   "id": "1218",
+   "sacId": 1218,
+   "title": "Klettertage am Paretone, Aostatal",
+   "start": "2027-05-23",
+   "end": "2027-05-26",
+   "dateText": "So 23. - Mi. 26. Mai 2027",
+   "grade": "K/6a",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 33 822 78 45",
+     "+41 78 828 15 29"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": true,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "ausschreibungen"
+   ],
+   "cost": "Fahrt mit Auto, Tunnelgebühr und Hotel/Herberge.\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Wir fahren am Sonntag morgen und gehen am Nachmittag in einen Klettergarten, um uns an den Felsen zu gewöhnen. Am Dienstag und Mittwoch werden wir eine lange Route (bis 500m) klettern. Wenn die Kraft reicht, gehen wir am Mittwoch Morgen nochmals in den Klettergarten und fahren am Nachmittag heim.\n\n\n\nDu solltest 5c/6a im Nachstieg klettern können. Ich würde gerne an die Route \"Mitico vento\" (mysthischer Wind) gehen. Es hat eine kurze 6b Stelle, die aber gut A0 überwunden werden kann."
+  },
+  {
+   "id": "2027-05-27-freundschaftstreffenmitdemsacoberaargau",
+   "title": "Freundschaftstreffen mit dem SAC Oberaargau",
+   "start": "2027-05-27",
+   "end": "2027-05-27",
+   "dateText": "Do 27. Mai 2027",
+   "grade": "W/T1-T2",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Hinz Ursula",
+    "emails": [
+     "Ursula.hinz@gmail.com"
+    ],
+    "phones": [
+     "+41 77 423 22 44",
+     "021 691 69 67"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Wanderung zu den Giessbachfällen.\n\nFür die Gemütlichen gehts dem Seeufer entlang; die anderen nehmen eine höher gelegene Route nach Bramisegg, fahren ein Stück mit dem Bus und treffen dieanderen beim Hotel Giessbach,"
+  },
+  {
+   "id": "2027-06-03-zudenrhododendronblütenimselegermoor",
+   "title": "Zu den Rhododendronblüten im Seleger Moor",
+   "start": "2027-06-03",
+   "end": "2027-06-03",
+   "dateText": "Do 3. - Do. 3. Juni 2027",
+   "grade": "T 1 und T 2",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Jost Beatrice",
+    "emails": [
+     "beatrice.jost47@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 676 31 32",
+     "+41 79 648 23 36"
+    ]
+   },
+   "meetingPoint": "wird noch bekanntgegeben",
+   "cost": "Reise- und Einkehrkosten\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Hauptziel ist die wunderschöne Parkanlage mit den fantastisch blühenden Rhododendren. Bei gutem Wetter werden wir noch eine kleine Wanderung anfügen. Bei weniger schönem Wetter besuchen wir einfach den Park.\n\nDer Ausflug findet bei jedem Wetter statt! Frühzeitig Tageskarten reservieren für dieses Datum!!!!",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-06-05-putztagwintrösch",
+   "title": "Putztag Wintrösch",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "dateText": "Sa 5. Juni 2027",
+   "activities": [],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Rieder Heinz",
+    "emails": [
+     "h.rieder@quicknet.ch"
+    ],
+    "phones": [
+     "+41 79 356 06 62"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-06-06-kletternmithpmeier",
+   "title": "Klettern mit Hp. Meier",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "dateText": "So 6. Juni 2027",
+   "grade": "K/ab 5b",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Meier Hanspeter",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-06-06-rundumswiriehoreabstecheraufdengipfel",
+   "title": "Rund ums Wiriehore, Abstecher auf den Gipfel",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "dateText": "So 6. Juni 2027",
+   "grade": "W / T3",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Guggisberg Barbara",
+    "emails": [
+     "barbara.guggisberg@bluewin.ch"
+    ],
+    "phones": [
+     "+41 79 732 00 89",
+     "+41 33 822 99 12"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "wird in der Ausschreibung mitgeteilt",
+   "cost": "Billette, Anteil Spesen Tourenleiterin\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Abwechslungsreiche Wanderung im Bergfrühling mit herrlicher Aussicht.\n\nAufstieg ab Bergstation Nüegg via Wirie, Wiriehore 2304m, Pass P. 2032, Abendmatte, Schwarzenberg, Nüegg\n\nAuf-/Abstieg je ca. 1000m, 5 Std."
+  },
+  {
+   "id": "2027-06-08-jassmorgen",
+   "title": "Jassmorgen",
+   "start": "2027-06-08",
+   "end": "2027-06-08",
+   "startTime": "09:30",
+   "dateText": "Di 8. Juni 2027 9:30 Uhr",
+   "activities": [
+    "cards"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 33 822 78 45",
+     "+41 78 828 15 29"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Immer am 2. Dienstag des Monats treffen wir uns zum Jassen. Alle sind herzlich willkommen."
+  },
+  {
+   "id": "2027-06-10-vonmartignycroixdurchdiegorgesdudurnand",
+   "title": "Von Martigny Croix durch die Gorges du Durnand",
+   "start": "2027-06-10",
+   "end": "2027-06-10",
+   "dateText": "Do 10. Juni 2027",
+   "activities": [],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Hinz Ursula",
+    "emails": [
+     "Ursula.hinz@gmail.com"
+    ],
+    "phones": [
+     "021 691 69 67",
+     "+41 77 423 22 44"
+    ]
+   },
+   "cost": "Reisespesen plus Eintritt in die Schlucht (8 Fr/Person)\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Wir starten in Martigny-Croix und wandern via Bovernier zu den Gorges du Durnand, einer spektakulären Schlucht mit viel Holzstegen und Treppen. Oben angekommen geht es über Bémont zurück nach Bovernier.\n\nDistanz: ca 10 km, 600 m Aufstieg und 500 m Abstieg. Dauer ca 4 Stunden ohne die Pausen.",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-06-11-mitgliederversammlung",
+   "title": "Mitgliederversammlung",
+   "start": "2027-06-11",
+   "end": "2027-06-11",
+   "dateText": "Fr 11. Juni 2027",
+   "activities": [
+    "social",
+    "meeting"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Vorstand",
+    "emails": [],
+    "phones": []
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "Futura, Kirchgemeindehaus Unterseen"
+  },
+  {
+   "id": "2027-06-11-vortraganlmitgliederversammlung",
+   "title": "Vortrag anl. Mitgliederversammlung",
+   "start": "2027-06-11",
+   "end": "2027-06-11",
+   "dateText": "Fr 11. Juni 2027",
+   "activities": [
+    "meeting"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Nyffeler Damaris",
+    "emails": [
+     "damaris.nyffeler@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 508 86 82"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "Futura Unterseen",
+   "cost": "Sämtliche Kosten werden von der Sektion übernommen.\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "tbd"
+  },
+  {
+   "id": "2027-06-12-hikeundfly",
+   "title": "Hike und Fly",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "dateText": "Sa 12. - So. 13. Juni 2027",
+   "grade": "HF",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Nyffeler Christian",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-06-20-wanderungjenachverhältnisse",
+   "title": "Wanderung je nach Verhältnisse",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "dateText": "So 20. Juni 2027",
+   "grade": "W1-3",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Sterchi Annemarie",
+    "emails": [
+     "pische@sunrise.ch"
+    ],
+    "phones": [
+     "+41 33 823 25 15",
+     "+41 79 516 75 71"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "cost": "wird bei Ausschreibung mitgeteilt\ndie Kosten sind exklusiv Spesen der Tourenleitung."
+  },
+  {
+   "id": "2027-06-27-kletternwiwanni",
+   "title": "Klettern Wiwanni",
+   "start": "2027-06-27",
+   "end": "2027-06-28",
+   "dateText": "So 27. - Mo. 28. Juni 2027",
+   "grade": "K/5a-6a",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Schoch Monika",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-06-29-hochtourenwoche",
+   "title": "Hochtourenwoche",
+   "start": "2027-06-29",
+   "end": "2027-07-03",
+   "dateText": "Di 29. Juni - Sa. 3. Juli 2027",
+   "grade": "H/ZS*",
+   "activities": [
+    "alpine"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Grossniklaus Kaspar",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-07-02-meetgreet",
+   "title": "meet&greet",
+   "start": "2027-07-02",
+   "end": "2027-07-02",
+   "dateText": "Fr 2. Juli 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Fedrigo Andrea",
+    "emails": [
+     "andrea.fedrigo1@gmail.com"
+    ],
+    "phones": [
+     "+41 79 915 02 48"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "vakant",
+   "cost": "Getränk und Mahlzeit\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Möchtest du\n\n- einen gemütlichen Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsam mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir treffen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge Interlaken Ost)"
+  },
+  {
+   "id": "2027-07-04-kultourhabkernhohgantkemmeribodenbad",
+   "title": "KulTour Habkern - Hohgant - Kemmeribodenbad",
+   "start": "2027-07-04",
+   "end": "2027-07-04",
+   "dateText": "So 4. Juli 2027",
+   "grade": "W/T2/T3",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Nyffeler Damaris",
+    "emails": [
+     "damaris.nyffeler@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 508 86 82"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "Interlaken West",
+   "cost": "lediglich Reisekosten\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Von Habkern via Trobach und Haglätsch auf den Hohgant. Je nach Zeit liegt noch ein Abstecher auf den Furggegütsch drin. Im Anschluss via Hohganthütte ins Kemmeribodenbad. Rückreise mit dem ÖV. Während den Pausen werden Sagen und Geschichten aus dem Buch Magisches Berner Oberland vorgelesen."
+  },
+  {
+   "id": "2027-07-04-wanderwocheimgebietlenzerheidevalbellaundparcela",
+   "title": "Wanderwoche im Gebiet Lenzerheide/Valbella und Parc Ela",
+   "start": "2027-07-04",
+   "end": "2027-07-10",
+   "dateText": "So 4. - Sa. 10. Juli 2027",
+   "grade": "W/ T 1 - T 3",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Jost Beatrice",
+    "emails": [
+     "gebejost@bluewin.ch"
+    ],
+    "phones": [
+     "033 676 31 23"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "wird noch bekannt gegeben",
+   "cost": "siehe oben\ndie Kosten sind inklusiv Spesen der Tourenleitung.",
+   "description": "Wir werden mit einem einheimischen Wanderleiter unterwegs sein. Er hat die „Oberaufsicht“ und wird mehrheitlich mit den Flotten unterwegs sein. Für die Mittleren hat er mir Wandervorschläge ausgearbeitet. Sie sind immer im gleichen Zielgebiet wie die Touren der Flotten, aber etwas einfacher und kürzer. Die Wanderungen sind alle zwischen T1 und T3 und bis auf eine in höheren Gebieten geplant wegen der Hitze. Wir wohnen in Bergün (1365 m) im Hotel Ladina und haben ab max. 16 Personen das ganze Hotel für uns. Die Kostenberechnung ist noch nicht definitiv, weil noch gewisse Angaben fehlen. Sie könnten ca zwischen Fr. 1150.- und 1250.- liegen pro Pers. im DZ mit Halbpension und mit den Kosten für den Wanderleiter. 2 der 3 Einzelzimmer sind bereits vergeben und kosten natürlich mehr.\n\nAnmeldung per Mail sofort bis spätestens Ende Dez. 26 an gebejost@bluewin.ch",
+   "signUpTo": "Jost Beatrice, beatrice.jost47@bluewin.ch oder +41 79 648 23 36 oder +41 33 676 31 32"
+  },
+  {
+   "id": "2027-07-10-lagginhornmitjo",
+   "title": "Lagginhorn mit JO",
+   "start": "2027-07-10",
+   "end": "2027-07-11",
+   "dateText": "Sa 10. - So. 11. Juli 2027",
+   "grade": "WS",
+   "activities": [],
+   "groups": [
+    "jo",
+    "sektion"
+   ],
+   "leader": {
+    "name": "Jung Jacqueline",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-07-10-simmenfällesiebenbrunnenoberlaubhorniffigen",
+   "title": "Simmenfälle, Sieben Brunnen, Oberlaubhorn, Iffigen",
+   "start": "2027-07-10",
+   "end": "2027-07-10",
+   "dateText": "Sa 10. Juli 2027",
+   "grade": "W/ T3 / mittel",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Tritten Res",
+    "emails": [
+     "tritten.res@bluewin.ch"
+    ],
+    "phones": [
+     "+41 79 209 40 95"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "08.12 h, Spiez Bh, Gl. 2AB",
+   "cost": "Ab Interlaken mit Halbtax-Abo CHF 41.20\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Das ist der Klassiker an der Lenk mit schönen Naturelebnisse und zwei Kraftorte.\n\nSimmenfälle - Sibe Brünne - Langermatte - Oberlauborn (Herrliche Rundsicht) Bergbeitzli Langermatte - Iffigenalp. Bus ab 17.00 Uhr via Lenk, Zweisimmen, Spiez nach Interlaken.\n\n\n\n4h 45 Min. Wanderzeit\n\n11.4 Km\n\n1'000m Aufstieg\n\n530 m Abstieg"
+  },
+  {
+   "id": "2027-07-18-hochtourmitbergführer",
+   "title": "Hochtour mit Bergführer",
+   "start": "2027-07-18",
+   "end": "2027-07-19",
+   "dateText": "So 18. - Mo. 19. Juli 2027",
+   "grade": "H/ZS*",
+   "activities": [
+    "alpine"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Theiler Tobias",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-07-24-inklusiverklettertaginderhöheoderamschatten",
+   "title": "Inklusiver Klettertag in der Höhe oder am Schatten",
+   "start": "2027-07-24",
+   "end": "2027-07-24",
+   "dateText": "Sa 24. Juli 2027",
+   "grade": "K/4c-6a",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "von Känel Nicole",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-07-30-galenstock",
+   "title": "Galenstock",
+   "start": "2027-07-30",
+   "end": "2027-07-31",
+   "dateText": "Fr 30. - Sa. 31. Juli 2027",
+   "grade": "H/WS+",
+   "activities": [
+    "alpine"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Rentsch Esther",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-08-01-brätelningsteigwiler",
+   "title": "Bräteln in Gsteigwiler",
+   "start": "2027-08-01",
+   "end": "2027-08-01",
+   "dateText": "So 1. August 2027",
+   "activities": [],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Jost Beatrice",
+    "emails": [
+     "beatrice.jost47@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 676 31 32",
+     "+41 79 648 23 36"
+    ]
+   },
+   "description": "Details folgen",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-08-06-meetgreet",
+   "title": "meet&greet",
+   "start": "2027-08-06",
+   "end": "2027-08-06",
+   "dateText": "Fr 6. August 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Fedrigo Andrea",
+    "emails": [
+     "andrea.fedrigo1@gmail.com"
+    ],
+    "phones": [
+     "+41 79 915 02 48"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "vakant",
+   "cost": "Getränk und Mahlzeit\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Möchtest du\n\n- einen gemütlichen Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsam mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir treffen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge Interlaken Ost)"
+  },
+  {
+   "id": "2027-08-07-pizborelimbannedesvalmaighels",
+   "title": "Piz Borel - im Banne des Val Maighels",
+   "start": "2027-08-07",
+   "end": "2027-08-08",
+   "dateText": "Sa 7. - So. 8. August 2027",
+   "grade": "K/WS",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Jung Jacqueline",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-08-13-granitamräterichsbodensee",
+   "title": "Granit am Räterichsbodensee",
+   "start": "2027-08-13",
+   "end": "2027-08-13",
+   "dateText": "Fr 13. August 2027",
+   "grade": "K/5a-5c (6a)",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-08-14-wanderunggehrihorn",
+   "title": "Wanderung Gehrihorn",
+   "start": "2027-08-14",
+   "end": "2027-08-14",
+   "dateText": "Sa 14. August 2027",
+   "grade": "W/T2-T3",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Grob Andrea Maria",
+    "emails": [
+     "redaktion@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 787 50 14"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "folgt",
+   "cost": "folgt\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Sesselbahn von Kiental nach Ramslauenen. Rundwanderung: Ramslauenen – Alp Furggi – Gehrihorn – Grathütte – Ramslauenen (ohne Giesengrat)\n\nWanderzeit rund 4h40, aufwärts und abwärts rund 900 hm"
+  },
+  {
+   "id": "2027-08-15-biketagesolothurnerjura",
+   "title": "Bike-Tage Solothurner Jura",
+   "start": "2027-08-15",
+   "end": "2027-08-16",
+   "dateText": "So 15. - Mo. 16. August 2027",
+   "grade": "MTB/S1",
+   "activities": [
+    "bike"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Dick Martin",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-08-19-vomlacdedixumdenmontblava",
+   "title": "Vom Lac de Dix um den Mont Blava",
+   "start": "2027-08-19",
+   "end": "2027-08-19",
+   "dateText": "Do 19. August 2027",
+   "grade": "W/T2",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Hinz Ursula",
+    "emails": [
+     "Ursula.hinz@gmail.com"
+    ],
+    "phones": [
+     "021 691 69 67",
+     "+41 77 423 22 44"
+    ]
+   },
+   "cost": "Reisekosten.\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Distanz 9 km, ca 640 m Aufstieg, 640 m Abstieg, ca 4 - 4.5 Stunden reine Gehzeit.\n\nDetails folgen, je nach den Verhältnissen",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-08-21-hochtourfründenhornmitjo",
+   "title": "Hochtour Fründenhorn mit JO",
+   "start": "2027-08-21",
+   "end": "2027-08-22",
+   "dateText": "Sa 21. - So. 22. August 2027",
+   "grade": "H",
+   "activities": [
+    "alpine"
+   ],
+   "groups": [
+    "jo",
+    "sektion"
+   ],
+   "leader": {
+    "name": "Anderegg Beat",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-08-22-augstbordregion",
+   "title": "Augstbordregion",
+   "start": "2027-08-22",
+   "end": "2027-08-22",
+   "dateText": "So 22. August 2027",
+   "grade": "W / T3",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Guggisberg Barbara",
+    "emails": [
+     "barbara.guggisberg@bluewin.ch"
+    ],
+    "phones": [
+     "+41 33 822 99 12",
+     "+41 79 732 00 89"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "wird in der Ausschreibung mitgeteilt",
+   "cost": "Billette Zug und Seilbahn Unterbäch/Brand, Postauto ab Moosalp, Anteil Spesen Tourenleiterin\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Bergwanderung hoch über dem Rhonetal/Mattertal mit Panorama Blick auf die Walliser und Berner Alpen\n\nAufstieg ab Brand, Violenhorn 2876m, Option Augstbordhorn 2972m, Abstieg auf Moosalp\n\nAufstieg 1300m, Abstieg 840m, 5 1/4 Std. (Augstbordhorn plus 1 Std.)"
+  },
+  {
+   "id": "2027-09-03-meetgreet",
+   "title": "meet&greet",
+   "start": "2027-09-03",
+   "end": "2027-09-03",
+   "dateText": "Fr 3. September 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Fedrigo Andrea",
+    "emails": [
+     "andrea.fedrigo1@gmail.com"
+    ],
+    "phones": [
+     "+41 79 915 02 48"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "vakant",
+   "cost": "Getränk und Mahlzeit\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Möchtest du\n\n- einen gemütlichen Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsam mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir treffen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge Interlaken Ost)"
+  },
+  {
+   "id": "2027-09-04-klettersteig",
+   "title": "Klettersteig",
+   "start": "2027-09-04",
+   "end": "2027-09-04",
+   "dateText": "Sa 4. September 2027",
+   "grade": "KS K4",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Wirz Christoph",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-09-06-wandertageimvaldanniviers",
+   "title": "Wandertage im Val d'Anniviers",
+   "start": "2027-09-06",
+   "end": "2027-09-09",
+   "dateText": "Mo 6. - Do. 9. September 2027",
+   "grade": "W/ T 1 - T 3",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Jost Beatrice",
+    "emails": [
+     "gebejost@bluewin.ch"
+    ],
+    "phones": [
+     "033 676 31 23"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "wird noch bekanntgegeben",
+   "cost": "werden folgen, wenn wir alle Angaben haben.\ndie Kosten sind inklusiv Spesen der Tourenleitung.",
+   "description": "Wir werden an vier Tagen wunderschöne Wanderungen unternehmen. Ursula Hinz wird mit den Flotten unterwegs sein, ich mit den Mittleren.\n\nDa das Hotel Beausite in St. Luc über viele Zimmer verfügt, können sich auch Gemütliche anmelden, welche dann vor allem die Aussichtspunkte mit den Bergbahnen besuchen und Spaziergänge unternehmen könnten. Mehr Infos über Kosten und die Wanderungen folgen später.\n\nAnmeldungen ab sofort und bis Ende Januar 2027 per Mail an gebejost@bluewin.ch.",
+   "signUpBy": "2027-01-20",
+   "signUpTo": "Jost Beatrice, beatrice.jost47@bluewin.ch oder +41 79 648 23 36 oder +41 33 676 31 32"
+  },
+  {
+   "id": "2027-09-07-mehrseillängenkletternsustengebiet",
+   "title": "Mehrseillängenklettern Sustengebiet",
+   "start": "2027-09-07",
+   "end": "2027-09-07",
+   "dateText": "Di 7. September 2027",
+   "grade": "K/5c +",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Leimgruber Monika",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-09-11-trailrunningschnellwandernfründenhütte",
+   "title": "Trailrunning/Schnellwandern Fründenhütte",
+   "start": "2027-09-11",
+   "end": "2027-09-12",
+   "dateText": "Sa 11. - So. 12. September 2027",
+   "grade": "TR",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Anderegg Beat",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-09-12-allmenalpbunderspitzaadelboden",
+   "title": "Allmenalp - Bunderspitz - Aadelboden",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "dateText": "So 12. September 2027",
+   "grade": "W/ T3 / mittel",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Tritten Res",
+    "emails": [
+     "tritten.res@bluewin.ch"
+    ],
+    "phones": [
+     "+41 79 209 40 95"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "Bahnhof Spiez, Gleis 3 CD, 8:12 Abfahrt Kandersteg",
+   "cost": "ca. CHF 40.- mit Halbtax-Abo ab Interlaken, Kandersteg, Allmenalp und retour ab Adelboden\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Stille Bergwanderung über blumenreiche Alpen. Von der Allmenalb ob Kandersteg in westlicher Richtung durch das Tal hinauf auf den Bunderspitz. Von dort über die Bunderalp nach Adelboden.\n\n4 h 30 min Wanderzeit\n\n740m Aufstieg\n\n1100m Abstieg"
+  },
+  {
+   "id": "2027-09-12-sportundmehrseillängenkletterngrimselgebiet",
+   "title": "Sport und Mehrseillängen Klettern Grimselgebiet",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "dateText": "So 12. September 2027",
+   "grade": "K/ ab 5a",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Wäny Martin",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-09-14-jassmorgen",
+   "title": "Jassmorgen",
+   "start": "2027-09-14",
+   "end": "2027-09-14",
+   "startTime": "09:30",
+   "dateText": "Di 14. September 2027 9:30 Uhr",
+   "activities": [
+    "cards"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 78 828 15 29",
+     "+41 33 822 78 45"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Immer am 2. Dienstag des Monats treffen wir uns zum Jassen. Alle sind herzlich willkommen."
+  },
+  {
+   "id": "2027-09-19-sonnenaufgangswanderunggemmenalphornundbrunch",
+   "title": "Sonnenaufgangswanderung Gemmenalphorn und Brunch",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "dateText": "So 19. September 2027",
+   "grade": "W/T3",
+   "activities": [
+    "hiking",
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Nyffeler Damaris",
+    "emails": [
+     "damaris.nyffeler@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 508 86 82"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "Interlaken West",
+   "cost": "Fahrtkosten Auto, Niederhornbahn und Bus zurück zur Waldegg.\ndie Kosten sind inklusiv Spesen der Tourenleitung.",
+   "description": "Von der Waldegg in der Dunkelheit Wanderung über die Chüematte auf das Gemmenalphorn. Beobachtung Sonnenaufgang. Im Anschluss Wanderung über den Grat, Burgfeldstand auf das Niederhorn. Brunch im Berghaus Niederhorn."
+  },
+  {
+   "id": "2027-09-25-kletterlagerariège",
+   "title": "Kletterlager Ariège",
+   "start": "2027-09-25",
+   "end": "2027-10-03",
+   "dateText": "Sa 25. September - So. 3. Oktober 2027",
+   "grade": "K/ 4a -7b",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Grossniklaus Nadine",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-09-25-weinwanderungneuenburgersee",
+   "title": "Weinwanderung Neuenburgersee",
+   "start": "2027-09-25",
+   "end": "2027-09-25",
+   "dateText": "Sa 25. September 2027",
+   "grade": "W/ T1/T2",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Gmür Robert",
+    "emails": [
+     "robert.gmuer@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 319 54 13"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-10-01-meetgreet",
+   "title": "meet&greet",
+   "start": "2027-10-01",
+   "end": "2027-10-01",
+   "dateText": "Fr 1. Oktober 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Fedrigo Andrea",
+    "emails": [
+     "andrea.fedrigo1@gmail.com"
+    ],
+    "phones": [
+     "+41 79 915 02 48"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "vakant",
+   "cost": "Getränk und Mahlzeit\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Möchtest du\n\n- einen gemütlichen Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsam mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir treffen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge Interlaken Ost)"
+  },
+  {
+   "id": "2027-10-09-holzenmitgrizzlisundjoanwintrösch",
+   "title": "Holzen mit Grizzlis und JO an Wintrösch",
+   "start": "2027-10-09",
+   "end": "2027-10-09",
+   "dateText": "Sa 9. Oktober 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis",
+    "jo"
+   ],
+   "leader": {
+    "name": "Meier Hanspeter",
+    "emails": [
+     "meier@quicknet.ch"
+    ],
+    "phones": [
+     "+41 79 226 09 48",
+     "+41 33 822 09 06"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-10-10-kletternhogantmitjonachdemwinteröschholzen",
+   "title": "Klettern Hogant mit JO (nach dem Winterösch Holzen)",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "dateText": "So 10. Oktober 2027",
+   "grade": "K/5c+",
+   "activities": [
+    "climbing",
+    "social"
+   ],
+   "groups": [
+    "jo",
+    "sektion"
+   ],
+   "leader": {
+    "name": "Wäny Martin",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-10-12-jassmorgen",
+   "title": "Jassmorgen",
+   "start": "2027-10-12",
+   "end": "2027-10-12",
+   "startTime": "09:30",
+   "dateText": "Di 12. Oktober 2027 9:30 Uhr",
+   "activities": [
+    "cards"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 33 822 78 45",
+     "+41 78 828 15 29"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Immer am 2. Dienstag des Monats treffen wir uns zum Jassen. Alle sind herzlich willkommen."
+  },
+  {
+   "id": "2027-10-14-suonenwanderungbeigrächen",
+   "title": "Suonenwanderung bei Grächen",
+   "start": "2027-10-14",
+   "end": "2027-10-14",
+   "dateText": "Do 14. Oktober 2027",
+   "grade": "T1/T2",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Hinz Ursula",
+    "emails": [
+     "Ursula.hinz@gmail.com"
+    ],
+    "phones": [
+     "+41 77 423 22 44",
+     "021 691 69 67"
+    ]
+   },
+   "cost": "Reisekosten ÖV\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Wir wandern gemütlich durch lichten Wald und geniessen die Aussicht und die Herbstfarben.\n\nLänge ca 11 km, Auf- und Abstieg je 350 m, reine Wanderzeit ca. 3,5 - 4 h",
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpBy": "2027-10-10",
+   "signUpAsks": [],
+   "sources": [
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-10-17-kletternmelchseefrutt",
+   "title": "Klettern Melchseefrutt",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "dateText": "So 17. Oktober 2027",
+   "grade": "K/ ab 5a",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Meier Hanspeter",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-10-23-geocachingweekendbürchenvs",
+   "title": "Geocaching Weekend Bürchen VS",
+   "start": "2027-10-23",
+   "end": "2027-10-24",
+   "dateText": "Sa 23. - So. 24. Oktober 2027",
+   "grade": "GC",
+   "activities": [
+    "hiking"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Gmür Robert",
+    "emails": [
+     "robert.gmuer@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 319 54 13"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Tourenleitung Monika Balmer, Noldi Zwahlen, Roby Gmür"
+  },
+  {
+   "id": "2027-10-30-surchabisabe",
+   "title": "Surchabis-Abe",
+   "start": "2027-10-30",
+   "end": "2027-10-30",
+   "dateText": "Sa 30. Oktober 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Burkhard Heinz",
+    "emails": [
+     "surchabis@gmail.com"
+    ],
+    "phones": [
+     "+41 78 666 11 69"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-10-31-höhlentour",
+   "title": "Höhlentour",
+   "start": "2027-10-31",
+   "end": "2027-10-31",
+   "dateText": "So 31. Oktober 2027",
+   "activities": [],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Lüthi Christian",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-11-05-mitgliederversammlung",
+   "title": "Mitgliederversammlung",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "dateText": "Fr 5. November 2027",
+   "activities": [
+    "social",
+    "meeting"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Vorstand",
+    "emails": [],
+    "phones": []
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "Futura, Kirchgemeindehaus Unterseen"
+  },
+  {
+   "id": "2027-11-09-jassmorgen",
+   "title": "Jassmorgen",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "startTime": "09:30",
+   "dateText": "Di 9. November 2027 9:30 Uhr",
+   "activities": [
+    "cards"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 78 828 15 29",
+     "+41 33 822 78 45"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Immer am 2. Dienstag des Monats treffen wir uns zum Jassen. Alle sind herzlich willkommen."
+  },
+  {
+   "id": "2027-11-13-tourenleiterundhüttenwartabend",
+   "title": "Tourenleiter- und Hüttenwartabend",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "dateText": "Sa 13. November 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Tritten Res",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-11-13-weiterbildungfürtourenleitende",
+   "title": "Weiterbildung für Tourenleitende",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "dateText": "Sa 13. November 2027",
+   "grade": "Ausbildung",
+   "activities": [
+    "course"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Hosner Felix",
+    "emails": [
+     "datenschutz@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 31 782 12 01",
+     "+41 79 285 35 01"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Weiterbildung am Nachmittag vor dem Tourenleiter- und Hüttenwartabend, Thema noch offen"
+  },
+  {
+   "id": "2027-11-18-saclerzmittag",
+   "title": "SAC-ler Zmittag",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "dateText": "Do 18. November 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Sterchi Annemarie",
+    "emails": [
+     "pische@sunrise.ch"
+    ],
+    "phones": [
+     "+41 33 823 25 15",
+     "+41 79 516 75 71"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-11-21-arbeitstagklettergarten",
+   "title": "Arbeitstag Klettergarten",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "dateText": "So 21. November 2027",
+   "activities": [
+    "climbing"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Anderegg Beat",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2027-12-03-meetcheese",
+   "title": "meet&cheese",
+   "start": "2027-12-03",
+   "end": "2027-12-03",
+   "dateText": "Fr 3. Dezember 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Fedrigo Andrea",
+    "emails": [
+     "andrea.fedrigo1@gmail.com"
+    ],
+    "phones": [
+     "+41 79 915 02 48"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "vakant",
+   "cost": "Getränk und Mahlzeit\ndie Kosten sind exklusiv Spesen der Tourenleitung.",
+   "description": "Möchtest du\n\n- einen gemütlichen Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsam mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&cheese. Wir treffen uns am 1. Freitag des Monats im Zeichen des Käses."
+  },
+  {
+   "id": "2027-12-12-skitechnikkurs",
+   "title": "Skitechnikkurs",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "dateText": "So 12. Dezember 2027",
+   "grade": "S/L",
+   "activities": [
+    "ski",
+    "course"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "jo"
+   ],
+   "leader": {
+    "name": "Anderegg Beat",
+    "emails": [
+     "jo@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 693 86 75"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-12-14-jassmorgen",
+   "title": "Jassmorgen",
+   "start": "2027-12-14",
+   "end": "2027-12-14",
+   "startTime": "09:30",
+   "dateText": "Di 14. Dezember 2027 9:30 Uhr",
+   "activities": [
+    "cards"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "von Känel Stefan",
+    "emails": [
+     "admin@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 33 822 78 45",
+     "+41 78 828 15 29"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "description": "Immer am 2. Dienstag des Monats treffen wir uns zum Jassen. Alle sind herzlich willkommen."
+  },
+  {
+   "id": "2027-12-27-altjahrshöck",
+   "title": "Altjahrshöck",
+   "start": "2027-12-27",
+   "end": "2027-12-27",
+   "dateText": "Mo 27. Dezember 2027",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "grizzlis"
+   ],
+   "leader": {
+    "name": "Grizzlis",
+    "emails": [],
+    "phones": []
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2027-12-31-silvesteraufwintrösch",
+   "title": "Silvester auf Wintrösch",
+   "start": "2027-12-31",
+   "end": "2028-01-01",
+   "dateText": "Fr 31. Dezember - Sa. 1. Januar 2028",
+   "activities": [
+    "social"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Dick Martin",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2028-01-07-schneeschuhweekendimjuralesrasseschasseron",
+   "title": "Schneeschuh-Weekend im Jura - Les Rasses - Chasseron",
+   "start": "2028-01-07",
+   "end": "2028-01-09",
+   "dateText": "Fr 7. - So. 9. Januar 2028",
+   "grade": "SS/max. WT 3",
+   "activities": [
+    "snowshoe"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten"
+   ],
+   "leader": {
+    "name": "Gmür Robert",
+    "emails": [
+     "robert.gmuer@sac-interlaken.ch"
+    ],
+    "phones": [
+     "+41 79 319 54 13"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ],
+   "meetingPoint": "noch offen",
+   "cost": "ca. CHF 100.00\ndie Kosten sind inklusiv Spesen der Tourenleitung.",
+   "description": "Gemütliches Hütten-Weekend im charmanten Chalet du Rocher des CAS Yverdon. Schöne Touren an den Hängen des Chasseron im Waadtländer Jura.\n\nTeilnahme 3 Tage ab Freitag oder 2 Tage ab Samstag möglich."
+  },
+  {
+   "id": "2028-01-09-eiskletternmitjo",
+   "title": "Eisklettern mit JO",
+   "start": "2028-01-09",
+   "end": "2028-01-09",
+   "dateText": "So 9. Januar 2028",
+   "grade": "EK*/WS",
+   "activities": [
+    "ice",
+    "climbing"
+   ],
+   "groups": [
+    "jo",
+    "sektion"
+   ],
+   "leader": {
+    "name": "Grossniklaus Kaspar",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2028-01-14-einsteigerkursskitouren",
+   "title": "Einsteigerkurs Skitouren",
+   "start": "2028-01-14",
+   "end": "2028-01-16",
+   "dateText": "Fr 14. - So. 16. Januar 2028",
+   "grade": "S/WS*",
+   "activities": [
+    "ski",
+    "course"
+   ],
+   "groups": [
+    "sektion"
+   ],
+   "leader": {
+    "name": "Grossniklaus Kaspar",
+    "emails": [],
+    "phones": []
+   },
+   "published": false,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm"
+   ]
+  },
+  {
+   "id": "2028-01-23-ausbildungstagwinter",
+   "title": "Ausbildungstag Winter",
+   "start": "2028-01-23",
+   "end": "2028-01-23",
+   "dateText": "So 23. Januar 2028",
+   "grade": "Ausbildung*",
+   "activities": [
+    "course"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "jo"
+   ],
+   "leader": {
+    "name": "Schoch Monika",
+    "emails": [
+     "monika.schoch@bluewin.ch"
+    ],
+    "phones": [
+     "+41 79 756 02 81",
+     "+41 33 822 39 93"
+    ]
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ]
+  },
+  {
+   "id": "2028-01-29-155hauptversammlung",
+   "title": "155. Hauptversammlung",
+   "start": "2028-01-29",
+   "end": "2028-01-29",
+   "dateText": "Sa 29. Januar 2028",
+   "activities": [
+    "meeting"
+   ],
+   "groups": [
+    "sektion",
+    "jeudisten",
+    "jo"
+   ],
+   "leader": {
+    "name": "Vorstand",
+    "emails": [],
+    "phones": []
+   },
+   "published": true,
+   "full": false,
+   "waitlist": false,
+   "signUpOnline": false,
+   "signUpAsks": [],
+   "sources": [
+    "jahresprogramm",
+    "jeudisten"
+   ]
+  }
+ ]
+}

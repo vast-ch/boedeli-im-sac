@@ -1,0 +1,239 @@
+import Component from '@glimmer/component';
+import { service } from '@ember/service';
+import { concat, fn } from '@ember/helper';
+import { on } from '@ember/modifier';
+import { t } from 'ember-intl';
+import { Button, Input, SegmentedControl, ToggleButton } from 'frontile';
+
+import { modifier } from 'ember-modifier';
+
+import { ACTIVITY_ICON, GROUP_ICON } from './labels.ts';
+import { ACTIVITIES, GROUPS } from '../events/types.ts';
+
+import type CalendarService from '../services/calendar.ts';
+import type { View } from '../services/calendar.ts';
+import type StarredService from '../services/starred.ts';
+import type { Activity, Group } from '../events/types.ts';
+
+/**
+ * Search, what, who, and a few quick ones; list or month. Every chip shows
+ * how many events it would leave, so a dead end is visible before the click.
+ * Chips with nothing behind them are hidden, unless they're on.
+ */
+// The bar's height, for the month headers that stick just below it
+const measure = modifier((element: HTMLElement) => {
+  const observer = new ResizeObserver(() => {
+    document.documentElement.style.setProperty(
+      '--filters-height',
+      `${element.offsetHeight}px`,
+    );
+  });
+
+  observer.observe(element);
+
+  return () => observer.disconnect();
+});
+
+export default class FilterBar extends Component {
+  @service declare calendar: CalendarService;
+  @service declare starred: StarredService;
+
+  get activities() {
+    const counts = this.calendar.activityCounts;
+    const on = this.calendar.filters.activities;
+
+    return ACTIVITIES.filter((a) => counts.get(a) || on.includes(a)).map(
+      (activity) => ({
+        activity,
+        icon: ACTIVITY_ICON[activity],
+        count: counts.get(activity) ?? 0,
+        isSelected: on.includes(activity),
+      }),
+    );
+  }
+
+  get groups() {
+    const counts = this.calendar.groupCounts;
+    const on = this.calendar.filters.groups;
+
+    return GROUPS.filter((g) => counts.get(g) || on.includes(g)).map(
+      (group) => ({
+        group,
+        icon: GROUP_ICON[group],
+        count: counts.get(group) ?? 0,
+        isSelected: on.includes(group),
+      }),
+    );
+  }
+
+  get filters() {
+    return this.calendar.filters;
+  }
+
+  toggleActivity = (activity: Activity) =>
+    this.calendar.toggleActivity(activity);
+  toggleGroup = (group: Group) => this.calendar.toggleGroup(group);
+  setOpen = (open: boolean) => this.calendar.update({ open });
+  setMultiDay = (multiDay: boolean) => this.calendar.update({ multiDay });
+  setStarred = (starred: boolean) => this.calendar.update({ starred });
+  setPast = (past: boolean) => this.calendar.update({ past });
+  setView = (view: View) => this.calendar.setView(view);
+
+  <template>
+    <section
+      class="sticky top-0 z-20 -mx-4 border-b border-stone-200 bg-stone-50/90 px-4 pt-3 pb-2 backdrop-blur-md sm:-mx-6 sm:px-6 dark:border-stone-800 dark:bg-stone-950/90"
+      aria-label={{t "filters.label"}}
+      data-test-filters
+      {{measure}}
+    >
+      <div class="flex items-center gap-2">
+        <div class="min-w-0 flex-1">
+          <Input
+            @type="search"
+            @value={{this.filters.q}}
+            @onInput={{this.calendar.search}}
+            @isClearable={{true}}
+            @size="md"
+            placeholder={{t "filters.search"}}
+            aria-label={{t "filters.search"}}
+            data-test-search
+          >
+            <:startContent>
+              <span aria-hidden="true" class="ps-1 text-stone-400">🔎</span>
+            </:startContent>
+          </Input>
+        </div>
+
+        <SegmentedControl
+          @value={{this.calendar.view}}
+          @onChange={{this.setView}}
+          @size="sm"
+          @color="primary"
+          aria-label={{t "view.label"}}
+          as |s|
+        >
+          <s.Item @value="list" data-test-view="list">
+            <span aria-hidden="true">☰</span>
+            <span class="hidden sm:inline">{{t "view.list"}}</span>
+            <span class="sr-only sm:hidden">{{t "view.list"}}</span>
+          </s.Item>
+          <s.Item @value="month" data-test-view="month">
+            <span aria-hidden="true">▦</span>
+            <span class="hidden sm:inline">{{t "view.month"}}</span>
+            <span class="sr-only sm:hidden">{{t "view.month"}}</span>
+          </s.Item>
+        </SegmentedControl>
+      </div>
+
+      {{! What: one row that scrolls sideways on a phone }}
+      <div
+        class="-mx-4 mt-2 flex gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0"
+        role="group"
+        aria-label={{t "filters.activities"}}
+      >
+        {{#each this.activities as |a|}}
+          <ToggleButton
+            @isSelected={{a.isSelected}}
+            @onChange={{fn this.toggleActivity a.activity}}
+            @color="primary"
+            data-test-activity={{a.activity}}
+          >
+            <span aria-hidden="true">{{a.icon}}</span>
+            <span class="whitespace-nowrap">{{t
+                (concat "activity." a.activity)
+              }}</span>
+            <span class="text-xs opacity-60">{{a.count}}</span>
+          </ToggleButton>
+        {{/each}}
+      </div>
+
+      {{! Who, and the quick ones }}
+      <div
+        class="-mx-4 mt-1.5 flex items-center gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0"
+      >
+        <ToggleButton
+          @isSelected={{this.filters.open}}
+          @onChange={{this.setOpen}}
+          @color="success"
+          data-test-quick="open"
+        >
+          <span aria-hidden="true">✍️</span>
+          <span class="whitespace-nowrap">{{t "filters.open"}}</span>
+        </ToggleButton>
+        <ToggleButton
+          @isSelected={{this.filters.multiDay}}
+          @onChange={{this.setMultiDay}}
+          @color="secondary"
+          data-test-quick="multi"
+        >
+          <span aria-hidden="true">🏕️</span>
+          <span class="whitespace-nowrap">{{t "filters.multiDay"}}</span>
+        </ToggleButton>
+        <ToggleButton
+          @isSelected={{this.filters.starred}}
+          @onChange={{this.setStarred}}
+          @color="warning"
+          data-test-quick="starred"
+        >
+          <span aria-hidden="true">★</span>
+          <span class="whitespace-nowrap">{{t
+              "filters.starred"
+              count=this.starred.ids.size
+            }}</span>
+        </ToggleButton>
+
+        <span
+          class="mx-1 h-5 w-px shrink-0 bg-stone-300 dark:bg-stone-700"
+          aria-hidden="true"
+        ></span>
+
+        <div
+          class="flex gap-1.5"
+          role="group"
+          aria-label={{t "filters.groups"}}
+        >
+          {{#each this.groups as |g|}}
+            <ToggleButton
+              @isSelected={{g.isSelected}}
+              @onChange={{fn this.toggleGroup g.group}}
+              @color="secondary"
+              data-test-group={{g.group}}
+            >
+              <span aria-hidden="true">{{g.icon}}</span>
+              <span class="whitespace-nowrap">{{t
+                  (concat "group." g.group ".name")
+                }}</span>
+            </ToggleButton>
+          {{/each}}
+        </div>
+      </div>
+
+      <div
+        class="mt-1 flex min-h-8 items-center justify-between gap-2 text-sm text-stone-600 dark:text-stone-400"
+      >
+        <p aria-live="polite" data-test-count>
+          {{t "filters.count" count=this.calendar.visible.length}}
+          {{#unless this.filters.past}}
+            ·
+            <button
+              type="button"
+              class="underline decoration-dotted underline-offset-2 hover:text-stone-900 dark:hover:text-white"
+              {{on "click" (fn this.setPast true)}}
+              data-test-show-past
+            >{{t "filters.showPast"}}</button>
+          {{/unless}}
+        </p>
+        {{#if this.calendar.isFiltered}}
+          <Button
+            @variant="plain"
+            @size="xs"
+            @onPress={{this.calendar.reset}}
+            data-test-reset
+          >
+            <span class="whitespace-nowrap">✕ {{t "filters.reset"}}</span>
+          </Button>
+        {{/if}}
+      </div>
+    </section>
+  </template>
+}

@@ -1,0 +1,191 @@
+{
+  "app": {
+    "title": "Belay the Date",
+    "tagline": "Alle Touren und Anlässe der SAC Sektion Interlaken: finden, merken, in den Kalender.",
+    "language": "Sprache",
+    "loadFailed": "Die Touren konnten nicht geladen werden. Bist du online? Lade die Seite neu, oder schau direkt auf sac-interlaken.ch."
+  },
+  "filters": {
+    "label": "Filter",
+    "search": "Suchen: Tour, Gipfel, Leitung, Ort ...",
+    "activities": "Aktivität",
+    "groups": "Gruppe",
+    "open": "Anmeldung offen",
+    "multiDay": "Mehrtägig",
+    "starred": "Gemerkt ({count})",
+    "count": "{count, plural, =0 {keine Anlässe} one {# Anlass} other {# Anlässe}}",
+    "showPast": "auch vergangene zeigen",
+    "reset": "Alle Filter löschen"
+  },
+  "view": {
+    "label": "Ansicht",
+    "list": "Liste",
+    "month": "Monat"
+  },
+  "activity": {
+    "ski": "Skitour",
+    "snowshoe": "Schneeschuh",
+    "alpine": "Hochtour",
+    "climbing": "Klettern",
+    "bouldering": "Bouldern",
+    "ice": "Eisklettern",
+    "hiking": "Wandern",
+    "bike": "Bike",
+    "course": "Ausbildung",
+    "cards": "Jassen",
+    "social": "Geselliges",
+    "meeting": "Versammlung"
+  },
+  "group": {
+    "sektion": {
+      "name": "Sektion",
+      "about": "Touren und Anlässe der ganzen Sektion"
+    },
+    "jeudisten": {
+      "name": "Jeudisten",
+      "about": "Die Donnerstagsgruppe der Sektion: Wanderungen T1 bis T3"
+    },
+    "grizzlis": {
+      "name": "Grizzlis",
+      "about": "Das Kletterteam: jeden Mittwoch, im Winter in der Halle, im Sommer am Fels"
+    },
+    "jo": {
+      "name": "JO",
+      "about": "Die Jugendorganisation"
+    },
+    "fabe": {
+      "name": "Familien",
+      "about": "Familienbergsteigen (FABE): Klettern ab 5, Skitouren und Bergsteigen ab 10 Jahren"
+    }
+  },
+  "event": {
+    "days": "{count, plural, one {# Tag} other {# Tage}}",
+    "grade": "Kategorie"
+  },
+  "status": {
+    "past": "Vorbei",
+    "full": "Ausgebucht",
+    "waitlist": "Ausgebucht, Warteliste",
+    "notYet": "Noch nicht ausgeschrieben",
+    "deadlineSoon": "Anmeldung bis {date}",
+    "deadlinePassed": "Anmeldeschluss war {date}",
+    "online": "Online-Anmeldung offen",
+    "contact": "Anmeldung bei der Leitung",
+    "noSignUp": "Ohne Anmeldung"
+  },
+  "star": {
+    "add": "Merken",
+    "remove": "Nicht mehr merken",
+    "starred": "Gemerkt"
+  },
+  "empty": {
+    "title": "Hier ist gerade nichts los",
+    "text": "Mit diesen Filtern gibt es keine Anlässe. Lockere die Filter, oder lösche sie alle."
+  },
+  "month": {
+    "today": "Heute",
+    "previous": "Vorheriger Monat",
+    "next": "Nächster Monat",
+    "empty": "In diesem Monat gibt es mit diesen Filtern keine Anlässe."
+  },
+  "detail": {
+    "signUpOnline": "Beim SAC anmelden",
+    "openAusschreibung": "Ausschreibung beim SAC",
+    "openClubPage": "Auf sac-interlaken.ch",
+    "share": "Teilen",
+    "copied": "Link kopiert",
+    "notPublished": "Die Ausschreibung ist noch nicht online: Details und Anmeldung folgen. Merk dir den Anlass mit dem Stern, oder trag ihn schon in deinen Kalender ein.",
+    "full": "Dieser Anlass ist ausgebucht.",
+    "waitlist": "Dieser Anlass ist ausgebucht, es gibt aber eine Warteliste: Melde dich beim SAC an, dann kommst du darauf.",
+    "about": "Beschreibung",
+    "meetingPoint": "Treffpunkt",
+    "map": "Karte",
+    "cost": "Kosten",
+    "signUpBy": "Anmeldung bis",
+    "signUpTo": "Anmeldung an",
+    "formAsks": "Das Formular fragt",
+    "leader": "Leitung",
+    "pdf": "Ausschreibung als PDF",
+    "source": "Alle Angaben von sac-interlaken.ch, täglich übernommen. Verbindlich ist die Ausschreibung des SAC.",
+    "mailSubject": "Anmeldung: {title} ({date})"
+  },
+  "calendar": {
+    "ics": "In den Kalender",
+    "google": "Google Kalender",
+    "details": "Details und Anmeldung"
+  },
+  "subscribe": {
+    "button": "Abonnieren",
+    "title": "Die SAC-Touren in deinem Kalender",
+    "liveTitle": "Abonnieren: bleibt aktuell",
+    "liveText": "Dein Kalender holt sich neue und geänderte Touren selbst, jeden Tag. Alle Anlässe, oder nur eine Aktivität.",
+    "all": "Alle Anlässe",
+    "apple": "Abonnieren",
+    "copy": "Link kopieren",
+    "fileTitle": "Herunterladen: eine Kopie von jetzt",
+    "fileText": "Eine .ics-Datei für jede Kalender-App. Ändert der SAC später etwas, bleibt sie, wie sie ist.",
+    "starred": "{count, plural, =0 {Gemerkte (noch keine)} one {# gemerkten Anlass} other {# gemerkte Anlässe}}",
+    "visible": "{count, plural, one {# Anlass aus der Liste} other {# Anlässe aus der Liste}}",
+    "starredName": "SAC Interlaken: gemerkt",
+    "selectionName": "SAC Interlaken: Auswahl"
+  },
+  "grade": {
+    "kind": {
+      "ski": "Skitour",
+      "snowshoe": "Schneeschuhtour",
+      "alpine": "Hochtour",
+      "climbing": "Klettern",
+      "viaFerrata": "Klettersteig",
+      "ice": "Eisklettern",
+      "hiking": "Wandern",
+      "bike": "Mountainbike",
+      "trailrunning": "Trailrunning",
+      "hikeAndFly": "Hike & Fly",
+      "geocaching": "Geocaching",
+      "course": "Ausbildung"
+    },
+    "level": {
+      "L": "leicht",
+      "WS": "wenig schwierig",
+      "ZS": "ziemlich schwierig",
+      "S": "schwierig",
+      "SS": "sehr schwierig",
+      "AS": "äusserst schwierig",
+      "ES": "extrem schwierig"
+    },
+    "t": {
+      "1": "Wandern: gut gebahnte Wege",
+      "2": "Bergwandern: Weg mit durchgehendem Trassee, etwas Trittsicherheit",
+      "3": "Anspruchsvolles Bergwandern: ausgesetzte Stellen, gute Trittsicherheit",
+      "4": "Alpinwandern: weglos, manchmal die Hände nötig",
+      "5": "Anspruchsvolles Alpinwandern: einfache Kletterstellen",
+      "6": "Schwieriges Alpinwandern: Klettern bis II"
+    },
+    "wt": {
+      "1": "Leichte Schneeschuhwanderung",
+      "2": "Schneeschuhwanderung",
+      "3": "Anspruchsvolle Schneeschuhwanderung",
+      "4": "Schneeschuhtour",
+      "5": "Alpine Schneeschuhtour",
+      "6": "Anspruchsvolle alpine Schneeschuhtour"
+    },
+    "k": {
+      "1": "Klettersteig leicht",
+      "2": "Klettersteig mittel",
+      "3": "Klettersteig ziemlich schwierig",
+      "4": "Klettersteig schwierig",
+      "5": "Klettersteig sehr schwierig",
+      "6": "Klettersteig extrem schwierig"
+    },
+    "french": "Kletterschwierigkeit (französische Skala)",
+    "forEveryone": "für alle",
+    "easy": "einfach",
+    "star": "Zeichen des Clubs: was es heisst, steht in der Ausschreibung"
+  },
+  "footer": {
+    "fresh": "Stand: {at}",
+    "unofficial": "Ein inoffizielles Hilfsmittel, nicht vom SAC. Verbindlich sind die Ausschreibungen auf",
+    "pdf": "Jahresprogramm als PDF",
+    "made": "Gemacht mit ❤️ und Ember.js"
+  }
+}

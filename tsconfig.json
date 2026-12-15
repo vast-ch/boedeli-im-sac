@@ -1,0 +1,20 @@
+{
+  "extends": "@ember/app-tsconfig",
+  "include": ["app", "tests", "types", "scripts"],
+  "compilerOptions": {
+    "allowJs": true,
+    "paths": {
+      "belay-the-date/tests/*": ["./tests/*"],
+      "belay-the-date/*": ["./app/*"],
+      "*": ["./types/*"]
+    },
+    "types": [
+      "ember-source/types",
+      "@embroider/core/virtual",
+      "vite/client",
+      "@glint/ember-tsc/types",
+      "node",
+      "vite-plugin-pwa/client"
+    ]
+  }
+}

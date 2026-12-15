@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vast.ch//Belay the Date//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAC Interlaken: bouldering
+X-WR-TIMEZONE:Europe/Zurich
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1414@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;TZID=Europe/Zurich:20270106T160000
+SUMMARY:Bouldertraining Grizzlis – 16 bis 18 Uhr
+LOCATION:ORBIT INTERLAKEN – Wilderswil
+DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
+ nterlaken.ch\, +41 31 782 12 01\, +41 79 285 35 01\nTreffpunkt: ORBIT INTE
+ RLAKEN – Wilderswil\n\nIm Mittelpunkt stehen die Grundlagen für sichere
+ s\, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge un
+ d Bewegungsabläufe mitgeben\, mit denen du deine persönlichen Kletterfä
+ higkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll 
+ nicht nur während des Trainings funktionieren: Du sollst die Übungen und
+  Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
+ wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
+ \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=1
+ 414
+URL:https://vast-ch.github.io/belay-the-date/?event=1414
+END:VEVENT
+BEGIN:VEVENT
+UID:1415@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;TZID=Europe/Zurich:20270106T180000
+SUMMARY:Bouldertraining Grizzlis – 18 bis 20 Uhr
+LOCATION:ORBIT INTERLAKEN – Wilderswil
+DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
+ nterlaken.ch\, +41 31 782 12 01\, +41 79 285 35 01\nTreffpunkt: ORBIT INTE
+ RLAKEN – Wilderswil\n\nIm Mittelpunkt stehen die Grundlagen für sichere
+ s\, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge un
+ d Bewegungsabläufe mitgeben\, mit denen du deine persönlichen Kletterfä
+ higkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll 
+ nicht nur während des Trainings funktionieren: Du sollst die Übungen und
+  Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
+ wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
+ \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=1
+ 415
+URL:https://vast-ch.github.io/belay-the-date/?event=1415
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-bouldertraininggrizzlis16bis18uhr@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;TZID=Europe/Zurich:20270203T160000
+SUMMARY:Bouldertraining Grizzlis – 16 bis 18 Uhr
+LOCATION:ORBIT INTERLAKEN – Wilderswil
+DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
+ nterlaken.ch\, +41 31 782 12 01\, +41 79 285 35 01\nTreffpunkt: ORBIT INTE
+ RLAKEN – Wilderswil\n\nIm Mittelpunkt stehen die Grundlagen für sichere
+ s\, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge un
+ d Bewegungsabläufe mitgeben\, mit denen du deine persönlichen Kletterfä
+ higkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll 
+ nicht nur während des Trainings funktionieren: Du sollst die Übungen und
+  Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
+ wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
+ \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2
+ 027-02-03-bouldertraininggrizzlis16bis18uhr
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-03-bouldertrain
+ inggrizzlis16bis18uhr
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-bouldertraininggrizzlis18bis20uhr@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;TZID=Europe/Zurich:20270203T180000
+SUMMARY:Bouldertraining Grizzlis – 18 bis 20 Uhr
+LOCATION:ORBIT INTERLAKEN – Wilderswil
+DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
+ nterlaken.ch\, +41 31 782 12 01\, +41 79 285 35 01\nTreffpunkt: ORBIT INTE
+ RLAKEN – Wilderswil\n\nIm Mittelpunkt stehen die Grundlagen für sichere
+ s\, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge un
+ d Bewegungsabläufe mitgeben\, mit denen du deine persönlichen Kletterfä
+ higkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll 
+ nicht nur während des Trainings funktionieren: Du sollst die Übungen und
+  Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
+ wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
+ \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2
+ 027-02-03-bouldertraininggrizzlis18bis20uhr
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-03-bouldertrain
+ inggrizzlis18bis20uhr
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-bouldertraininggrizzlis16bis18uhr@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;TZID=Europe/Zurich:20270303T160000
+SUMMARY:Bouldertraining Grizzlis – 16 bis 18 Uhr
+LOCATION:ORBIT INTERLAKEN – Wilderswil
+DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
+ nterlaken.ch\, +41 31 782 12 01\, +41 79 285 35 01\nTreffpunkt: ORBIT INTE
+ RLAKEN – Wilderswil\n\nIm Mittelpunkt stehen die Grundlagen für sichere
+ s\, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge un
+ d Bewegungsabläufe mitgeben\, mit denen du deine persönlichen Kletterfä
+ higkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll 
+ nicht nur während des Trainings funktionieren: Du sollst die Übungen und
+  Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
+ wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
+ \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2
+ 027-03-03-bouldertraininggrizzlis16bis18uhr
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-03-bouldertrain
+ inggrizzlis16bis18uhr
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-bouldertraininggrizzlis18bis20uhr@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;TZID=Europe/Zurich:20270303T180000
+SUMMARY:Bouldertraining Grizzlis – 18 bis 20 Uhr
+LOCATION:ORBIT INTERLAKEN – Wilderswil
+DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
+ nterlaken.ch\, +41 31 782 12 01\, +41 79 285 35 01\nTreffpunkt: ORBIT INTE
+ RLAKEN – Wilderswil\n\nIm Mittelpunkt stehen die Grundlagen für sichere
+ s\, effizientes und selbständiges Klettern. Wir möchten dir Werkzeuge un
+ d Bewegungsabläufe mitgeben\, mit denen du deine persönlichen Kletterfä
+ higkeiten Schritt für Schritt weiterentwickeln kannst. Das Gelernte soll 
+ nicht nur während des Trainings funktionieren: Du sollst die Übungen und
+  Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
+ wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
+ \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2
+ 027-03-03-bouldertraininggrizzlis18bis20uhr
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-03-bouldertrain
+ inggrizzlis18bis20uhr
+END:VEVENT
+END:VCALENDAR

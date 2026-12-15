@@ -1,0 +1,171 @@
+import {
+  click,
+  currentURL,
+  fillIn,
+  find,
+  findAll,
+  visit,
+  waitUntil,
+} from '@ember/test-helpers';
+import { module, test } from 'qunit';
+
+import { setupApplicationTest } from 'belay-the-date/tests/helpers';
+
+const shown = () =>
+  findAll('[data-test-event]').map((e) => e.getAttribute('data-test-event'));
+
+const search = () => new URLSearchParams(window.location.search);
+
+module('Acceptance | the calendar', function (hooks) {
+  setupApplicationTest(hooks);
+
+  test('it lists what is coming, month by month', async function (assert) {
+    await visit('/');
+
+    assert.deepEqual(shown(), [
+      '1014',
+      '2027-01-14-chuemattentrail',
+      '1222',
+      '2027-07-30-galenstock',
+    ]);
+    assert.dom('[data-test-month="2027-01"]').includesText('Januar 2027');
+    assert.dom('[data-test-count]').includesText('4 Anlässe');
+    assert
+      .dom('[data-test-event="1222"] [data-test-status]')
+      .hasText('Ausgebucht');
+    assert
+      .dom('[data-test-event="2027-07-30-galenstock"] [data-test-status]')
+      .hasText('Noch nicht ausgeschrieben');
+  });
+
+  test('past ones come back on request', async function (assert) {
+    await visit('/');
+    await click('[data-test-show-past]');
+
+    assert.strictEqual(shown()[0], '900');
+    assert.strictEqual(search().get('past'), '1');
+  });
+
+  test('filters narrow it down and live in the URL', async function (assert) {
+    await visit('/');
+    await click('[data-test-activity="ski"]');
+
+    assert.deepEqual(shown(), ['1222']);
+    assert.strictEqual(search().get('act'), 'ski');
+
+    await click('[data-test-activity="alpine"]');
+    assert.deepEqual(shown(), ['1222', '2027-07-30-galenstock']);
+    assert.strictEqual(search().get('act'), 'ski,alpine');
+
+    await click('[data-test-reset]');
+    assert.strictEqual(shown().length, 4);
+    assert.strictEqual(search().get('act'), null);
+  });
+
+  test('sign-up open hides the booked-out and the unannounced', async function (assert) {
+    await visit('/');
+    await click('[data-test-quick="open"]');
+
+    assert.deepEqual(shown(), ['1014', '2027-01-14-chuemattentrail']);
+  });
+
+  test('search finds words anywhere', async function (assert) {
+    await visit('/');
+    await fillIn('[data-test-search]', 'balmer');
+
+    assert.deepEqual(shown(), ['1014']);
+
+    await fillIn('[data-test-search]', 'nothing like this');
+    assert.dom('[data-test-empty]').exists();
+  });
+
+  test('an event opens with everything, and the way to sign up', async function (assert) {
+    await visit('/');
+    await click('[data-test-event="1014"] [data-test-open]');
+
+    assert.strictEqual(search().get('event'), '1014');
+    assert
+      .dom('[data-test-detail-title]', document.body)
+      .hasText("Schneeschuhtour wo's am Schönsten ist");
+    assert
+      .dom('[data-test-when]', document.body)
+      .includesText('Sonntag, 10. Januar 2027');
+    assert
+      .dom('[data-test-sign-up]', document.body)
+      .includesText('Beim SAC anmelden');
+
+    const form = document
+      .querySelector('[data-test-sign-up]')!
+      .closest('form')!;
+
+    assert.strictEqual(
+      form.getAttribute('action'),
+      'https://sac-interlaken.ch/index.php/termine/ausschreibungen',
+    );
+    assert.strictEqual(form.getAttribute('method'), 'post');
+    assert.strictEqual(
+      (form.querySelector('input[name="selektiert"]') as HTMLInputElement)
+        .value,
+      '1014',
+    );
+    assert
+      .dom('[data-test-description]', document.body)
+      .hasText('Abendberg im Diemtigtal');
+    assert
+      .dom('[data-test-mail]', document.body)
+      .hasAttribute('href', /^mailto:monika@example\.ch\?subject=Anmeldung/);
+  });
+
+  test('a link opens the event straight away', async function (assert) {
+    window.history.replaceState(
+      null,
+      '',
+      `${window.location.pathname}?event=2027-07-30-galenstock&lang=de`,
+    );
+    await visit('/');
+
+    assert.dom('[data-test-detail-title]', document.body).hasText('Galenstock');
+    assert.dom('[data-test-not-published]', document.body).exists();
+    assert.dom('[data-test-club-page]', document.body).exists();
+  });
+
+  test('starring, and only the starred', async function (assert) {
+    await visit('/');
+    await click('[data-test-event="1222"] [data-test-star]');
+
+    assert
+      .dom('[data-test-event="1222"] [data-test-star]')
+      .hasAttribute('data-test-star', 'on');
+
+    await click('[data-test-quick="starred"]');
+    assert.deepEqual(shown(), ['1222']);
+  });
+
+  test('the month view', async function (assert) {
+    await visit('/');
+    await click('[data-test-view="month"]');
+
+    assert.dom('[data-test-month-title]').hasText('Dezember 2026');
+
+    await click('[data-test-next]');
+    assert.dom('[data-test-month-title]').hasText('Januar 2027');
+    assert.dom('[data-test-day="2027-01-10"] [data-test-pill="1014"]').exists();
+    assert.strictEqual(search().get('month'), '2027-01');
+  });
+
+  test('English', async function (assert) {
+    window.history.replaceState(
+      null,
+      '',
+      `${window.location.pathname}?lang=en`,
+    );
+    await visit('/');
+    await waitUntil(() => find('[data-test-count]'));
+
+    assert.dom('[data-test-count]').includesText('4 events');
+    assert
+      .dom('[data-test-event="1222"] [data-test-status]')
+      .hasText('Booked out');
+    assert.true(currentURL().length > 0);
+  });
+});

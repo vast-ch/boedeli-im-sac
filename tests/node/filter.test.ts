@@ -1,0 +1,139 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+
+import {
+  applyFilters,
+  byMonth,
+  canSignUp,
+  filtersFromParams,
+  filtersToParams,
+  NO_FILTERS,
+  normalize,
+} from '../../app/events/filter.ts';
+import { statusOf } from '../../app/events/status.ts';
+import { ACTIVITIES, GROUPS } from '../../app/events/types.ts';
+import { EVENTS, TODAY } from '../fixtures/events.ts';
+
+const ids = (events: { id: string }[]) => events.map((e) => e.id);
+
+test('past events are hidden unless asked for', () => {
+  assert.ok(!ids(applyFilters(EVENTS, NO_FILTERS, TODAY)).includes('900'));
+  assert.ok(
+    ids(applyFilters(EVENTS, { ...NO_FILTERS, past: true }, TODAY)).includes(
+      '900',
+    ),
+  );
+});
+
+test('activities and groups: any of the picked ones', () => {
+  assert.deepEqual(
+    ids(
+      applyFilters(
+        EVENTS,
+        { ...NO_FILTERS, activities: ['ski', 'alpine'] },
+        TODAY,
+      ),
+    ),
+    ['1222', '2027-07-30-galenstock'],
+  );
+  assert.deepEqual(
+    ids(applyFilters(EVENTS, { ...NO_FILTERS, groups: ['jeudisten'] }, TODAY)),
+    ['1014', '2027-01-14-chuemattentrail'],
+  );
+});
+
+test('open: announced, not booked out', () => {
+  assert.deepEqual(
+    ids(applyFilters(EVENTS, { ...NO_FILTERS, open: true }, TODAY)),
+    ['1014', '2027-01-14-chuemattentrail'],
+  );
+  assert.equal(canSignUp(EVENTS[2]!, TODAY), false);
+});
+
+test('several days', () => {
+  assert.deepEqual(
+    ids(applyFilters(EVENTS, { ...NO_FILTERS, multiDay: true }, TODAY)),
+    ['1222', '2027-07-30-galenstock'],
+  );
+});
+
+test('starred', () => {
+  assert.deepEqual(
+    ids(
+      applyFilters(
+        EVENTS,
+        { ...NO_FILTERS, starred: true },
+        TODAY,
+        new Set(['1222']),
+      ),
+    ),
+    ['1222'],
+  );
+});
+
+test('search: every word, umlauts either way', () => {
+  const find = (q: string) =>
+    ids(applyFilters(EVENTS, { ...NO_FILTERS, q }, TODAY));
+
+  assert.deepEqual(find('schoensten'), ['1014']);
+  assert.deepEqual(find('Chüematten'), ['2027-01-14-chuemattentrail']);
+  assert.deepEqual(find('balmer diemtigtal'), ['1014']);
+  assert.deepEqual(find('balmer galenstock'), []);
+  assert.equal(normalize('Schneeschuh-Tour'), 'schneeschuh tour');
+});
+
+test('by month', () => {
+  const months = byMonth(applyFilters(EVENTS, NO_FILTERS, TODAY));
+
+  assert.deepEqual(
+    months.map((m) => [m.month, m.events.length]),
+    [
+      ['2027-01', 2],
+      ['2027-02', 1],
+      ['2027-07', 1],
+    ],
+  );
+});
+
+test('the URL round trip', () => {
+  const filters = {
+    ...NO_FILTERS,
+    q: 'ski',
+    activities: ['ski' as const],
+    groups: ['jo' as const],
+    open: true,
+  };
+  const params = new URLSearchParams('lang=de');
+
+  filtersToParams(filters, params);
+  assert.equal(params.toString(), 'lang=de&q=ski&act=ski&grp=jo&open=1');
+  assert.deepEqual(
+    filtersFromParams(params, { activities: ACTIVITIES, groups: GROUPS }),
+    filters,
+  );
+});
+
+test('unknown values in the URL are dropped', () => {
+  const filters = filtersFromParams(new URLSearchParams('act=ski,flying'), {
+    activities: ACTIVITIES,
+    groups: GROUPS,
+  });
+
+  assert.deepEqual(filters.activities, ['ski']);
+});
+
+test('status', () => {
+  assert.equal(statusOf(EVENTS[0]!, TODAY).key, 'past');
+  assert.equal(statusOf(EVENTS[1]!, TODAY).key, 'online');
+  assert.equal(statusOf(EVENTS[2]!, TODAY).key, 'full');
+  assert.equal(statusOf(EVENTS[3]!, TODAY).key, 'notYet');
+  assert.deepEqual(statusOf({ ...EVENTS[1]!, signUpBy: '2026-12-20' }, TODAY), {
+    key: 'deadlineSoon',
+    color: 'warning',
+    date: '2026-12-20',
+  });
+  assert.equal(
+    statusOf({ ...EVENTS[1]!, signUpBy: '2026-12-01' }, TODAY).key,
+    'deadlinePassed',
+  );
+});

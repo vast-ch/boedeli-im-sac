@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vast.ch//Belay the Date//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAC Interlaken: ice
+X-WR-TIMEZONE:Europe/Zurich
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1013@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Eisklettern (mit JO)
+DESCRIPTION:Kategorie: EK*/WS\nLeitung: Grossniklaus Kaspar\, kaspar.grossn
+ iklaus@bluewin.ch\, +41 76 321 25 11\, +41 33 841 10 86\n\nDetails und Anm
+ eldung: https://vast-ch.github.io/belay-the-date/?event=1013
+URL:https://vast-ch.github.io/belay-the-date/?event=1013
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-09-eiskletternmitjo@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20280109
+DTEND;VALUE=DATE:20280110
+SUMMARY:Eisklettern mit JO
+DESCRIPTION:Kategorie: EK*/WS\nLeitung: Grossniklaus Kaspar\n\nDetails und 
+ Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2028-01-09-eisk
+ letternmitjo
+URL:https://vast-ch.github.io/belay-the-date/?event=2028-01-09-eiskletternm
+ itjo
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,386 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vast.ch//Belay the Date//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAC Interlaken: social
+X-WR-TIMEZONE:Europe/Zurich
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:939@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;TZID=Europe/Zurich:20261228T190000
+SUMMARY:Altjahrshöck
+LOCATION:Futura\, Kirchgemeindehaus Unterseen
+DESCRIPTION:Leitung: Grizzlys\nTreffpunkt: Futura\, Kirchgemeindehaus Unter
+ seen\n\ngemütlicher Jahresausklang bei Züpfe und Hobelkäse.\n\nAlle sin
+ d willkommen\, keine Anmeldung notwendig.\n\nDetails und Anmeldung: https:
+ //vast-ch.github.io/belay-the-date/?event=939
+URL:https://vast-ch.github.io/belay-the-date/?event=939
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-jeudistensilvester@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Jeudisten-Silvester
+LOCATION:wird noch bekannt gegeben
+DESCRIPTION:Leitung: Jost Beatrice\, gebejost@bluewin.ch\, 033 676 31 23\nT
+ reffpunkt: wird noch bekannt gegeben\nKosten: Kosten fürs Essen und Getr
+ änke werden noch bekannt gegeben\ndie Kosten sind exklusiv Spesen der Tou
+ renleitung.\n\nWie bereits im vergangenen Jahr werden wir wieder im kleine
+ n Kreis (max 12 Pers.) gemeinsam den Jahreswechsel bei uns zu Hause zelebr
+ ieren. Mit feinem Essen\, Plaudern und Lotto spielen.\n\nDetails und Anmel
+ dung: https://vast-ch.github.io/belay-the-date/?event=2026-12-31-jeudisten
+ silvester
+URL:https://vast-ch.github.io/belay-the-date/?event=2026-12-31-jeudistensil
+ vester
+END:VEVENT
+BEGIN:VEVENT
+UID:944@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:SAC Silvester
+DESCRIPTION:(ausgebucht)\nLeitung: Dick Martin\, mardick@gmx.ch\, +41 78 75
+ 3 66 64\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date
+ /?event=944
+URL:https://vast-ch.github.io/belay-the-date/?event=944
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:1204@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:meet&greet
+LOCATION:vakant
+DESCRIPTION:Leitung: Fedrigo Andrea\, andrea.fedrigo1@gmail.com\, +41 79 91
+ 5 02 48\nTreffpunkt: vakant\nKosten: Getränk und Mahlzeiten\ndie Kosten s
+ ind exklusiv Spesen der Tourenleitung.\n\nMöchtest du\n\n- einen gemütli
+ chen Abend verbringen?\n\n- über gemachte Touren austauschen und vielleic
+ ht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemein
+ sam mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir 
+ treffen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge 
+ Interlaken Ost)\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-
+ the-date/?event=1204
+URL:https://vast-ch.github.io/belay-the-date/?event=1204
+END:VEVENT
+BEGIN:VEVENT
+UID:938@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;TZID=Europe/Zurich:20270130T170000
+SUMMARY:154. Hauptversammlung
+LOCATION:Kirchgemeindehaus Matten
+DESCRIPTION:Treffpunkt: Kirchgemeindehaus Matten\n\nFür die HV ohne Nachte
+ ssen braucht es keine Anmeldung.\n\nDetails und Anmeldung: https://vast-ch
+ .github.io/belay-the-date/?event=938
+URL:https://vast-ch.github.io/belay-the-date/?event=938
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-meetgreet@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:meet&greet
+LOCATION:vakant
+DESCRIPTION:Leitung: Fedrigo Andrea\, andrea.fedrigo1@gmail.com\, +41 79 91
+ 5 02 48\nTreffpunkt: vakant\nKosten: Getränk und Mahlzeit\ndie Kosten sin
+ d exklusiv Spesen der Tourenleitung.\n\nMöchtest du\n\n- einen gemütlich
+ en Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht
+  neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsa
+ m mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir tr
+ effen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge In
+ terlaken Ost)\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-th
+ e-date/?event=2027-02-05-meetgreet
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-05-meetgreet
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-meetgreet@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:meet&greet
+LOCATION:vakant
+DESCRIPTION:Leitung: Fedrigo Andrea\, andrea.fedrigo1@gmail.com\, +41 79 91
+ 5 02 48\nTreffpunkt: vakant\nKosten: Getränk und Mahlzeit\ndie Kosten sin
+ d exklusiv Spesen der Tourenleitung.\n\nMöchtest du\n\n- einen gemütlich
+ en Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht
+  neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsa
+ m mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir tr
+ effen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge In
+ terlaken Ost)\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-th
+ e-date/?event=2027-03-05-meetgreet
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-05-meetgreet
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-02-meetgreet@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:meet&greet
+LOCATION:vakant
+DESCRIPTION:Leitung: Fedrigo Andrea\, andrea.fedrigo1@gmail.com\, +41 79 91
+ 5 02 48\nTreffpunkt: vakant\nKosten: Getränk und Mahlzeit\ndie Kosten sin
+ d exklusiv Spesen der Tourenleitung.\n\nMöchtest du\n\n- einen gemütlich
+ en Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht
+  neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsa
+ m mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir tr
+ effen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge In
+ terlaken Ost)\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-th
+ e-date/?event=2027-04-02-meetgreet
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-04-02-meetgreet
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-07-meetgrill@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:meet&grill
+LOCATION:vakant
+DESCRIPTION:Leitung: Fedrigo Andrea\, andrea.fedrigo1@gmail.com\, +41 79 91
+ 5 02 48\nTreffpunkt: vakant\nKosten: Getränk\, Grillgut und Unkosten Plat
+ z\ndie Kosten sind exklusiv Spesen der Tourenleitung.\n\nMöchtest du\n\n-
+  einen gemütlichen Abend verbringen?\n\n- über gemachte Touren austausch
+ en und vielleicht neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n
+ \n- evtl gemeinsam mit andern Znacht essen?\n\n\n\n...dann komm doch ans m
+ eet&grill. Wir treffen uns beim Grillplatz ab 18.30 Uhr.\n\nDetails und An
+ meldung: https://vast-ch.github.io/belay-the-date/?event=2027-05-07-meetgr
+ ill
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-05-07-meetgrill
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-11-mitgliederversammlung@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Mitgliederversammlung
+LOCATION:Futura\, Kirchgemeindehaus Unterseen
+DESCRIPTION:Leitung: Vorstand\nTreffpunkt: Futura\, Kirchgemeindehaus Unter
+ seen\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?e
+ vent=2027-06-11-mitgliederversammlung
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-06-11-mitgliederve
+ rsammlung
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-02-meetgreet@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:meet&greet
+LOCATION:vakant
+DESCRIPTION:Leitung: Fedrigo Andrea\, andrea.fedrigo1@gmail.com\, +41 79 91
+ 5 02 48\nTreffpunkt: vakant\nKosten: Getränk und Mahlzeit\ndie Kosten sin
+ d exklusiv Spesen der Tourenleitung.\n\nMöchtest du\n\n- einen gemütlich
+ en Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht
+  neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsa
+ m mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir tr
+ effen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge In
+ terlaken Ost)\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-th
+ e-date/?event=2027-07-02-meetgreet
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-07-02-meetgreet
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-06-meetgreet@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:meet&greet
+LOCATION:vakant
+DESCRIPTION:Leitung: Fedrigo Andrea\, andrea.fedrigo1@gmail.com\, +41 79 91
+ 5 02 48\nTreffpunkt: vakant\nKosten: Getränk und Mahlzeit\ndie Kosten sin
+ d exklusiv Spesen der Tourenleitung.\n\nMöchtest du\n\n- einen gemütlich
+ en Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht
+  neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsa
+ m mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir tr
+ effen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge In
+ terlaken Ost)\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-th
+ e-date/?event=2027-08-06-meetgreet
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-08-06-meetgreet
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-03-meetgreet@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:meet&greet
+LOCATION:vakant
+DESCRIPTION:Leitung: Fedrigo Andrea\, andrea.fedrigo1@gmail.com\, +41 79 91
+ 5 02 48\nTreffpunkt: vakant\nKosten: Getränk und Mahlzeit\ndie Kosten sin
+ d exklusiv Spesen der Tourenleitung.\n\nMöchtest du\n\n- einen gemütlich
+ en Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht
+  neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsa
+ m mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir tr
+ effen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge In
+ terlaken Ost)\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-th
+ e-date/?event=2027-09-03-meetgreet
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-03-meetgreet
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-19-sonnenaufgangswanderunggemmenalphornundbrunch@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Sonnenaufgangswanderung Gemmenalphorn und Brunch
+LOCATION:Interlaken West
+DESCRIPTION:Kategorie: W/T3\nLeitung: Nyffeler Damaris\, damaris.nyffeler@s
+ ac-interlaken.ch\, +41 79 508 86 82\nTreffpunkt: Interlaken West\nKosten: 
+ Fahrtkosten Auto\, Niederhornbahn und Bus zurück zur Waldegg.\ndie Kosten
+  sind inklusiv Spesen der Tourenleitung.\n\nVon der Waldegg in der Dunkelh
+ eit Wanderung über die Chüematte auf das Gemmenalphorn. Beobachtung Sonn
+ enaufgang. Im Anschluss Wanderung über den Grat\, Burgfeldstand auf das N
+ iederhorn. Brunch im Berghaus Niederhorn.\n\nDetails und Anmeldung: https:
+ //vast-ch.github.io/belay-the-date/?event=2027-09-19-sonnenaufgangswanderu
+ nggemmenalphornundbrunch
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-19-sonnenaufgan
+ gswanderunggemmenalphornundbrunch
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-01-meetgreet@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:meet&greet
+LOCATION:vakant
+DESCRIPTION:Leitung: Fedrigo Andrea\, andrea.fedrigo1@gmail.com\, +41 79 91
+ 5 02 48\nTreffpunkt: vakant\nKosten: Getränk und Mahlzeit\ndie Kosten sin
+ d exklusiv Spesen der Tourenleitung.\n\nMöchtest du\n\n- einen gemütlich
+ en Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht
+  neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsa
+ m mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&greet. Wir tr
+ effen uns jeweils am 1. Freitag im Monat ab 18.30 im 3a (Jugendherberge In
+ terlaken Ost)\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-th
+ e-date/?event=2027-10-01-meetgreet
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-10-01-meetgreet
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-09-holzenmitgrizzlisundjoanwintrösch@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Holzen mit Grizzlis und JO an Wintrösch
+DESCRIPTION:Leitung: Meier Hanspeter\, meier@quicknet.ch\, +41 79 226 09 48
+ \, +41 33 822 09 06\n\nDetails und Anmeldung: https://vast-ch.github.io/be
+ lay-the-date/?event=2027-10-09-holzenmitgrizzlisundjoanwintr%C3%B6sch
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-10-09-holzenmitgri
+ zzlisundjoanwintr%C3%B6sch
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-10-kletternhogantmitjonachdemwinteröschholzen@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Klettern Hogant mit JO (nach dem Winterösch Holzen)
+DESCRIPTION:Kategorie: K/5c+\nLeitung: Wäny Martin\n\nDetails und Anmeldun
+ g: https://vast-ch.github.io/belay-the-date/?event=2027-10-10-kletternhoga
+ ntmitjonachdemwinter%C3%B6schholzen
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-10-10-kletternhoga
+ ntmitjonachdemwinter%C3%B6schholzen
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-30-surchabisabe@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Surchabis-Abe
+DESCRIPTION:Leitung: Burkhard Heinz\, surchabis@gmail.com\, +41 78 666 11 6
+ 9\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?even
+ t=2027-10-30-surchabisabe
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-10-30-surchabisabe
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-05-mitgliederversammlung@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Mitgliederversammlung
+LOCATION:Futura\, Kirchgemeindehaus Unterseen
+DESCRIPTION:Leitung: Vorstand\nTreffpunkt: Futura\, Kirchgemeindehaus Unter
+ seen\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?e
+ vent=2027-11-05-mitgliederversammlung
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-11-05-mitgliederve
+ rsammlung
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-13-tourenleiterundhüttenwartabend@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Tourenleiter- und Hüttenwartabend
+DESCRIPTION:Leitung: Tritten Res\n\nDetails und Anmeldung: https://vast-ch.
+ github.io/belay-the-date/?event=2027-11-13-tourenleiterundh%C3%BCttenwarta
+ bend
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-11-13-tourenleiter
+ undh%C3%BCttenwartabend
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-18-saclerzmittag@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:SAC-ler Zmittag
+DESCRIPTION:Leitung: Sterchi Annemarie\, pische@sunrise.ch\, +41 33 823 25 
+ 15\, +41 79 516 75 71\n\nDetails und Anmeldung: https://vast-ch.github.io/
+ belay-the-date/?event=2027-11-18-saclerzmittag
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-11-18-saclerzmitta
+ g
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-03-meetcheese@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:meet&cheese
+LOCATION:vakant
+DESCRIPTION:Leitung: Fedrigo Andrea\, andrea.fedrigo1@gmail.com\, +41 79 91
+ 5 02 48\nTreffpunkt: vakant\nKosten: Getränk und Mahlzeit\ndie Kosten sin
+ d exklusiv Spesen der Tourenleitung.\n\nMöchtest du\n\n- einen gemütlich
+ en Abend verbringen?\n\n- über gemachte Touren austauschen und vielleicht
+  neue planen?\n\n- andere SAC-Mitglieder kennen lernen?\n\n- evtl gemeinsa
+ m mit andern Znacht essen?\n\n\n\n...dann komm doch ans meet&cheese. Wir t
+ reffen uns am 1. Freitag des Monats im Zeichen des Käses.\n\nDetails und 
+ Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-12-03-meet
+ cheese
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-12-03-meetcheese
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-27-altjahrshöck@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Altjahrshöck
+DESCRIPTION:Leitung: Grizzlis\n\nDetails und Anmeldung: https://vast-ch.git
+ hub.io/belay-the-date/?event=2027-12-27-altjahrsh%C3%B6ck
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-12-27-altjahrsh%C3
+ %B6ck
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-silvesteraufwintrösch@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280102
+SUMMARY:Silvester auf Wintrösch
+DESCRIPTION:Leitung: Dick Martin\n\nDetails und Anmeldung: https://vast-ch.
+ github.io/belay-the-date/?event=2027-12-31-silvesteraufwintr%C3%B6sch
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-12-31-silvesterauf
+ wintr%C3%B6sch
+END:VEVENT
+END:VCALENDAR

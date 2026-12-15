@@ -1,0 +1,191 @@
+{
+  "app": {
+    "title": "Belay the Date",
+    "tagline": "Every tour and event of SAC Interlaken: find it, star it, put it in your calendar.",
+    "language": "Language",
+    "loadFailed": "The tours could not be loaded. Are you online? Reload the page, or look on sac-interlaken.ch directly."
+  },
+  "filters": {
+    "label": "Filters",
+    "search": "Search: tour, peak, leader, place ...",
+    "activities": "Activity",
+    "groups": "Group",
+    "open": "Sign-up open",
+    "multiDay": "Several days",
+    "starred": "Starred ({count})",
+    "count": "{count, plural, =0 {no events} one {# event} other {# events}}",
+    "showPast": "show past ones too",
+    "reset": "Clear all filters"
+  },
+  "view": {
+    "label": "View",
+    "list": "List",
+    "month": "Month"
+  },
+  "activity": {
+    "ski": "Ski tour",
+    "snowshoe": "Snowshoe",
+    "alpine": "Alpine tour",
+    "climbing": "Climbing",
+    "bouldering": "Bouldering",
+    "ice": "Ice climbing",
+    "hiking": "Hiking",
+    "bike": "Bike",
+    "course": "Course",
+    "cards": "Jass (cards)",
+    "social": "Get-together",
+    "meeting": "Assembly"
+  },
+  "group": {
+    "sektion": {
+      "name": "Section",
+      "about": "Tours and events of the whole section"
+    },
+    "jeudisten": {
+      "name": "Jeudisten",
+      "about": "The section's Thursday group: hikes T1 to T3"
+    },
+    "grizzlis": {
+      "name": "Grizzlis",
+      "about": "The climbing team: every Wednesday, indoors in winter, on rock in summer"
+    },
+    "jo": {
+      "name": "JO",
+      "about": "The youth organisation"
+    },
+    "fabe": {
+      "name": "Families",
+      "about": "Family mountaineering (FABE): climbing from 5, ski tours and mountaineering from 10 years"
+    }
+  },
+  "event": {
+    "days": "{count, plural, one {# day} other {# days}}",
+    "grade": "Grade"
+  },
+  "status": {
+    "past": "Over",
+    "full": "Booked out",
+    "waitlist": "Booked out, waiting list",
+    "notYet": "Not announced yet",
+    "deadlineSoon": "Sign up by {date}",
+    "deadlinePassed": "Sign-up closed {date}",
+    "online": "Online sign-up open",
+    "contact": "Sign up with the leader",
+    "noSignUp": "No sign-up"
+  },
+  "star": {
+    "add": "Star",
+    "remove": "Unstar",
+    "starred": "Starred"
+  },
+  "empty": {
+    "title": "Nothing going on here",
+    "text": "No events match these filters. Loosen them, or clear them all."
+  },
+  "month": {
+    "today": "Today",
+    "previous": "Previous month",
+    "next": "Next month",
+    "empty": "No events this month with these filters."
+  },
+  "detail": {
+    "signUpOnline": "Sign up with the SAC",
+    "openAusschreibung": "Announcement at the SAC",
+    "openClubPage": "On sac-interlaken.ch",
+    "share": "Share",
+    "copied": "Link copied",
+    "notPublished": "The announcement isn't online yet: details and sign-up will follow. Star it to find it again, or put it in your calendar already.",
+    "full": "This event is booked out.",
+    "waitlist": "This event is booked out, but there is a waiting list: sign up with the SAC to get on it.",
+    "about": "About",
+    "meetingPoint": "Meeting point",
+    "map": "Map",
+    "cost": "Cost",
+    "signUpBy": "Sign up by",
+    "signUpTo": "Sign up with",
+    "formAsks": "The form asks",
+    "leader": "Leader",
+    "pdf": "Announcement as PDF",
+    "source": "Everything from sac-interlaken.ch, copied daily. The SAC's announcement is what counts.",
+    "mailSubject": "Anmeldung: {title} ({date})"
+  },
+  "calendar": {
+    "ics": "Add to calendar",
+    "google": "Google Calendar",
+    "details": "Details and sign-up"
+  },
+  "subscribe": {
+    "button": "Subscribe",
+    "title": "The SAC tours in your calendar",
+    "liveTitle": "Subscribe: stays up to date",
+    "liveText": "Your calendar fetches new and changed tours by itself, every day. All events, or just one activity.",
+    "all": "All events",
+    "apple": "Subscribe",
+    "copy": "Copy link",
+    "fileTitle": "Download: a copy of now",
+    "fileText": "An .ics file for any calendar app. If the SAC changes something later, it stays as it is.",
+    "starred": "{count, plural, =0 {Starred (none yet)} one {# starred event} other {# starred events}}",
+    "visible": "{count, plural, one {# event from the list} other {# events from the list}}",
+    "starredName": "SAC Interlaken: starred",
+    "selectionName": "SAC Interlaken: selection"
+  },
+  "grade": {
+    "kind": {
+      "ski": "ski tour",
+      "snowshoe": "snowshoe tour",
+      "alpine": "alpine tour",
+      "climbing": "climbing",
+      "viaFerrata": "via ferrata",
+      "ice": "ice climbing",
+      "hiking": "hiking",
+      "bike": "mountain bike",
+      "trailrunning": "trail running",
+      "hikeAndFly": "hike & fly",
+      "geocaching": "geocaching",
+      "course": "course"
+    },
+    "level": {
+      "L": "easy",
+      "WS": "moderately difficult",
+      "ZS": "fairly difficult",
+      "S": "difficult",
+      "SS": "very difficult",
+      "AS": "extremely difficult",
+      "ES": "exceptionally difficult"
+    },
+    "t": {
+      "1": "Hiking: well-made paths",
+      "2": "Mountain hiking: a continuous path, some sure-footedness",
+      "3": "Demanding mountain hiking: exposed spots, good sure-footedness",
+      "4": "Alpine hiking: off the path, hands needed at times",
+      "5": "Demanding alpine hiking: easy climbing",
+      "6": "Difficult alpine hiking: climbing up to II"
+    },
+    "wt": {
+      "1": "Easy snowshoe hike",
+      "2": "Snowshoe hike",
+      "3": "Demanding snowshoe hike",
+      "4": "Snowshoe tour",
+      "5": "Alpine snowshoe tour",
+      "6": "Demanding alpine snowshoe tour"
+    },
+    "k": {
+      "1": "Via ferrata, easy",
+      "2": "Via ferrata, medium",
+      "3": "Via ferrata, fairly difficult",
+      "4": "Via ferrata, difficult",
+      "5": "Via ferrata, very difficult",
+      "6": "Via ferrata, extremely difficult"
+    },
+    "french": "Climbing grade (French scale)",
+    "forEveryone": "for everyone",
+    "easy": "easy",
+    "star": "The club's mark: the announcement says what it means"
+  },
+  "footer": {
+    "fresh": "As of {at}",
+    "unofficial": "An unofficial helper, not made by the SAC. What counts are the announcements on",
+    "pdf": "Annual programme as PDF",
+    "made": "Made with ❤️ and Ember.js"
+  }
+}

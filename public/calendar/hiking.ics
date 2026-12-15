@@ -1,0 +1,498 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vast.ch//Belay the Date//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAC Interlaken: hiking
+X-WR-TIMEZONE:Europe/Zurich
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-07-winterwanderungoderschneeschuhtour@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Winterwanderung oder Schneeschuhtour
+DESCRIPTION:Leitung: Hinz Ursula\, Ursula.hinz@gmail.com\, +41 77 423 22 44
+ \, 021 691 69 67\n\nDetails folgen\, je nach den Verhältnissen.\n\nDetail
+ s und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-01-0
+ 7-winterwanderungoderschneeschuhtour
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-01-07-winterwander
+ ungoderschneeschuhtour
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-schneeschuhtourchänelegg@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Schneeschuhtour Chänelegg
+LOCATION:wird noch bekanntgegeben
+DESCRIPTION:Kategorie: T 2\nLeitung: Jost Beatrice\, beatrice.jost47@bluewi
+ n.ch\, +41 33 676 31 32\, +41 79 648 23 36\nTreffpunkt: wird noch bekanntg
+ egeben\nKosten: Reise- und Einkehrkosten\ndie Kosten sind exklusiv Spesen 
+ der Tourenleitung.\n\nRundtour. Ab Mürren via Mittelberg zur Chänelegg u
+ nd Abstieg nach Mürren. ca 4 km\, auf und ab: 240 m ca. 2\,5 Std.\n\nDeta
+ ils und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-01
+ -21-schneeschuhtourch%C3%A4nelegg
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-01-21-schneeschuht
+ ourch%C3%A4nelegg
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-winterwanderungoderschneeschuhtour@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Winterwanderung oder Schneeschuhtour
+DESCRIPTION:Leitung: Wenger Ruth\, sissa@quicknet.ch\, +41 33 821 18 50\, +
+ 41 79 252 94 55\n\nDetails folgen\, je nach den Verhältnissen\n\nDetails 
+ und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-01-28-
+ winterwanderungoderschneeschuhtour
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-01-28-winterwander
+ ungoderschneeschuhtour
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-schneeschuhtourbeigrindelwald@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Schneeschuhtour bei Grindelwald
+LOCATION:wird noch bekannt gegeben
+DESCRIPTION:Kategorie: T 1 und T 2\nLeitung: Jost Beatrice\, beatrice.jost4
+ 7@bluewin.ch\, +41 33 676 31 32\, +41 79 648 23 36\nTreffpunkt: wird noch 
+ bekannt gegeben\nKosten: Kosten für Reise und Einkehr\ndie Kosten sind ex
+ klusiv Spesen der Tourenleitung.\n\nJe nach Schneeverhältnissen machen wi
+ r den Aspentrail zur Brandegg\, oder Brandegg - Holenstein\n\nDetails und 
+ Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-02-11-schn
+ eeschuhtourbeigrindelwald
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-11-schneeschuht
+ ourbeigrindelwald
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-winterwanderungheiligenschwendibluemeaeschlen@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Winterwanderung Heiligenschwendi - Blueme - Aeschlen
+DESCRIPTION:Kategorie: W/T1-T2\nLeitung: Tritten Res\, tritten.res@bluewin.
+ ch\, +41 79 209 40 95\n\nVon der Heiligenschwendi wandern wir zur Blueme u
+ nd dann hinab nach Aeschlen.\n\nDetails folgen im Chat.\n\nDetails und Anm
+ eldung: https://vast-ch.github.io/belay-the-date/?event=2027-02-18-winterw
+ anderungheiligenschwendibluemeaeschlen
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-18-winterwander
+ ungheiligenschwendibluemeaeschlen
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-schneeschuhwandernimurnerlandzweitägig34märz27@belay-the-d
+ ate
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:Schneeschuhwandern im Urnerland (zweitägig) 3./4. März 27
+LOCATION:wird noch bekannt gegeben
+DESCRIPTION:Kategorie: T 1 und T 2\nLeitung: Jost Beatrice\, beatrice.jost4
+ 7@bluewin.ch\, +41 33 676 31 32\, +41 79 648 23 36\nTreffpunkt: wird noch 
+ bekannt gegeben\nKosten: wird noch bekannt gegeben\ndie Kosten sind exklus
+ iv Spesen der Tourenleitung.\n\nAm 1. Tag Schneeschuhtour am Arnisee mit 
+ Übernachten im Alpenblick (Arni). Am 2. Tag Fahrt nach Schattdorf und mit
+  Bahn zum Haldi. Dort machen wir den ausgeschilderten Schneeschuhtrail. N
+ ähere Angaben und Übernachtungskosten folgen später\n\nDetails und Anme
+ ldung: https://vast-ch.github.io/belay-the-date/?event=2027-03-03-schneesc
+ huhwandernimurnerlandzweit%C3%A4gig34m%C3%A4rz27
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-03-schneeschuhw
+ andernimurnerlandzweit%C3%A4gig34m%C3%A4rz27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-18-vondenaprikosenblütenzudenadonisröschen@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Von den Aprikosenblüten zu den Adonisröschen
+LOCATION:wird noch bekanntgegeben
+DESCRIPTION:Kategorie: W/ T 1 - T 2\nLeitung: Jost Beatrice\, beatrice.jost
+ 47@bluewin.ch\, +41 79 648 23 36\, +41 33 676 31 32\nTreffpunkt: wird noch
+  bekanntgegeben\nKosten: Reise- und Einkehrkosten\ndie Kosten sind exklusi
+ v Spesen der Tourenleitung.\n\nSchöne Wanderung von Saxon durch die Aprik
+ osenkulturen und via Adonisröschenweg nach Charrat.\n\nca 8\,8 km 350 m a
+ uf- und abwärts\, ca. 4\,5 Std. in eher gemütlichen Tempo. Die Tour kann
+  am Schluss abgekürzt werden.\n\nLeider ca 1/4 der Strecke auf Asphalt.\n
+ \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2
+ 027-03-18-vondenaprikosenbl%C3%BCtenzudenadonisr%C3%B6schen
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-18-vondenapriko
+ senbl%C3%BCtenzudenadonisr%C3%B6schen
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-25-winterwanderungoderschneeschuhtour@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Winterwanderung oder Schneeschuhtour
+DESCRIPTION:Leitung: Gilgen Barbara\, b.gilgen@bluewin.ch\, +41 33 823 08 4
+ 4\n\nDetails folgen\, je nach den Verhältnissen.\n\nDetails und Anmeldung
+ : https://vast-ch.github.io/belay-the-date/?event=2027-03-25-winterwanderu
+ ngoderschneeschuhtour
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-25-winterwander
+ ungoderschneeschuhtour
+END:VEVENT
+BEGIN:VEVENT
+UID:1226@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Karfreitagswanderung
+LOCATION:wird noch bekannt gegeben
+DESCRIPTION:Kategorie: W/ T 1 und T 2\nLeitung: Jost Beatrice\, beatrice.jo
+ st47@bluewin.ch\, +41 33 676 31 32\, +41 79 648 23 36\nTreffpunkt: wird no
+ ch bekannt gegeben\nKosten: Einkehr- und Reisekosten\ndie Kosten sind exkl
+ usiv Spesen der Tourenleitung.\n\nJe nach Verhältnissen eine schöne\, ca
+  4-stündige Wanderung im Baselbiet\, im Aargauerjura oder im Wallis (Haup
+ ttal) im Bereich von T 1 – T2.\n\nDetails und Anmeldung: https://vast-ch
+ .github.io/belay-the-date/?event=1226
+URL:https://vast-ch.github.io/belay-the-date/?event=1226
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-15-wanderungimemmental@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Wanderung im Emmental
+LOCATION:wird noch bekannt gegeben
+DESCRIPTION:Kategorie: W/ T 1 - T 2\nLeitung: Jost Beatrice\, beatrice.jost
+ 47@bluewin.ch\, +41 79 648 23 36\, +41 33 676 31 32\nTreffpunkt: wird noch
+  bekannt gegeben\nKosten: Reise und Einkehrkosten\ndie Kosten sind exklusi
+ v Spesen der Tourenleitung.\n\nZiel wird noch bekannt gegeben\, je nach Ve
+ rhältnissen T 1 und T 2\n\nDetails und Anmeldung: https://vast-ch.github.
+ io/belay-the-date/?event=2027-04-15-wanderungimemmental
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-04-15-wanderungime
+ mmental
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-27-freundschaftstreffenmitdemsacoberaargau@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Freundschaftstreffen mit dem SAC Oberaargau
+DESCRIPTION:Kategorie: W/T1-T2\nLeitung: Hinz Ursula\, Ursula.hinz@gmail.co
+ m\, +41 77 423 22 44\, 021 691 69 67\n\nWanderung zu den Giessbachfällen.
+ \n\nFür die Gemütlichen gehts dem Seeufer entlang\; die anderen nehmen e
+ ine höher gelegene Route nach Bramisegg\, fahren ein Stück mit dem Bus u
+ nd treffen dieanderen beim Hotel Giessbach\,\n\nDetails und Anmeldung: htt
+ ps://vast-ch.github.io/belay-the-date/?event=2027-05-27-freundschaftstreff
+ enmitdemsacoberaargau
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-05-27-freundschaft
+ streffenmitdemsacoberaargau
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-03-zudenrhododendronblütenimselegermoor@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Zu den Rhododendronblüten im Seleger Moor
+LOCATION:wird noch bekanntgegeben
+DESCRIPTION:Kategorie: T 1 und T 2\nLeitung: Jost Beatrice\, beatrice.jost4
+ 7@bluewin.ch\, +41 33 676 31 32\, +41 79 648 23 36\nTreffpunkt: wird noch 
+ bekanntgegeben\nKosten: Reise- und Einkehrkosten\ndie Kosten sind exklusiv
+  Spesen der Tourenleitung.\n\nHauptziel ist die wunderschöne Parkanlage m
+ it den fantastisch blühenden Rhododendren. Bei gutem Wetter werden wir no
+ ch eine kleine Wanderung anfügen. Bei weniger schönem Wetter besuchen wi
+ r einfach den Park.\n\nDer Ausflug findet bei jedem Wetter statt! Frühzei
+ tig Tageskarten reservieren für dieses Datum!!!!\n\nDetails und Anmeldung
+ : https://vast-ch.github.io/belay-the-date/?event=2027-06-03-zudenrhododen
+ dronbl%C3%BCtenimselegermoor
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-06-03-zudenrhodode
+ ndronbl%C3%BCtenimselegermoor
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-06-rundumswiriehoreabstecheraufdengipfel@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Rund ums Wiriehore\, Abstecher auf den Gipfel
+LOCATION:wird in der Ausschreibung mitgeteilt
+DESCRIPTION:Kategorie: W / T3\nLeitung: Guggisberg Barbara\, barbara.guggis
+ berg@bluewin.ch\, +41 79 732 00 89\, +41 33 822 99 12\nTreffpunkt: wird in
+  der Ausschreibung mitgeteilt\nKosten: Billette\, Anteil Spesen Tourenleit
+ erin\ndie Kosten sind exklusiv Spesen der Tourenleitung.\n\nAbwechslungsre
+ iche Wanderung im Bergfrühling mit herrlicher Aussicht.\n\nAufstieg ab Be
+ rgstation Nüegg via Wirie\, Wiriehore 2304m\, Pass P. 2032\, Abendmatte\,
+  Schwarzenberg\, Nüegg\n\nAuf-/Abstieg je ca. 1000m\, 5 Std.\n\nDetails u
+ nd Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-06-06-r
+ undumswiriehoreabstecheraufdengipfel
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-06-06-rundumswirie
+ horeabstecheraufdengipfel
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-12-hikeundfly@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:Hike und Fly
+DESCRIPTION:Kategorie: HF\nLeitung: Nyffeler Christian\n\nDetails und Anmel
+ dung: https://vast-ch.github.io/belay-the-date/?event=2027-06-12-hikeundfl
+ y
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-06-12-hikeundfly
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-20-wanderungjenachverhältnisse@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Wanderung je nach Verhältnisse
+DESCRIPTION:Kategorie: W1-3\nLeitung: Sterchi Annemarie\, pische@sunrise.ch
+ \, +41 33 823 25 15\, +41 79 516 75 71\nKosten: wird bei Ausschreibung mit
+ geteilt\ndie Kosten sind exklusiv Spesen der Tourenleitung.\n\nDetails und
+  Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-06-20-wan
+ derungjenachverh%C3%A4ltnisse
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-06-20-wanderungjen
+ achverh%C3%A4ltnisse
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-04-kultourhabkernhohgantkemmeribodenbad@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:KulTour Habkern - Hohgant - Kemmeribodenbad
+LOCATION:Interlaken West
+DESCRIPTION:Kategorie: W/T2/T3\nLeitung: Nyffeler Damaris\, damaris.nyffele
+ r@sac-interlaken.ch\, +41 79 508 86 82\nTreffpunkt: Interlaken West\nKoste
+ n: lediglich Reisekosten\ndie Kosten sind exklusiv Spesen der Tourenleitun
+ g.\n\nVon Habkern via Trobach und Haglätsch auf den Hohgant. Je nach Zeit
+  liegt noch ein Abstecher auf den Furggegütsch drin. Im Anschluss via Hoh
+ ganthütte ins Kemmeribodenbad. Rückreise mit dem ÖV. Während den Pause
+ n werden Sagen und Geschichten aus dem Buch Magisches Berner Oberland vorg
+ elesen.\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date
+ /?event=2027-07-04-kultourhabkernhohgantkemmeribodenbad
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-07-04-kultourhabke
+ rnhohgantkemmeribodenbad
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-04-wanderwocheimgebietlenzerheidevalbellaundparcela@belay-the-d
+ ate
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270711
+SUMMARY:Wanderwoche im Gebiet Lenzerheide/Valbella und Parc Ela
+LOCATION:wird noch bekannt gegeben
+DESCRIPTION:Kategorie: W/ T 1 - T 3\nLeitung: Jost Beatrice\, gebejost@blue
+ win.ch\, 033 676 31 23\nTreffpunkt: wird noch bekannt gegeben\nKosten: sie
+ he oben\ndie Kosten sind inklusiv Spesen der Tourenleitung.\n\nWir werden 
+ mit einem einheimischen Wanderleiter unterwegs sein. Er hat die „Oberauf
+ sicht“ und wird mehrheitlich mit den Flotten unterwegs sein. Für die Mi
+ ttleren hat er mir Wandervorschläge ausgearbeitet. Sie sind immer im glei
+ chen Zielgebiet wie die Touren der Flotten\, aber etwas einfacher und kür
+ zer. Die Wanderungen sind alle zwischen T1 und T3 und bis auf eine in höh
+ eren Gebieten geplant wegen der Hitze. Wir wohnen in Bergün (1365 m) im H
+ otel Ladina und haben ab max. 16 Personen das ganze Hotel für uns. Die Ko
+ stenberechnung ist noch nicht definitiv\, weil noch gewisse Angaben fehlen
+ . Sie könnten ca zwischen Fr. 1150.- und 1250.- liegen pro Pers. im DZ mi
+ t Halbpension und mit den Kosten für den Wanderleiter. 2 der 3 Einzelzimm
+ er sind bereits vergeben und kosten natürlich mehr.\n\nAnmeldung per Mail
+  sofort bis spätestens Ende Dez. 26 an gebejost@bluewin.ch\n\nDetails und
+  Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-07-04-wan
+ derwocheimgebietlenzerheidevalbellaundparcela
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-07-04-wanderwochei
+ mgebietlenzerheidevalbellaundparcela
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-10-simmenfällesiebenbrunnenoberlaubhorniffigen@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Simmenfälle\, Sieben Brunnen\, Oberlaubhorn\, Iffigen
+LOCATION:08.12 h\, Spiez Bh\, Gl. 2AB
+DESCRIPTION:Kategorie: W/ T3 / mittel\nLeitung: Tritten Res\, tritten.res@b
+ luewin.ch\, +41 79 209 40 95\nTreffpunkt: 08.12 h\, Spiez Bh\, Gl. 2AB\nKo
+ sten: Ab Interlaken mit Halbtax-Abo CHF 41.20\ndie Kosten sind exklusiv Sp
+ esen der Tourenleitung.\n\nDas ist der Klassiker an der Lenk mit schönen 
+ Naturelebnisse und zwei Kraftorte.\n\nSimmenfälle - Sibe Brünne - Langer
+ matte - Oberlauborn (Herrliche Rundsicht) Bergbeitzli Langermatte - Iffige
+ nalp. Bus ab 17.00 Uhr via Lenk\, Zweisimmen\, Spiez nach Interlaken.\n\n\
+ n\n4h 45 Min. Wanderzeit\n\n11.4 Km\n\n1'000m Aufstieg\n\n530 m Abstieg\n\
+ nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=20
+ 27-07-10-simmenf%C3%A4llesiebenbrunnenoberlaubhorniffigen
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-07-10-simmenf%C3%A
+ 4llesiebenbrunnenoberlaubhorniffigen
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-14-wanderunggehrihorn@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Wanderung Gehrihorn
+LOCATION:folgt
+DESCRIPTION:Kategorie: W/T2-T3\nLeitung: Grob Andrea Maria\, redaktion@sac-
+ interlaken.ch\, +41 79 787 50 14\nTreffpunkt: folgt\nKosten: folgt\ndie Ko
+ sten sind exklusiv Spesen der Tourenleitung.\n\nSesselbahn von Kiental nac
+ h Ramslauenen. Rundwanderung: Ramslauenen – Alp Furggi – Gehrihorn –
+  Grathütte – Ramslauenen (ohne Giesengrat)\n\nWanderzeit rund 4h40\, au
+ fwärts und abwärts rund 900 hm\n\nDetails und Anmeldung: https://vast-ch
+ .github.io/belay-the-date/?event=2027-08-14-wanderunggehrihorn
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-08-14-wanderunggeh
+ rihorn
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-19-vomlacdedixumdenmontblava@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Vom Lac de Dix um den Mont Blava
+DESCRIPTION:Kategorie: W/T2\nLeitung: Hinz Ursula\, Ursula.hinz@gmail.com\,
+  021 691 69 67\, +41 77 423 22 44\nKosten: Reisekosten.\ndie Kosten sind e
+ xklusiv Spesen der Tourenleitung.\n\nDistanz 9 km\, ca 640 m Aufstieg\, 64
+ 0 m Abstieg\, ca 4 - 4.5 Stunden reine Gehzeit.\n\nDetails folgen\, je nac
+ h den Verhältnissen\n\nDetails und Anmeldung: https://vast-ch.github.io/b
+ elay-the-date/?event=2027-08-19-vomlacdedixumdenmontblava
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-08-19-vomlacdedixu
+ mdenmontblava
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-22-augstbordregion@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Augstbordregion
+LOCATION:wird in der Ausschreibung mitgeteilt
+DESCRIPTION:Kategorie: W / T3\nLeitung: Guggisberg Barbara\, barbara.guggis
+ berg@bluewin.ch\, +41 33 822 99 12\, +41 79 732 00 89\nTreffpunkt: wird in
+  der Ausschreibung mitgeteilt\nKosten: Billette Zug und Seilbahn Unterbäc
+ h/Brand\, Postauto ab Moosalp\, Anteil Spesen Tourenleiterin\ndie Kosten s
+ ind exklusiv Spesen der Tourenleitung.\n\nBergwanderung hoch über dem Rho
+ netal/Mattertal mit Panorama Blick auf die Walliser und Berner Alpen\n\nAu
+ fstieg ab Brand\, Violenhorn 2876m\, Option Augstbordhorn 2972m\, Abstieg 
+ auf Moosalp\n\nAufstieg 1300m\, Abstieg 840m\, 5 1/4 Std. (Augstbordhorn p
+ lus 1 Std.)\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-
+ date/?event=2027-08-22-augstbordregion
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-08-22-augstbordreg
+ ion
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-wandertageimvaldanniviers@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270910
+SUMMARY:Wandertage im Val d'Anniviers
+LOCATION:wird noch bekanntgegeben
+DESCRIPTION:Kategorie: W/ T 1 - T 3\nLeitung: Jost Beatrice\, gebejost@blue
+ win.ch\, 033 676 31 23\nTreffpunkt: wird noch bekanntgegeben\nKosten: werd
+ en folgen\, wenn wir alle Angaben haben.\ndie Kosten sind inklusiv Spesen 
+ der Tourenleitung.\n\nWir werden an vier Tagen wunderschöne Wanderungen u
+ nternehmen. Ursula Hinz wird mit den Flotten unterwegs sein\, ich mit den 
+ Mittleren.\n\nDa das Hotel Beausite in St. Luc über viele Zimmer verfügt
+ \, können sich auch Gemütliche anmelden\, welche dann vor allem die Auss
+ ichtspunkte mit den Bergbahnen besuchen und Spaziergänge unternehmen kön
+ nten. Mehr Infos über Kosten und die Wanderungen folgen später.\n\nAnmel
+ dungen ab sofort und bis Ende Januar 2027 per Mail an gebejost@bluewin.ch.
+ \n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event
+ =2027-09-06-wandertageimvaldanniviers
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-06-wandertageim
+ valdanniviers
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-11-trailrunningschnellwandernfründenhütte@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:Trailrunning/Schnellwandern Fründenhütte
+DESCRIPTION:Kategorie: TR\nLeitung: Anderegg Beat\n\nDetails und Anmeldung:
+  https://vast-ch.github.io/belay-the-date/?event=2027-09-11-trailrunningsc
+ hnellwandernfr%C3%BCndenh%C3%BCtte
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-11-trailrunning
+ schnellwandernfr%C3%BCndenh%C3%BCtte
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-12-allmenalpbunderspitzaadelboden@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Allmenalp - Bunderspitz - Aadelboden
+LOCATION:Bahnhof Spiez\, Gleis 3 CD\, 8:12 Abfahrt Kandersteg
+DESCRIPTION:Kategorie: W/ T3 / mittel\nLeitung: Tritten Res\, tritten.res@b
+ luewin.ch\, +41 79 209 40 95\nTreffpunkt: Bahnhof Spiez\, Gleis 3 CD\, 8:1
+ 2 Abfahrt Kandersteg\nKosten: ca. CHF 40.- mit Halbtax-Abo ab Interlaken\,
+  Kandersteg\, Allmenalp und retour ab Adelboden\ndie Kosten sind exklusiv 
+ Spesen der Tourenleitung.\n\nStille Bergwanderung über blumenreiche Alpen
+ . Von der Allmenalb ob Kandersteg in westlicher Richtung durch das Tal hin
+ auf auf den Bunderspitz. Von dort über die Bunderalp nach Adelboden.\n\n4
+  h 30 min Wanderzeit\n\n740m Aufstieg\n\n1100m Abstieg\n\nDetails und Anme
+ ldung: https://vast-ch.github.io/belay-the-date/?event=2027-09-12-allmenal
+ pbunderspitzaadelboden
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-12-allmenalpbun
+ derspitzaadelboden
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-19-sonnenaufgangswanderunggemmenalphornundbrunch@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Sonnenaufgangswanderung Gemmenalphorn und Brunch
+LOCATION:Interlaken West
+DESCRIPTION:Kategorie: W/T3\nLeitung: Nyffeler Damaris\, damaris.nyffeler@s
+ ac-interlaken.ch\, +41 79 508 86 82\nTreffpunkt: Interlaken West\nKosten: 
+ Fahrtkosten Auto\, Niederhornbahn und Bus zurück zur Waldegg.\ndie Kosten
+  sind inklusiv Spesen der Tourenleitung.\n\nVon der Waldegg in der Dunkelh
+ eit Wanderung über die Chüematte auf das Gemmenalphorn. Beobachtung Sonn
+ enaufgang. Im Anschluss Wanderung über den Grat\, Burgfeldstand auf das N
+ iederhorn. Brunch im Berghaus Niederhorn.\n\nDetails und Anmeldung: https:
+ //vast-ch.github.io/belay-the-date/?event=2027-09-19-sonnenaufgangswanderu
+ nggemmenalphornundbrunch
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-19-sonnenaufgan
+ gswanderunggemmenalphornundbrunch
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-25-weinwanderungneuenburgersee@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Weinwanderung Neuenburgersee
+DESCRIPTION:Kategorie: W/ T1/T2\nLeitung: Gmür Robert\, robert.gmuer@sac-i
+ nterlaken.ch\, +41 79 319 54 13\n\nDetails und Anmeldung: https://vast-ch.
+ github.io/belay-the-date/?event=2027-09-25-weinwanderungneuenburgersee
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-25-weinwanderun
+ gneuenburgersee
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-14-suonenwanderungbeigrächen@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Suonenwanderung bei Grächen
+DESCRIPTION:Kategorie: T1/T2\nLeitung: Hinz Ursula\, Ursula.hinz@gmail.com\
+ , +41 77 423 22 44\, 021 691 69 67\nKosten: Reisekosten ÖV\ndie Kosten si
+ nd exklusiv Spesen der Tourenleitung.\n\nWir wandern gemütlich durch lich
+ ten Wald und geniessen die Aussicht und die Herbstfarben.\n\nLänge ca 11 
+ km\, Auf- und Abstieg je 350 m\, reine Wanderzeit ca. 3\,5 - 4 h\n\nDetail
+ s und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-10-1
+ 4-suonenwanderungbeigr%C3%A4chen
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-10-14-suonenwander
+ ungbeigr%C3%A4chen
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-23-geocachingweekendbürchenvs@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271025
+SUMMARY:Geocaching Weekend Bürchen VS
+DESCRIPTION:Kategorie: GC\nLeitung: Gmür Robert\, robert.gmuer@sac-interla
+ ken.ch\, +41 79 319 54 13\n\nTourenleitung Monika Balmer\, Noldi Zwahlen\,
+  Roby Gmür\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-
+ date/?event=2027-10-23-geocachingweekendb%C3%BCrchenvs
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-10-23-geocachingwe
+ ekendb%C3%BCrchenvs
+END:VEVENT
+END:VCALENDAR

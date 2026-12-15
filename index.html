@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de" class="h-full">
+  <head>
+    <meta charset="utf-8" />
+    <title>Belay the Date</title>
+    <meta
+      name="description"
+      content="Belay the Date: alle Touren und Anlässe der SAC Sektion Interlaken. Finden, filtern, merken, in den Kalender eintragen und direkt beim SAC anmelden."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#e0f2fe" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon-180x180.png" />
+    <!-- Dark when the system is: before the first paint, so nothing flashes -->
+    <script>
+      (function () {
+        var dark = window.matchMedia('(prefers-color-scheme: dark)');
+        var set = function () {
+          document.documentElement.classList.toggle('dark', dark.matches);
+        };
+        set();
+        dark.addEventListener('change', set);
+      })();
+    </script>
+  </head>
+  <body class="min-h-full">
+    <script type="module">
+      import Application from './app/app.ts';
+      import environment from './app/config/environment.ts';
+
+      Application.create(environment.APP);
+    </script>
+    <!-- Not in app.ts: the tests run the app without a service worker -->
+    <script type="module">
+      import './app/pwa.ts';
+    </script>
+  </body>
+</html>

@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vast.ch//Belay the Date//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAC Interlaken: course
+X-WR-TIMEZONE:Europe/Zurich
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1330@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Tour planen mit der Plattform Skitouren-Guru
+LOCATION:Futura (Kirchgemeindehaus Unterseen)\, Beginn 18.30h
+DESCRIPTION:Kategorie: Ausbildung\nLeitung: Eymann Claudia\, claudia.eymann
+ @sac-interlaken.ch\, +41 33 822 68 45\, +41 76 422 68 45\nTreffpunkt: Futu
+ ra (Kirchgemeindehaus Unterseen)\, Beginn 18.30h\nKosten: Für aktive Tour
+ enleiterInnen gratis.\n\nSektions-Mitglieder Fr. 10.-\n\nJO: Fr. 5.-\n\nNi
+ cht Sektionsmitglieder Fr. 30.-\ndie Kosten sind inklusiv Spesen der Toure
+ nleitung.\n\nDer Entwlickler und Betreiber Günter Schmudlach stellt das P
+ rojekt vor. - Was bietet die Plattform?\n\n- Wie nutzt man sie?\n\n- Wie f
+ unktioniert Skitourenguru?\n\n- Worin liegen Chancen und Risiken der Platt
+ form?\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?
+ event=1330
+URL:https://vast-ch.github.io/belay-the-date/?event=1330
+END:VEVENT
+BEGIN:VEVENT
+UID:999@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Ausbildungstag Winter
+DESCRIPTION:Kategorie: Ausbildung*\nLeitung: Schoch Monika\, monika.schoch@
+ bluewin.ch\, +41 33 822 39 93\, +41 79 756 02 81\n\nDetails und Anmeldung:
+  https://vast-ch.github.io/belay-the-date/?event=999
+URL:https://vast-ch.github.io/belay-the-date/?event=999
+END:VEVENT
+BEGIN:VEVENT
+UID:1293@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Ausbildungs-WE Skihochtouren
+DESCRIPTION:Kategorie: S/ZS*\nLeitung: Urfer Stefan\, stefan.urfer@gmx.ch\,
+  +41 79 481 61 20\n\nDetails und Anmeldung: https://vast-ch.github.io/bela
+ y-the-date/?event=1293
+URL:https://vast-ch.github.io/belay-the-date/?event=1293
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-01-kletterninderregionmitausbildung@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Klettern in der Region mit Ausbildung
+DESCRIPTION:Kategorie: K\nLeitung: Hosner Felix\n\nDetails und Anmeldung: h
+ ttps://vast-ch.github.io/belay-the-date/?event=2027-05-01-kletterninderreg
+ ionmitausbildung
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-05-01-kletterninde
+ rregionmitausbildung
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-23-ausbildungstagsommer@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Ausbildungstag Sommer
+DESCRIPTION:Kategorie: H*\nLeitung: Nyffeler Christian\, ch_nyffeler@me.com
+ \, +41 79 573 80 56\n\nSchwerpunkt\n\nDetails und Anmeldung: https://vast-
+ ch.github.io/belay-the-date/?event=2027-05-23-ausbildungstagsommer
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-05-23-ausbildungst
+ agsommer
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-13-weiterbildungfürtourenleitende@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Weiterbildung für Tourenleitende
+DESCRIPTION:Kategorie: Ausbildung\nLeitung: Hosner Felix\, datenschutz@sac-
+ interlaken.ch\, +41 31 782 12 01\, +41 79 285 35 01\n\nWeiterbildung am Na
+ chmittag vor dem Tourenleiter- und Hüttenwartabend\, Thema noch offen\n\n
+ Details und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=202
+ 7-11-13-weiterbildungf%C3%BCrtourenleitende
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-11-13-weiterbildun
+ gf%C3%BCrtourenleitende
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-12-skitechnikkurs@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Skitechnikkurs
+DESCRIPTION:Kategorie: S/L\nLeitung: Anderegg Beat\, jo@sac-interlaken.ch\,
+  +41 79 693 86 75\n\nDetails und Anmeldung: https://vast-ch.github.io/bela
+ y-the-date/?event=2027-12-12-skitechnikkurs
+URL:https://vast-ch.github.io/belay-the-date/?event=2027-12-12-skitechnikku
+ rs
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-14-einsteigerkursskitouren@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280117
+SUMMARY:Einsteigerkurs Skitouren
+DESCRIPTION:Kategorie: S/WS*\nLeitung: Grossniklaus Kaspar\n\nDetails und A
+ nmeldung: https://vast-ch.github.io/belay-the-date/?event=2028-01-14-einst
+ eigerkursskitouren
+URL:https://vast-ch.github.io/belay-the-date/?event=2028-01-14-einsteigerku
+ rsskitouren
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-23-ausbildungstagwinter@belay-the-date
+DTSTAMP:20261215T224620Z
+DTSTART;VALUE=DATE:20280123
+DTEND;VALUE=DATE:20280124
+SUMMARY:Ausbildungstag Winter
+DESCRIPTION:Kategorie: Ausbildung*\nLeitung: Schoch Monika\, monika.schoch@
+ bluewin.ch\, +41 79 756 02 81\, +41 33 822 39 93\n\nDetails und Anmeldung:
+  https://vast-ch.github.io/belay-the-date/?event=2028-01-23-ausbildungstag
+ winter
+URL:https://vast-ch.github.io/belay-the-date/?event=2028-01-23-ausbildungst
+ agwinter
+END:VEVENT
+END:VCALENDAR

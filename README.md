@@ -1,0 +1,76 @@
+# Belay the Date
+
+**Every tour and event of SAC Sektion Interlaken: find it, star it, put it in
+your calendar, and sign up with the club in one click.**
+
+![The list, the month and an open tour, on a phone](docs/screenshots.jpg)
+
+The club's own calendar is spread over several pages (Termine, Ausschreibungen,
+Jahresprogramm, the Jeudisten, Grizzli and FABE calendars), each with a
+different layout, a dropdown that reloads the page, and details hidden behind
+a ⋮. Belay the Date puts them together in one place:
+
+- **One list for the whole year**, month by month, from today on (past ones
+  on request), merged from all six pages of the club's site.
+- **Filters that show their count**: activity (ski tour, snowshoe, alpine,
+  climbing, ...), group (Section, Jeudisten, Grizzlis, JO, Families), _sign-up
+  open_, _several days_, _starred_, and a search over title, leader, place and
+  text. All of it lives in the URL, so a filtered view can be shared.
+- **A month view** to see clashes and free weekends.
+- **Each event in full**: date and duration, what the grade means (SAC
+  scales), meeting point with a map, cost, what the form asks, the leader with
+  a mail already addressed, the PDF, and where it stands: _online sign-up
+  open_, _sign up by ..._, _booked out_, _waiting list_, _not announced yet_.
+- **Sign up with the SAC**: the button opens the club's Ausschreibung with
+  this event unfolded and its form ready (the club's form has a reCAPTCHA, so
+  signing up stays on its site).
+- **In your calendar**: one event as .ics or Google Calendar, the starred ones
+  or the current list as a file, or a **subscription** (all events, or one
+  activity) that updates itself every day.
+- **Star** events to keep a shortlist (in this browser).
+- German and English, light and dark, a phone first, installable (PWA),
+  works offline with the last data it saw.
+
+It's unofficial: the club's announcements are what counts.
+
+## How it works
+
+The club's site sends no CORS headers, so a browser can't read it. Instead,
+`scripts/scrape.ts` reads the six pages (sequentially, about 8 MB, once a day)
+and writes:
+
+- `public/data/events.json`: every event (`app/events/types.ts`)
+- `public/calendar/*.ics`: the feeds to subscribe to, all and per activity
+
+GitHub Actions runs it every morning and on every push, then tests, builds
+and publishes to GitHub Pages (`.github/workflows/pages.yml`). If the club's
+site is down, the last data in the repo is published.
+
+## Stack
+
+[Ember.js](https://emberjs.com) 7 (Vite, Embroider, strict mode `.gts`,
+TypeScript, Glint), [Tailwind CSS](https://tailwindcss.com) 4,
+[Frontile](https://frontile.dev) components, ember-intl,
+vite-plugin-pwa, [cheerio](https://cheerio.js.org) for the scraper.
+
+## Develop
+
+```sh
+pnpm install
+pnpm scrape        # fresh data from sac-interlaken.ch (optional)
+pnpm start         # http://localhost:4200
+pnpm lint
+pnpm test          # Node tests (dates, filters, grades, ics, translations) and the app
+pnpm screenshot    # remake docs/screenshots.jpg
+```
+
+## Layout
+
+- `app/events/`: plain TypeScript, no Ember: types, German date parsing,
+  activity and group guessing, filters, status, grade explanations, iCalendar.
+  Shared by the scraper, the app and the Node tests.
+- `app/services/`: `events` (the data), `calendar` (filters, view and open
+  event, synced to the URL), `starred`, `locale`.
+- `app/components/`: the header, filter bar, list, month view, event card and
+  drawer, subscribe dialog.
+- `translations/`: `de.json` (the reference) and `en.json`.
