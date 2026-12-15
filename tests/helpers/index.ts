@@ -28,8 +28,8 @@ function forget() {
   }
   window.history.replaceState(null, '', url);
   try {
-    window.localStorage.removeItem('belay-the-date:locale');
-    window.localStorage.removeItem('belay-the-date:starred');
+    window.localStorage.removeItem('boedeli-im-sac:locale');
+    window.localStorage.removeItem('boedeli-im-sac:starred');
   } catch {
     // No storage, nothing to forget
   }

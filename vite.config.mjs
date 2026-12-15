@@ -5,7 +5,7 @@ import { babel } from '@rollup/plugin-babel';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
-  // Where the site lives on its host: / locally, /belay-the-date/ on
+  // Where the site lives on its host: / locally, /boedeli-im-sac/ on
   // GitHub Pages (BASE_PATH, set by .github/workflows/pages.yml)
   base: process.env.BASE_PATH ?? '/',
   plugins: [
@@ -28,8 +28,8 @@ export default defineConfig({
         injectThemeColor: false,
       },
       manifest: {
-        name: 'Belay the Date: SAC Interlaken',
-        short_name: 'Belay the Date',
+        name: 'Bödeli im SAC: Touren der SAC Sektion Interlaken',
+        short_name: 'Bödeli im SAC',
         description:
           'Every tour and event of SAC Interlaken: find it, star it, put it in your calendar.',
         theme_color: '#e0f2fe',

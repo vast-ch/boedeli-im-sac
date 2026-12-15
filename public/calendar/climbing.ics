@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//vast.ch//Belay the Date//DE
+PRODID:-//vast.ch//Bödeli im SAC//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SAC Interlaken: climbing
@@ -25,18 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1013@belay-the-date
+UID:1013@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Eisklettern (mit JO)
 DESCRIPTION:Kategorie: EK*/WS\nLeitung: Grossniklaus Kaspar\, kaspar.grossn
  iklaus@bluewin.ch\, +41 76 321 25 11\, +41 33 841 10 86\n\nDetails und Anm
- eldung: https://vast-ch.github.io/belay-the-date/?event=1013
-URL:https://vast-ch.github.io/belay-the-date/?event=1013
+ eldung: https://vast-ch.github.io/boedeli-im-sac/?event=1013
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1013
 END:VEVENT
 BEGIN:VEVENT
-UID:1255@belay-the-date
+UID:1255@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
@@ -51,23 +51,23 @@ DESCRIPTION:Kategorie: K/ab 5a\nLeitung: Wäny Martin\, martin@waeny.com\,
  hnten Walliser Südhängen fündig werden. Das genaue Gebiet wählen wir a
  us\, je nach Teilnehmern und Wetter. Anreise per ÖV und Mobility. Treffpu
  nkt Martigny\, Sion oder Brig. Schwierigkeit je nach Teilnehmer.\n\nDetail
- s und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=1255
-URL:https://vast-ch.github.io/belay-the-date/?event=1255
+ s und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=1255
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1255
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-13-inklusiverklettertagimwallisoderindoor@belay-the-date
+UID:2027-03-13-inklusiverklettertagimwallisoderindoor@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Inklusiver Klettertag im Wallis oder Indoor
 DESCRIPTION:Kategorie: K/ 4c bis 6a\nLeitung: von Känel Nicole\n\nDetails 
- und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-03-13-
+ und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-03-13-
  inklusiverklettertagimwallisoderindoor
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-13-inklusiverkl
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-03-13-inklusiverkl
  ettertagimwallisoderindoor
 END:VEVENT
 BEGIN:VEVENT
-UID:1219@belay-the-date
+UID:1219@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270323
@@ -76,23 +76,23 @@ DESCRIPTION:Kategorie: K/ab 5a\nLeitung: von Känel Stefan\, admin@sac-inte
  rlaken.ch\, +41 33 822 78 45\, +41 78 828 15 29\nKosten: ÖV und Hotel\ndi
  e Kosten sind exklusiv Spesen der Tourenleitung.\n\nPonte Brolla und sonni
  ge Platten warten wieder auf uns.\n\nDetails und Anmeldung: https://vast-c
- h.github.io/belay-the-date/?event=1219
-URL:https://vast-ch.github.io/belay-the-date/?event=1219
+ h.github.io/boedeli-im-sac/?event=1219
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1219
 END:VEVENT
 BEGIN:VEVENT
-UID:1200@belay-the-date
+UID:1200@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270419
 SUMMARY:Kletterwoche Sperlonga
 DESCRIPTION:(ausgebucht)\nKategorie: K/5b bis 6b\nLeitung: Schoch Monika\, 
  monika.schoch@bluewin.ch\, +41 33 822 39 93\, +41 79 756 02 81\n\nDetails 
- und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=1200
-URL:https://vast-ch.github.io/belay-the-date/?event=1200
+ und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=1200
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1200
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:1241@belay-the-date
+UID:1241@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
@@ -103,24 +103,24 @@ DESCRIPTION:Kategorie: K/5b bis 6a\nLeitung: Wäny Lengweiler Monika\, moni
  wird noch vereinbart\nKosten: Fahrkosten\ndie Kosten sind inklusiv Spesen 
  der Tourenleitung.\n\nMehrseillängenklassiker an der dritten Kette des Fa
  ltenjuras hoch über dem Dorf Grandval in griffigem und löchrigen Fels\n\
- nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=12
+ nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=12
  41
-URL:https://vast-ch.github.io/belay-the-date/?event=1241
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1241
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-01-kletterninderregionmitausbildung@belay-the-date
+UID:2027-05-01-kletterninderregionmitausbildung@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Klettern in der Region mit Ausbildung
 DESCRIPTION:Kategorie: K\nLeitung: Hosner Felix\n\nDetails und Anmeldung: h
- ttps://vast-ch.github.io/belay-the-date/?event=2027-05-01-kletterninderreg
+ ttps://vast-ch.github.io/boedeli-im-sac/?event=2027-05-01-kletterninderreg
  ionmitausbildung
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-05-01-kletterninde
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-05-01-kletterninde
  rregionmitausbildung
 END:VEVENT
 BEGIN:VEVENT
-UID:1218@belay-the-date
+UID:1218@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270527
@@ -135,161 +135,161 @@ DESCRIPTION:Kategorie: K/6a\nLeitung: von Känel Stefan\, admin@sac-interla
  Nachmittag heim.\n\n\n\nDu solltest 5c/6a im Nachstieg klettern können. I
  ch würde gerne an die Route "Mitico vento" (mysthischer Wind) gehen. Es h
  at eine kurze 6b Stelle\, die aber gut A0 überwunden werden kann.\n\nDeta
- ils und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=1218
-URL:https://vast-ch.github.io/belay-the-date/?event=1218
+ ils und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=1218
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1218
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-06-kletternmithpmeier@belay-the-date
+UID:2027-06-06-kletternmithpmeier@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Klettern mit Hp. Meier
 DESCRIPTION:Kategorie: K/ab 5b\nLeitung: Meier Hanspeter\n\nDetails und Anm
- eldung: https://vast-ch.github.io/belay-the-date/?event=2027-06-06-kletter
+ eldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-06-06-kletter
  nmithpmeier
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-06-06-kletternmith
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-06-06-kletternmith
  pmeier
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-27-kletternwiwanni@belay-the-date
+UID:2027-06-27-kletternwiwanni@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270629
 SUMMARY:Klettern Wiwanni
 DESCRIPTION:Kategorie: K/5a-6a\nLeitung: Schoch Monika\n\nDetails und Anmel
- dung: https://vast-ch.github.io/belay-the-date/?event=2027-06-27-kletternw
+ dung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-06-27-kletternw
  iwanni
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-06-27-kletternwiwa
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-06-27-kletternwiwa
  nni
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-07-24-inklusiverklettertaginderhöheoderamschatten@belay-the-date
+UID:2027-07-24-inklusiverklettertaginderhöheoderamschatten@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 SUMMARY:Inklusiver Klettertag in der Höhe oder am Schatten
 DESCRIPTION:Kategorie: K/4c-6a\nLeitung: von Känel Nicole\n\nDetails und A
- nmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-07-24-inklu
+ nmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-07-24-inklu
  siverklettertaginderh%C3%B6heoderamschatten
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-07-24-inklusiverkl
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-07-24-inklusiverkl
  ettertaginderh%C3%B6heoderamschatten
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-08-07-pizborelimbannedesvalmaighels@belay-the-date
+UID:2027-08-07-pizborelimbannedesvalmaighels@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270809
 SUMMARY:Piz Borel - im Banne des Val Maighels
 DESCRIPTION:Kategorie: K/WS\nLeitung: Jung Jacqueline\n\nDetails und Anmeld
- ung: https://vast-ch.github.io/belay-the-date/?event=2027-08-07-pizborelim
+ ung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-08-07-pizborelim
  bannedesvalmaighels
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-08-07-pizborelimba
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-08-07-pizborelimba
  nnedesvalmaighels
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-08-13-granitamräterichsbodensee@belay-the-date
+UID:2027-08-13-granitamräterichsbodensee@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Granit am Räterichsbodensee
 DESCRIPTION:Kategorie: K/5a-5c (6a)\nLeitung: von Känel Stefan\n\nDetails 
- und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-08-13-
+ und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-08-13-
  granitamr%C3%A4terichsbodensee
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-08-13-granitamr%C3
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-08-13-granitamr%C3
  %A4terichsbodensee
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-09-04-klettersteig@belay-the-date
+UID:2027-09-04-klettersteig@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:Klettersteig
 DESCRIPTION:Kategorie: KS K4\nLeitung: Wirz Christoph\n\nDetails und Anmeld
- ung: https://vast-ch.github.io/belay-the-date/?event=2027-09-04-kletterste
+ ung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-09-04-kletterste
  ig
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-04-klettersteig
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-09-04-klettersteig
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-09-07-mehrseillängenkletternsustengebiet@belay-the-date
+UID:2027-09-07-mehrseillängenkletternsustengebiet@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Mehrseillängenklettern Sustengebiet
 DESCRIPTION:Kategorie: K/5c +\nLeitung: Leimgruber Monika\n\nDetails und An
- meldung: https://vast-ch.github.io/belay-the-date/?event=2027-09-07-mehrse
+ meldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-09-07-mehrse
  ill%C3%A4ngenkletternsustengebiet
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-07-mehrseill%C3
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-09-07-mehrseill%C3
  %A4ngenkletternsustengebiet
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-09-12-sportundmehrseillängenkletterngrimselgebiet@belay-the-date
+UID:2027-09-12-sportundmehrseillängenkletterngrimselgebiet@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:Sport und Mehrseillängen Klettern Grimselgebiet
 DESCRIPTION:Kategorie: K/ ab 5a\nLeitung: Wäny Martin\n\nDetails und Anmel
- dung: https://vast-ch.github.io/belay-the-date/?event=2027-09-12-sportundm
+ dung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-09-12-sportundm
  ehrseill%C3%A4ngenkletterngrimselgebiet
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-12-sportundmehr
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-09-12-sportundmehr
  seill%C3%A4ngenkletterngrimselgebiet
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-09-25-kletterlagerariège@belay-the-date
+UID:2027-09-25-kletterlagerariège@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20271004
 SUMMARY:Kletterlager Ariège
 DESCRIPTION:Kategorie: K/ 4a -7b\nLeitung: Grossniklaus Nadine\n\nDetails u
- nd Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-09-25-k
+ nd Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-09-25-k
  letterlagerari%C3%A8ge
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-25-kletterlager
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-09-25-kletterlager
  ari%C3%A8ge
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-10-10-kletternhogantmitjonachdemwinteröschholzen@belay-the-date
+UID:2027-10-10-kletternhogantmitjonachdemwinteröschholzen@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:Klettern Hogant mit JO (nach dem Winterösch Holzen)
 DESCRIPTION:Kategorie: K/5c+\nLeitung: Wäny Martin\n\nDetails und Anmeldun
- g: https://vast-ch.github.io/belay-the-date/?event=2027-10-10-kletternhoga
+ g: https://vast-ch.github.io/boedeli-im-sac/?event=2027-10-10-kletternhoga
  ntmitjonachdemwinter%C3%B6schholzen
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-10-10-kletternhoga
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-10-10-kletternhoga
  ntmitjonachdemwinter%C3%B6schholzen
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-10-17-kletternmelchseefrutt@belay-the-date
+UID:2027-10-17-kletternmelchseefrutt@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
 SUMMARY:Klettern Melchseefrutt
 DESCRIPTION:Kategorie: K/ ab 5a\nLeitung: Meier Hanspeter\n\nDetails und An
- meldung: https://vast-ch.github.io/belay-the-date/?event=2027-10-17-klette
+ meldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-10-17-klette
  rnmelchseefrutt
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-10-17-kletternmelc
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-10-17-kletternmelc
  hseefrutt
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-11-21-arbeitstagklettergarten@belay-the-date
+UID:2027-11-21-arbeitstagklettergarten@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20271121
 DTEND;VALUE=DATE:20271122
 SUMMARY:Arbeitstag Klettergarten
 DESCRIPTION:Leitung: Anderegg Beat\n\nDetails und Anmeldung: https://vast-c
- h.github.io/belay-the-date/?event=2027-11-21-arbeitstagklettergarten
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-11-21-arbeitstagkl
+ h.github.io/boedeli-im-sac/?event=2027-11-21-arbeitstagklettergarten
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-11-21-arbeitstagkl
  ettergarten
 END:VEVENT
 BEGIN:VEVENT
-UID:2028-01-09-eiskletternmitjo@belay-the-date
+UID:2028-01-09-eiskletternmitjo@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20280109
 DTEND;VALUE=DATE:20280110
 SUMMARY:Eisklettern mit JO
 DESCRIPTION:Kategorie: EK*/WS\nLeitung: Grossniklaus Kaspar\n\nDetails und 
- Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2028-01-09-eisk
+ Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2028-01-09-eisk
  letternmitjo
-URL:https://vast-ch.github.io/belay-the-date/?event=2028-01-09-eiskletternm
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2028-01-09-eiskletternm
  itjo
 END:VEVENT
 END:VCALENDAR

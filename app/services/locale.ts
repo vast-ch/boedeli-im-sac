@@ -5,7 +5,7 @@ import { flatten, LOCALES, localeOf, pickLocale } from '../i18n/locales.ts';
 
 import type IntlService from 'ember-intl/services/intl';
 
-const KEY = 'belay-the-date:locale';
+const KEY = 'boedeli-im-sac:locale';
 
 // Every language's words, by code: translations/<code>.json, all in the
 // bundle (a few kB each)

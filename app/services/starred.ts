@@ -1,7 +1,7 @@
 import Service from '@ember/service';
 import { tracked } from '@glimmer/tracking';
 
-const KEY = 'belay-the-date:starred';
+const KEY = 'boedeli-im-sac:starred';
 
 /** The events you starred, in this browser only. */
 export default class StarredService extends Service {

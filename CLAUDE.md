@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Belay the Date: a better front door to SAC Sektion Interlaken's tours and
+Bödeli im SAC: a better front door to SAC Sektion Interlaken's tours and
 events. A member opens it to see what's coming, filter it, check it against
 their calendar and sign up. See README.md for the features, stack and layout.
 

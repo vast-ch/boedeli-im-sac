@@ -1,5 +1,5 @@
 const ENV = {
-  modulePrefix: 'belay-the-date',
+  modulePrefix: 'boedeli-im-sac',
   environment: import.meta.env.DEV ? 'development' : 'production',
   rootURL: import.meta.env.BASE_URL,
   locationType: 'history',

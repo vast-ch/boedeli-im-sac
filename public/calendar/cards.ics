@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//vast.ch//Belay the Date//DE
+PRODID:-//vast.ch//Bödeli im SAC//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SAC Interlaken: cards
@@ -25,113 +25,113 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1280@belay-the-date
+UID:1280@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270112T093000
 SUMMARY:Jassmorgen
 DESCRIPTION:Leitung: von Känel Stefan\, admin@sac-interlaken.ch\, +41 33 8
  22 78 45\, +41 78 828 15 29\n\nImmer am 2. Dienstag des Monats treffen wir
   uns zum Jassen. Alle sind herzlich willkommen.\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=1280
-URL:https://vast-ch.github.io/belay-the-date/?event=1280
+ https://vast-ch.github.io/boedeli-im-sac/?event=1280
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1280
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-09-jassmorgen@belay-the-date
+UID:2027-02-09-jassmorgen@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270209T093000
 SUMMARY:Jassmorgen
 DESCRIPTION:Leitung: von Känel Stefan\, admin@sac-interlaken.ch\, +41 78 8
  28 15 29\, +41 33 822 78 45\n\nImmer am 2. Dienstag des Monats treffen wir
   uns zum Jassen. Alle sind herzlich willkommen.\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=2027-02-09-jassmorgen
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-09-jassmorgen
+ https://vast-ch.github.io/boedeli-im-sac/?event=2027-02-09-jassmorgen
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-02-09-jassmorgen
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-09-jassmorgen@belay-the-date
+UID:2027-03-09-jassmorgen@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270309T093000
 SUMMARY:Jassmorgen
 DESCRIPTION:Leitung: von Känel Stefan\, admin@sac-interlaken.ch\, +41 78 8
  28 15 29\, +41 33 822 78 45\n\nImmer am 2. Dienstag des Monats treffen wir
   uns zum Jassen. Alle sind herzlich willkommen.\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=2027-03-09-jassmorgen
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-09-jassmorgen
+ https://vast-ch.github.io/boedeli-im-sac/?event=2027-03-09-jassmorgen
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-03-09-jassmorgen
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-13-jassmorgen@belay-the-date
+UID:2027-04-13-jassmorgen@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270413T093000
 SUMMARY:Jassmorgen
 DESCRIPTION:Leitung: von Känel Stefan\, admin@sac-interlaken.ch\, +41 33 8
  22 78 45\, +41 78 828 15 29\n\nImmer am 2. Dienstag des Monats treffen wir
   uns zum Jassen. Alle sind herzlich willkommen.\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=2027-04-13-jassmorgen
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-04-13-jassmorgen
+ https://vast-ch.github.io/boedeli-im-sac/?event=2027-04-13-jassmorgen
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-04-13-jassmorgen
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-11-jassmorgen@belay-the-date
+UID:2027-05-11-jassmorgen@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270511T093000
 SUMMARY:Jassmorgen
 DESCRIPTION:Leitung: von Känel Stefan\, admin@sac-interlaken.ch\, +41 33 8
  22 78 45\, +41 78 828 15 29\n\nImmer am 2. Dienstag des Monats treffen wir
   uns zum Jassen. Alle sind herzlich willkommen.\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=2027-05-11-jassmorgen
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-05-11-jassmorgen
+ https://vast-ch.github.io/boedeli-im-sac/?event=2027-05-11-jassmorgen
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-05-11-jassmorgen
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-08-jassmorgen@belay-the-date
+UID:2027-06-08-jassmorgen@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270608T093000
 SUMMARY:Jassmorgen
 DESCRIPTION:Leitung: von Känel Stefan\, admin@sac-interlaken.ch\, +41 33 8
  22 78 45\, +41 78 828 15 29\n\nImmer am 2. Dienstag des Monats treffen wir
   uns zum Jassen. Alle sind herzlich willkommen.\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=2027-06-08-jassmorgen
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-06-08-jassmorgen
+ https://vast-ch.github.io/boedeli-im-sac/?event=2027-06-08-jassmorgen
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-06-08-jassmorgen
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-09-14-jassmorgen@belay-the-date
+UID:2027-09-14-jassmorgen@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270914T093000
 SUMMARY:Jassmorgen
 DESCRIPTION:Leitung: von Känel Stefan\, admin@sac-interlaken.ch\, +41 78 8
  28 15 29\, +41 33 822 78 45\n\nImmer am 2. Dienstag des Monats treffen wir
   uns zum Jassen. Alle sind herzlich willkommen.\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=2027-09-14-jassmorgen
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-09-14-jassmorgen
+ https://vast-ch.github.io/boedeli-im-sac/?event=2027-09-14-jassmorgen
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-09-14-jassmorgen
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-10-12-jassmorgen@belay-the-date
+UID:2027-10-12-jassmorgen@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20271012T093000
 SUMMARY:Jassmorgen
 DESCRIPTION:Leitung: von Känel Stefan\, admin@sac-interlaken.ch\, +41 33 8
  22 78 45\, +41 78 828 15 29\n\nImmer am 2. Dienstag des Monats treffen wir
   uns zum Jassen. Alle sind herzlich willkommen.\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=2027-10-12-jassmorgen
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-10-12-jassmorgen
+ https://vast-ch.github.io/boedeli-im-sac/?event=2027-10-12-jassmorgen
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-10-12-jassmorgen
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-11-09-jassmorgen@belay-the-date
+UID:2027-11-09-jassmorgen@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20271109T093000
 SUMMARY:Jassmorgen
 DESCRIPTION:Leitung: von Känel Stefan\, admin@sac-interlaken.ch\, +41 78 8
  28 15 29\, +41 33 822 78 45\n\nImmer am 2. Dienstag des Monats treffen wir
   uns zum Jassen. Alle sind herzlich willkommen.\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=2027-11-09-jassmorgen
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-11-09-jassmorgen
+ https://vast-ch.github.io/boedeli-im-sac/?event=2027-11-09-jassmorgen
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-11-09-jassmorgen
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-12-14-jassmorgen@belay-the-date
+UID:2027-12-14-jassmorgen@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20271214T093000
 SUMMARY:Jassmorgen
 DESCRIPTION:Leitung: von Känel Stefan\, admin@sac-interlaken.ch\, +41 33 8
  22 78 45\, +41 78 828 15 29\n\nImmer am 2. Dienstag des Monats treffen wir
   uns zum Jassen. Alle sind herzlich willkommen.\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=2027-12-14-jassmorgen
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-12-14-jassmorgen
+ https://vast-ch.github.io/boedeli-im-sac/?event=2027-12-14-jassmorgen
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-12-14-jassmorgen
 END:VEVENT
 END:VCALENDAR

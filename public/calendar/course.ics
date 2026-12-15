@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//vast.ch//Belay the Date//DE
+PRODID:-//vast.ch//Bödeli im SAC//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SAC Interlaken: course
@@ -25,7 +25,7 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1330@belay-the-date
+UID:1330@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -39,58 +39,58 @@ DESCRIPTION:Kategorie: Ausbildung\nLeitung: Eymann Claudia\, claudia.eymann
  nleitung.\n\nDer Entwlickler und Betreiber Günter Schmudlach stellt das P
  rojekt vor. - Was bietet die Plattform?\n\n- Wie nutzt man sie?\n\n- Wie f
  unktioniert Skitourenguru?\n\n- Worin liegen Chancen und Risiken der Platt
- form?\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?
+ form?\n\nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?
  event=1330
-URL:https://vast-ch.github.io/belay-the-date/?event=1330
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1330
 END:VEVENT
 BEGIN:VEVENT
-UID:999@belay-the-date
+UID:999@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Ausbildungstag Winter
 DESCRIPTION:Kategorie: Ausbildung*\nLeitung: Schoch Monika\, monika.schoch@
  bluewin.ch\, +41 33 822 39 93\, +41 79 756 02 81\n\nDetails und Anmeldung:
-  https://vast-ch.github.io/belay-the-date/?event=999
-URL:https://vast-ch.github.io/belay-the-date/?event=999
+  https://vast-ch.github.io/boedeli-im-sac/?event=999
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=999
 END:VEVENT
 BEGIN:VEVENT
-UID:1293@belay-the-date
+UID:1293@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:Ausbildungs-WE Skihochtouren
 DESCRIPTION:Kategorie: S/ZS*\nLeitung: Urfer Stefan\, stefan.urfer@gmx.ch\,
-  +41 79 481 61 20\n\nDetails und Anmeldung: https://vast-ch.github.io/bela
- y-the-date/?event=1293
-URL:https://vast-ch.github.io/belay-the-date/?event=1293
+  +41 79 481 61 20\n\nDetails und Anmeldung: https://vast-ch.github.io/boed
+ eli-im-sac/?event=1293
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1293
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-01-kletterninderregionmitausbildung@belay-the-date
+UID:2027-05-01-kletterninderregionmitausbildung@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Klettern in der Region mit Ausbildung
 DESCRIPTION:Kategorie: K\nLeitung: Hosner Felix\n\nDetails und Anmeldung: h
- ttps://vast-ch.github.io/belay-the-date/?event=2027-05-01-kletterninderreg
+ ttps://vast-ch.github.io/boedeli-im-sac/?event=2027-05-01-kletterninderreg
  ionmitausbildung
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-05-01-kletterninde
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-05-01-kletterninde
  rregionmitausbildung
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-23-ausbildungstagsommer@belay-the-date
+UID:2027-05-23-ausbildungstagsommer@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Ausbildungstag Sommer
 DESCRIPTION:Kategorie: H*\nLeitung: Nyffeler Christian\, ch_nyffeler@me.com
  \, +41 79 573 80 56\n\nSchwerpunkt\n\nDetails und Anmeldung: https://vast-
- ch.github.io/belay-the-date/?event=2027-05-23-ausbildungstagsommer
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-05-23-ausbildungst
+ ch.github.io/boedeli-im-sac/?event=2027-05-23-ausbildungstagsommer
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-05-23-ausbildungst
  agsommer
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-11-13-weiterbildungfürtourenleitende@belay-the-date
+UID:2027-11-13-weiterbildungfürtourenleitende@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20271113
 DTEND;VALUE=DATE:20271114
@@ -98,46 +98,46 @@ SUMMARY:Weiterbildung für Tourenleitende
 DESCRIPTION:Kategorie: Ausbildung\nLeitung: Hosner Felix\, datenschutz@sac-
  interlaken.ch\, +41 31 782 12 01\, +41 79 285 35 01\n\nWeiterbildung am Na
  chmittag vor dem Tourenleiter- und Hüttenwartabend\, Thema noch offen\n\n
- Details und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=202
+ Details und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=202
  7-11-13-weiterbildungf%C3%BCrtourenleitende
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-11-13-weiterbildun
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-11-13-weiterbildun
  gf%C3%BCrtourenleitende
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-12-12-skitechnikkurs@belay-the-date
+UID:2027-12-12-skitechnikkurs@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20271212
 DTEND;VALUE=DATE:20271213
 SUMMARY:Skitechnikkurs
 DESCRIPTION:Kategorie: S/L\nLeitung: Anderegg Beat\, jo@sac-interlaken.ch\,
-  +41 79 693 86 75\n\nDetails und Anmeldung: https://vast-ch.github.io/bela
- y-the-date/?event=2027-12-12-skitechnikkurs
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-12-12-skitechnikku
+  +41 79 693 86 75\n\nDetails und Anmeldung: https://vast-ch.github.io/boed
+ eli-im-sac/?event=2027-12-12-skitechnikkurs
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-12-12-skitechnikku
  rs
 END:VEVENT
 BEGIN:VEVENT
-UID:2028-01-14-einsteigerkursskitouren@belay-the-date
+UID:2028-01-14-einsteigerkursskitouren@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20280114
 DTEND;VALUE=DATE:20280117
 SUMMARY:Einsteigerkurs Skitouren
 DESCRIPTION:Kategorie: S/WS*\nLeitung: Grossniklaus Kaspar\n\nDetails und A
- nmeldung: https://vast-ch.github.io/belay-the-date/?event=2028-01-14-einst
+ nmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2028-01-14-einst
  eigerkursskitouren
-URL:https://vast-ch.github.io/belay-the-date/?event=2028-01-14-einsteigerku
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2028-01-14-einsteigerku
  rsskitouren
 END:VEVENT
 BEGIN:VEVENT
-UID:2028-01-23-ausbildungstagwinter@belay-the-date
+UID:2028-01-23-ausbildungstagwinter@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20280123
 DTEND;VALUE=DATE:20280124
 SUMMARY:Ausbildungstag Winter
 DESCRIPTION:Kategorie: Ausbildung*\nLeitung: Schoch Monika\, monika.schoch@
  bluewin.ch\, +41 79 756 02 81\, +41 33 822 39 93\n\nDetails und Anmeldung:
-  https://vast-ch.github.io/belay-the-date/?event=2028-01-23-ausbildungstag
+  https://vast-ch.github.io/boedeli-im-sac/?event=2028-01-23-ausbildungstag
  winter
-URL:https://vast-ch.github.io/belay-the-date/?event=2028-01-23-ausbildungst
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2028-01-23-ausbildungst
  agwinter
 END:VEVENT
 END:VCALENDAR

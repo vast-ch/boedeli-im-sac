@@ -1,9 +1,9 @@
 {
-  "name": "belay-the-date",
+  "name": "boedeli-im-sac",
   "version": "0.1.0",
   "private": true,
-  "description": "Belay the Date: the SAC Interlaken tours and events, findable, filterable and in your calendar.",
-  "repository": "github:vast-ch/belay-the-date",
+  "description": "Bödeli im SAC: the SAC Interlaken tours and events, findable, filterable and in your calendar.",
+  "repository": "github:vast-ch/boedeli-im-sac",
   "license": "MIT",
   "author": "Michal Bryxí",
   "exports": {
@@ -103,5 +103,5 @@
   },
   "type": "module",
   "packageManager": "pnpm@10.26.2",
-  "homepage": "https://vast-ch.github.io/belay-the-date/"
+  "homepage": "https://vast-ch.github.io/boedeli-im-sac/"
 }

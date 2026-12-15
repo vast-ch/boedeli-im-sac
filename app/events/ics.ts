@@ -127,7 +127,7 @@ function description(event: ClubEvent, options: IcsOptions): string {
 function vevent(event: ClubEvent, options: IcsOptions, now: Date): string[] {
   const lines = [
     'BEGIN:VEVENT',
-    `UID:${event.id}@belay-the-date`,
+    `UID:${event.id}@boedeli-im-sac`,
     `DTSTAMP:${stamp(now)}`,
   ];
 
@@ -172,7 +172,7 @@ export function toIcs(events: ClubEvent[], options: IcsOptions): string {
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//vast.ch//Belay the Date//DE',
+    'PRODID:-//vast.ch//Bödeli im SAC//DE',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     `X-WR-CALNAME:${escapeText(options.name)}`,

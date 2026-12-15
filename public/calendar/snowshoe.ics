@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//vast.ch//Belay the Date//DE
+PRODID:-//vast.ch//Bödeli im SAC//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SAC Interlaken: snowshoe
@@ -25,20 +25,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-07-winterwanderungoderschneeschuhtour@belay-the-date
+UID:2027-01-07-winterwanderungoderschneeschuhtour@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Winterwanderung oder Schneeschuhtour
 DESCRIPTION:Leitung: Hinz Ursula\, Ursula.hinz@gmail.com\, +41 77 423 22 44
  \, 021 691 69 67\n\nDetails folgen\, je nach den Verhältnissen.\n\nDetail
- s und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-01-0
+ s und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-01-0
  7-winterwanderungoderschneeschuhtour
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-01-07-winterwander
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-01-07-winterwander
  ungoderschneeschuhtour
 END:VEVENT
 BEGIN:VEVENT
-UID:1014@belay-the-date
+UID:1014@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -46,12 +46,12 @@ SUMMARY:Schneeschuhtour wo's am Schönsten ist
 DESCRIPTION:Kategorie: SS/max. WT3\nLeitung: Balmer Monika\, monika.balmer@
  sac-interlaken.ch\, +41 79 423 81 62\nKosten: Reisespesen (ÖV oder PW)\nd
  ie Kosten sind exklusiv Spesen der Tourenleitung.\n\nAbendberg im Diemtigt
- al\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?eve
+ al\n\nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?eve
  nt=1014
-URL:https://vast-ch.github.io/belay-the-date/?event=1014
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1014
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-21-schneeschuhtourchänelegg@belay-the-date
+UID:2027-01-21-schneeschuhtourchänelegg@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -62,26 +62,26 @@ DESCRIPTION:Kategorie: T 2\nLeitung: Jost Beatrice\, beatrice.jost47@bluewi
  egeben\nKosten: Reise- und Einkehrkosten\ndie Kosten sind exklusiv Spesen 
  der Tourenleitung.\n\nRundtour. Ab Mürren via Mittelberg zur Chänelegg u
  nd Abstieg nach Mürren. ca 4 km\, auf und ab: 240 m ca. 2\,5 Std.\n\nDeta
- ils und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-01
+ ils und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-01
  -21-schneeschuhtourch%C3%A4nelegg
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-01-21-schneeschuht
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-01-21-schneeschuht
  ourch%C3%A4nelegg
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-28-winterwanderungoderschneeschuhtour@belay-the-date
+UID:2027-01-28-winterwanderungoderschneeschuhtour@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Winterwanderung oder Schneeschuhtour
 DESCRIPTION:Leitung: Wenger Ruth\, sissa@quicknet.ch\, +41 33 821 18 50\, +
  41 79 252 94 55\n\nDetails folgen\, je nach den Verhältnissen\n\nDetails 
- und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-01-28-
+ und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-01-28-
  winterwanderungoderschneeschuhtour
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-01-28-winterwander
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-01-28-winterwander
  ungoderschneeschuhtour
 END:VEVENT
 BEGIN:VEVENT
-UID:1409@belay-the-date
+UID:1409@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
@@ -89,11 +89,11 @@ SUMMARY:Schneeschuhtour Mariannenhubel
 DESCRIPTION:Kategorie: max. WT3\nLeitung: Balmer Monika\, monika.balmer@sac
  -interlaken.ch\, +41 79 423 81 62\nKosten: Reisespesen ÖV\ndie Kosten sin
  d exklusiv Spesen der Tourenleitung.\n\nDetails und Anmeldung: https://vas
- t-ch.github.io/belay-the-date/?event=1409
-URL:https://vast-ch.github.io/belay-the-date/?event=1409
+ t-ch.github.io/boedeli-im-sac/?event=1409
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1409
 END:VEVENT
 BEGIN:VEVENT
-UID:1197@belay-the-date
+UID:1197@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
@@ -107,11 +107,11 @@ DESCRIPTION:Kategorie: SS/max.WT3\nLeitung: Teuscher-Streit Ruth\, rteusche
  uar auf die Steinige Matte (Mittelgipfel des Hohgant) und je nach Schneeve
  rhältnissen Abstieg bis Habkern oder wieder auf die Lombachalp zurück.\n
  \nEs ist auch möglich am Sonntag Morgen dazuzustossen.\n\nDetails und Anm
- eldung: https://vast-ch.github.io/belay-the-date/?event=1197
-URL:https://vast-ch.github.io/belay-the-date/?event=1197
+ eldung: https://vast-ch.github.io/boedeli-im-sac/?event=1197
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1197
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-11-schneeschuhtourbeigrindelwald@belay-the-date
+UID:2027-02-11-schneeschuhtourbeigrindelwald@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
@@ -122,13 +122,13 @@ DESCRIPTION:Kategorie: T 1 und T 2\nLeitung: Jost Beatrice\, beatrice.jost4
  bekannt gegeben\nKosten: Kosten für Reise und Einkehr\ndie Kosten sind ex
  klusiv Spesen der Tourenleitung.\n\nJe nach Schneeverhältnissen machen wi
  r den Aspentrail zur Brandegg\, oder Brandegg - Holenstein\n\nDetails und 
- Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-02-11-schn
+ Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-02-11-schn
  eeschuhtourbeigrindelwald
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-11-schneeschuht
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-02-11-schneeschuht
  ourbeigrindelwald
 END:VEVENT
 BEGIN:VEVENT
-UID:1278@belay-the-date
+UID:1278@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
@@ -136,12 +136,12 @@ SUMMARY:Schneeschuhtour Axalphorn
 DESCRIPTION:Kategorie: SS/WT2\nLeitung: Balmer Monika\, monika.balmer@sac-i
  nterlaken.ch\, +41 79 423 81 62\nKosten: Reisespesen PW\, Kosten Sesselbah
  n\ndie Kosten sind exklusiv Spesen der Tourenleitung.\n\nDetails und Anmel
- dung: https://vast-ch.github.io/belay-the-date/?event=1278
-URL:https://vast-ch.github.io/belay-the-date/?event=1278
+ dung: https://vast-ch.github.io/boedeli-im-sac/?event=1278
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1278
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-03-schneeschuhwandernimurnerlandzweitägig34märz27@belay-the-d
- ate
+UID:2027-03-03-schneeschuhwandernimurnerlandzweitägig34märz27@boedeli-im-
+ sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270305
@@ -154,26 +154,26 @@ DESCRIPTION:Kategorie: T 1 und T 2\nLeitung: Jost Beatrice\, beatrice.jost4
  Übernachten im Alpenblick (Arni). Am 2. Tag Fahrt nach Schattdorf und mit
   Bahn zum Haldi. Dort machen wir den ausgeschilderten Schneeschuhtrail. N
  ähere Angaben und Übernachtungskosten folgen später\n\nDetails und Anme
- ldung: https://vast-ch.github.io/belay-the-date/?event=2027-03-03-schneesc
+ ldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-03-03-schneesc
  huhwandernimurnerlandzweit%C3%A4gig34m%C3%A4rz27
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-03-schneeschuhw
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-03-03-schneeschuhw
  andernimurnerlandzweit%C3%A4gig34m%C3%A4rz27
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-25-winterwanderungoderschneeschuhtour@belay-the-date
+UID:2027-03-25-winterwanderungoderschneeschuhtour@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Winterwanderung oder Schneeschuhtour
 DESCRIPTION:Leitung: Gilgen Barbara\, b.gilgen@bluewin.ch\, +41 33 823 08 4
  4\n\nDetails folgen\, je nach den Verhältnissen.\n\nDetails und Anmeldung
- : https://vast-ch.github.io/belay-the-date/?event=2027-03-25-winterwanderu
+ : https://vast-ch.github.io/boedeli-im-sac/?event=2027-03-25-winterwanderu
  ngoderschneeschuhtour
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-25-winterwander
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-03-25-winterwander
  ungoderschneeschuhtour
 END:VEVENT
 BEGIN:VEVENT
-UID:2028-01-07-schneeschuhweekendimjuralesrasseschasseron@belay-the-date
+UID:2028-01-07-schneeschuhweekendimjuralesrasseschasseron@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20280107
 DTEND;VALUE=DATE:20280110
@@ -185,9 +185,9 @@ DESCRIPTION:Kategorie: SS/max. WT 3\nLeitung: Gmür Robert\, robert.gmuer@s
  hes Hütten-Weekend im charmanten Chalet du Rocher des CAS Yverdon. Schön
  e Touren an den Hängen des Chasseron im Waadtländer Jura.\n\nTeilnahme 3
   Tage ab Freitag oder 2 Tage ab Samstag möglich.\n\nDetails und Anmeldung
- : https://vast-ch.github.io/belay-the-date/?event=2028-01-07-schneeschuhwe
+ : https://vast-ch.github.io/boedeli-im-sac/?event=2028-01-07-schneeschuhwe
  ekendimjuralesrasseschasseron
-URL:https://vast-ch.github.io/belay-the-date/?event=2028-01-07-schneeschuhw
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2028-01-07-schneeschuhw
  eekendimjuralesrasseschasseron
 END:VEVENT
 END:VCALENDAR

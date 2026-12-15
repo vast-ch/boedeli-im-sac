@@ -9,7 +9,7 @@ import {
 } from '@ember/test-helpers';
 import { module, test } from 'qunit';
 
-import { setupApplicationTest } from 'belay-the-date/tests/helpers';
+import { setupApplicationTest } from 'boedeli-im-sac/tests/helpers';
 
 const shown = () =>
   findAll('[data-test-event]').map((e) => e.getAttribute('data-test-event'));

@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//vast.ch//Belay the Date//DE
+PRODID:-//vast.ch//Bödeli im SAC//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SAC Interlaken: bike
@@ -25,15 +25,15 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-08-15-biketagesolothurnerjura@belay-the-date
+UID:2027-08-15-biketagesolothurnerjura@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270817
 SUMMARY:Bike-Tage Solothurner Jura
 DESCRIPTION:Kategorie: MTB/S1\nLeitung: Dick Martin\n\nDetails und Anmeldun
- g: https://vast-ch.github.io/belay-the-date/?event=2027-08-15-biketagesolo
+ g: https://vast-ch.github.io/boedeli-im-sac/?event=2027-08-15-biketagesolo
  thurnerjura
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-08-15-biketagesolo
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-08-15-biketagesolo
  thurnerjura
 END:VEVENT
 END:VCALENDAR

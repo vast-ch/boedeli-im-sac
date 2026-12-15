@@ -4,8 +4,8 @@
   "compilerOptions": {
     "allowJs": true,
     "paths": {
-      "belay-the-date/tests/*": ["./tests/*"],
-      "belay-the-date/*": ["./app/*"],
+      "boedeli-im-sac/tests/*": ["./tests/*"],
+      "boedeli-im-sac/*": ["./app/*"],
       "*": ["./types/*"]
     },
     "types": [

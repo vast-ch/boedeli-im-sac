@@ -11,7 +11,7 @@ import { EVENTS } from '../fixtures/events.ts';
 
 const options = {
   name: 'Test',
-  appUrl: 'https://example.org/belay-the-date/',
+  appUrl: 'https://example.org/boedeli-im-sac/',
   now: new Date('2026-12-15T06:00:00Z'),
 };
 
@@ -34,7 +34,7 @@ test('a timed event is in Swiss time, with no made-up end', () => {
 test('links back to the app, text escaped, lines folded', () => {
   const ics = toIcs([EVENTS[1]!], options);
 
-  assert.match(ics, /URL:https:\/\/example.org\/belay-the-date\/\?event=1014/);
+  assert.match(ics, /URL:https:\/\/example.org\/boedeli-im-sac\/\?event=1014/);
   assert.ok(
     ics
       .split('\r\n')

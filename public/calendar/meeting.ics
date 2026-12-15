@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//vast.ch//Belay the Date//DE
+PRODID:-//vast.ch//Bödeli im SAC//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SAC Interlaken: meeting
@@ -25,31 +25,31 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:938@belay-the-date
+UID:938@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270130T170000
 SUMMARY:154. Hauptversammlung
 LOCATION:Kirchgemeindehaus Matten
 DESCRIPTION:Treffpunkt: Kirchgemeindehaus Matten\n\nFür die HV ohne Nachte
  ssen braucht es keine Anmeldung.\n\nDetails und Anmeldung: https://vast-ch
- .github.io/belay-the-date/?event=938
-URL:https://vast-ch.github.io/belay-the-date/?event=938
+ .github.io/boedeli-im-sac/?event=938
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=938
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-11-mitgliederversammlung@belay-the-date
+UID:2027-06-11-mitgliederversammlung@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:Mitgliederversammlung
 LOCATION:Futura\, Kirchgemeindehaus Unterseen
 DESCRIPTION:Leitung: Vorstand\nTreffpunkt: Futura\, Kirchgemeindehaus Unter
- seen\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?e
+ seen\n\nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?e
  vent=2027-06-11-mitgliederversammlung
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-06-11-mitgliederve
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-06-11-mitgliederve
  rsammlung
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-11-vortraganlmitgliederversammlung@belay-the-date
+UID:2027-06-11-vortraganlmitgliederversammlung@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
@@ -59,32 +59,32 @@ DESCRIPTION:Leitung: Nyffeler Damaris\, damaris.nyffeler@sac-interlaken.ch\
  , +41 79 508 86 82\nTreffpunkt: Futura Unterseen\nKosten: Sämtliche Koste
  n werden von der Sektion übernommen.\ndie Kosten sind exklusiv Spesen der
   Tourenleitung.\n\ntbd\n\nDetails und Anmeldung: https://vast-ch.github.io
- /belay-the-date/?event=2027-06-11-vortraganlmitgliederversammlung
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-06-11-vortraganlmi
+ /boedeli-im-sac/?event=2027-06-11-vortraganlmitgliederversammlung
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-06-11-vortraganlmi
  tgliederversammlung
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-11-05-mitgliederversammlung@belay-the-date
+UID:2027-11-05-mitgliederversammlung@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:Mitgliederversammlung
 LOCATION:Futura\, Kirchgemeindehaus Unterseen
 DESCRIPTION:Leitung: Vorstand\nTreffpunkt: Futura\, Kirchgemeindehaus Unter
- seen\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?e
+ seen\n\nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?e
  vent=2027-11-05-mitgliederversammlung
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-11-05-mitgliederve
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-11-05-mitgliederve
  rsammlung
 END:VEVENT
 BEGIN:VEVENT
-UID:2028-01-29-155hauptversammlung@belay-the-date
+UID:2028-01-29-155hauptversammlung@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20280129
 DTEND;VALUE=DATE:20280130
 SUMMARY:155. Hauptversammlung
 DESCRIPTION:Leitung: Vorstand\n\nDetails und Anmeldung: https://vast-ch.git
- hub.io/belay-the-date/?event=2028-01-29-155hauptversammlung
-URL:https://vast-ch.github.io/belay-the-date/?event=2028-01-29-155hauptvers
+ hub.io/boedeli-im-sac/?event=2028-01-29-155hauptversammlung
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2028-01-29-155hauptvers
  ammlung
 END:VEVENT
 END:VCALENDAR

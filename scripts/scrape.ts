@@ -38,7 +38,7 @@ import type {
 
 const OUT_JSON = 'public/data/events.json';
 const OUT_ICS = 'public/calendar';
-const APP_URL = 'https://vast-ch.github.io/belay-the-date/';
+const APP_URL = 'https://vast-ch.github.io/boedeli-im-sac/';
 
 const PAGES = {
   // The same as SAC_PAGES, and the Termine page
@@ -81,7 +81,7 @@ async function fetchPage(url: string): Promise<CheerioAPI> {
   const response = await fetch(url, {
     headers: {
       'User-Agent':
-        'belay-the-date/1.0 (+https://github.com/vast-ch/belay-the-date)',
+        'boedeli-im-sac/1.0 (+https://github.com/vast-ch/boedeli-im-sac)',
     },
   });
 

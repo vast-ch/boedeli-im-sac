@@ -44,7 +44,7 @@ export default class AppFooter extends Component {
         </p>
         <p>
           <ExternalLink
-            @href="https://github.com/vast-ch/belay-the-date"
+            @href="https://github.com/vast-ch/boedeli-im-sac"
             @underline="always"
           >GitHub</ExternalLink>
           ·

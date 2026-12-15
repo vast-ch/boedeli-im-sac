@@ -2,9 +2,10 @@
 
 ## Unreleased
 
+- Renamed to **Bödeli im SAC** (was Belay the Date): new address
+  vast-ch.github.io/boedeli-im-sac.
 - The month view is now called Calendar, and is just the calendar, without
-  the list below it; bigger
-  tap targets for the events on a phone.
+  the list below it; bigger tap targets for the events on a phone.
 - Filter by leader: a searchable picker among the filter chips (several at
   once, with counts), and an "All events by this leader" button in an event.
 - The search icon has room from the text, and the search field has one clear

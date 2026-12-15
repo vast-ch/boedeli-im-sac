@@ -1,14 +1,18 @@
-# Belay the Date
+# Bödeli im SAC
 
 **Every tour and event of SAC Sektion Interlaken: find it, star it, put it in
 your calendar, and sign up with the club in one click.**
 
 ![The list, the calendar and an open tour, on a phone](docs/screenshots.jpg)
 
+The name: the Bödeli is the plain between the lakes where Interlaken lies,
+and "die Katze im Sack kaufen" is buying a pig in a poke. Here you know
+exactly what's in the SAC.
+
 The club's own calendar is spread over several pages (Termine, Ausschreibungen,
 Jahresprogramm, the Jeudisten, Grizzli and FABE calendars), each with a
 different layout, a dropdown that reloads the page, and details hidden behind
-a ⋮. Belay the Date puts them together in one place:
+a ⋮. Bödeli im SAC puts them together in one place:
 
 - **One list for the whole year**, month by month, from today on (past ones
   on request), merged from all six pages of the club's site.

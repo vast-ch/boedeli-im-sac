@@ -1,4 +1,4 @@
-// Frontile's theme for Belay the Date: a clear mountain day. Light by default,
+// Frontile's theme for Bödeli im SAC: a clear mountain day. Light by default,
 // dark at night (<html class="dark">, set in index.html from the system).
 //   primary    alpenglow red   the main actions, what you picked
 //   secondary  glacier blue    links, dates

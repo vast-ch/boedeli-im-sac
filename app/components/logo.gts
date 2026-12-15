@@ -1,7 +1,6 @@
 import type { TOC } from '@ember/component/template-only';
 
-// A calendar page with a peak on it, and a carabiner clipped to its rings:
-// the date, belayed.
+// A calendar page with a peak on it, and a carabiner clipped to its rings.
 const Logo: TOC<{ Element: SVGSVGElement }> = <template>
   <svg
     viewBox="0 0 64 64"

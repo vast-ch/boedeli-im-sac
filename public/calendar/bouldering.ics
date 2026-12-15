@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//vast.ch//Belay the Date//DE
+PRODID:-//vast.ch//Bödeli im SAC//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SAC Interlaken: bouldering
@@ -25,7 +25,7 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1414@belay-the-date
+UID:1414@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270106T160000
 SUMMARY:Bouldertraining Grizzlis – 16 bis 18 Uhr
@@ -39,12 +39,12 @@ DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
  nicht nur während des Trainings funktionieren: Du sollst die Übungen und
   Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
  wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
- \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=1
+ \nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=1
  414
-URL:https://vast-ch.github.io/belay-the-date/?event=1414
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1414
 END:VEVENT
 BEGIN:VEVENT
-UID:1415@belay-the-date
+UID:1415@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270106T180000
 SUMMARY:Bouldertraining Grizzlis – 18 bis 20 Uhr
@@ -58,12 +58,12 @@ DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
  nicht nur während des Trainings funktionieren: Du sollst die Übungen und
   Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
  wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
- \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=1
+ \nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=1
  415
-URL:https://vast-ch.github.io/belay-the-date/?event=1415
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1415
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-03-bouldertraininggrizzlis16bis18uhr@belay-the-date
+UID:2027-02-03-bouldertraininggrizzlis16bis18uhr@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270203T160000
 SUMMARY:Bouldertraining Grizzlis – 16 bis 18 Uhr
@@ -77,13 +77,13 @@ DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
  nicht nur während des Trainings funktionieren: Du sollst die Übungen und
   Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
  wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
- \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2
+ \nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2
  027-02-03-bouldertraininggrizzlis16bis18uhr
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-03-bouldertrain
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-02-03-bouldertrain
  inggrizzlis16bis18uhr
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-03-bouldertraininggrizzlis18bis20uhr@belay-the-date
+UID:2027-02-03-bouldertraininggrizzlis18bis20uhr@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270203T180000
 SUMMARY:Bouldertraining Grizzlis – 18 bis 20 Uhr
@@ -97,13 +97,13 @@ DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
  nicht nur während des Trainings funktionieren: Du sollst die Übungen und
   Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
  wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
- \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2
+ \nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2
  027-02-03-bouldertraininggrizzlis18bis20uhr
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-03-bouldertrain
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-02-03-bouldertrain
  inggrizzlis18bis20uhr
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-03-bouldertraininggrizzlis16bis18uhr@belay-the-date
+UID:2027-03-03-bouldertraininggrizzlis16bis18uhr@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270303T160000
 SUMMARY:Bouldertraining Grizzlis – 16 bis 18 Uhr
@@ -117,13 +117,13 @@ DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
  nicht nur während des Trainings funktionieren: Du sollst die Übungen und
   Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
  wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
- \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2
+ \nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2
  027-03-03-bouldertraininggrizzlis16bis18uhr
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-03-bouldertrain
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-03-03-bouldertrain
  inggrizzlis16bis18uhr
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-03-bouldertraininggrizzlis18bis20uhr@belay-the-date
+UID:2027-03-03-bouldertraininggrizzlis18bis20uhr@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;TZID=Europe/Zurich:20270303T180000
 SUMMARY:Bouldertraining Grizzlis – 18 bis 20 Uhr
@@ -137,9 +137,9 @@ DESCRIPTION:Kategorie: Für alle\nLeitung: Hosner Felix\, datenschutz@sac-i
  nicht nur während des Trainings funktionieren: Du sollst die Übungen und
   Techniken anschliessend auch beim selbständigen Bouldern und Klettern an
  wenden und weiterentwickeln können.\n\n\n\nBei Fragen: THREEMA 8RF8BC4K\n
- \nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?event=2
+ \nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2
  027-03-03-bouldertraininggrizzlis18bis20uhr
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-03-03-bouldertrain
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-03-03-bouldertrain
  inggrizzlis18bis20uhr
 END:VEVENT
 END:VCALENDAR

@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//vast.ch//Belay the Date//DE
+PRODID:-//vast.ch//Bödeli im SAC//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SAC Interlaken: ski
@@ -25,7 +25,7 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1291@belay-the-date
+UID:1291@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -37,11 +37,11 @@ DESCRIPTION:Kategorie: S/WS\nLeitung: Theiler Tobias\, tobias.theiler@gmx.d
  f individuelle Themen ein und erreichen hoffentlich auch ein L-/WS-Tourenz
  iel – dort\, wo die Bedingungen am besten sind (rund um Interlaken\, Has
  lital oder Diemtigtal).\n\nDetails und Anmeldung: https://vast-ch.github.i
- o/belay-the-date/?event=1291
-URL:https://vast-ch.github.io/belay-the-date/?event=1291
+ o/boedeli-im-sac/?event=1291
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1291
 END:VEVENT
 BEGIN:VEVENT
-UID:1244@belay-the-date
+UID:1244@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
@@ -56,13 +56,13 @@ DESCRIPTION:(ausgebucht)\nKategorie: Einfach\nLeitung: Jung Jacqueline\, ja
  ourenleitung.\n\nGemeinsam geniessen wir die wunderschönen Skipisten in S
  t.Luc\, Chandolin\, Grimentz und Zinal. Zwei Übernachtungen in der Cabane
   Illhorn SAC-CAS\, welche sich direkt auf der Skipiste am Fusse des Illhor
- ns befindet.\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the
- -date/?event=1244
-URL:https://vast-ch.github.io/belay-the-date/?event=1244
+ ns befindet.\n\nDetails und Anmeldung: https://vast-ch.github.io/boedeli-i
+ m-sac/?event=1244
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1244
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:1330@belay-the-date
+UID:1330@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -76,12 +76,12 @@ DESCRIPTION:Kategorie: Ausbildung\nLeitung: Eymann Claudia\, claudia.eymann
  nleitung.\n\nDer Entwlickler und Betreiber Günter Schmudlach stellt das P
  rojekt vor. - Was bietet die Plattform?\n\n- Wie nutzt man sie?\n\n- Wie f
  unktioniert Skitourenguru?\n\n- Worin liegen Chancen und Risiken der Platt
- form?\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-date/?
+ form?\n\nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?
  event=1330
-URL:https://vast-ch.github.io/belay-the-date/?event=1330
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1330
 END:VEVENT
 BEGIN:VEVENT
-UID:1012@belay-the-date
+UID:1012@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -91,47 +91,47 @@ DESCRIPTION:(ausgebucht)\nKategorie: S/WS\nLeitung: Ruef Hugo\, ruef.schlue
  ckberg an der Grenze vom Haslital zur Zentralschweiz). Die Aufstiegsroute 
  hängt von den aktuellen Schnee- und Lawinenverhältnissen ab. Dies kann e
  rst kurzfristig entschieden werden.\n\nDetails und Anmeldung: https://vast
- -ch.github.io/belay-the-date/?event=1012
-URL:https://vast-ch.github.io/belay-the-date/?event=1012
+ -ch.github.io/boedeli-im-sac/?event=1012
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1012
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:1261@belay-the-date
+UID:1261@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Skitour Troneggrat
 DESCRIPTION:(ausgebucht)\nKategorie: S/WS+\nLeitung: Dick Martin\, mardick@
  gmx.ch\, +41 78 753 66 64\n\nDetails und Anmeldung: https://vast-ch.github
- .io/belay-the-date/?event=1261
-URL:https://vast-ch.github.io/belay-the-date/?event=1261
+ .io/boedeli-im-sac/?event=1261
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1261
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:1230@belay-the-date
+UID:1230@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270208
 SUMMARY:Freetouring
 DESCRIPTION:(ausgebucht)\nKategorie: S/WS*\nLeitung: Nyffeler Christian\, c
  h_nyffeler@me.com\, +41 79 573 80 56\n\nDetails und Anmeldung: https://vas
- t-ch.github.io/belay-the-date/?event=1230
-URL:https://vast-ch.github.io/belay-the-date/?event=1230
+ t-ch.github.io/boedeli-im-sac/?event=1230
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1230
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:1223@belay-the-date
+UID:1223@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Skitour Adelboden
 DESCRIPTION:Kategorie: S/WS+\nLeitung: Schoch Monika\, monika.schoch@bluewi
  n.ch\, +41 33 822 39 93\, +41 79 756 02 81\n\nDetails und Anmeldung: https
- ://vast-ch.github.io/belay-the-date/?event=1223
-URL:https://vast-ch.github.io/belay-the-date/?event=1223
+ ://vast-ch.github.io/boedeli-im-sac/?event=1223
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1223
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-12-inklusiveskitourentagediemtigtal@belay-the-date
+UID:2027-02-12-inklusiveskitourentagediemtigtal@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270214
@@ -144,13 +144,13 @@ DESCRIPTION:Kategorie: S/L*\nLeitung: von Känel Nicole\, nicole.vonkaenel@
   Kosten sind exklusiv Spesen der Tourenleitung.\n\nWir gehen am Freitag un
  d Samstag auf kurze und einfache Touren im Diemtigtal. Es besteht die Mög
  lichkeit\, allenfalls auch erst am Freitag Abend anzureisen und Samstag mi
- tzukommen\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-da
- te/?event=2027-02-12-inklusiveskitourentagediemtigtal
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-12-inklusiveski
+ tzukommen\n\nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-s
+ ac/?event=2027-02-12-inklusiveskitourentagediemtigtal
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-02-12-inklusiveski
  tourentagediemtigtal
 END:VEVENT
 BEGIN:VEVENT
-UID:1202@belay-the-date
+UID:1202@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
@@ -161,33 +161,33 @@ DESCRIPTION:Kategorie: S/WS\nLeitung: Wullschleger Peter\, peter@2-radler.c
  re erste Abfahrt wartet. Anschliessend aufs Gemmenalphorn und je nach Verh
  ältnissen Abfahrt nach Beatenberg Waldegg\, oder Habkern.\n\n600-800Hm (j
  e nach Variante und TN)\n\nDetails und Anmeldung: https://vast-ch.github.i
- o/belay-the-date/?event=1202
-URL:https://vast-ch.github.io/belay-the-date/?event=1202
+ o/boedeli-im-sac/?event=1202
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1202
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-20-vollmondtourmitfonduebussalpsteintor@belay-the-date
+UID:2027-02-20-vollmondtourmitfonduebussalpsteintor@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Vollmondtour mit Fondue Bussalp / Steintor
 DESCRIPTION:Kategorie: S/WS+\nLeitung: Dick Martin\n\nDetails und Anmeldung
- : https://vast-ch.github.io/belay-the-date/?event=2027-02-20-vollmondtourm
+ : https://vast-ch.github.io/boedeli-im-sac/?event=2027-02-20-vollmondtourm
  itfonduebussalpsteintor
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-20-vollmondtour
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-02-20-vollmondtour
  mitfonduebussalpsteintor
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-24-schwalmere@belay-the-date
+UID:2027-02-24-schwalmere@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Schwalmere
 DESCRIPTION:Kategorie: S/ZS\nLeitung: Werner Rolf\n\nDetails und Anmeldung:
-  https://vast-ch.github.io/belay-the-date/?event=2027-02-24-schwalmere
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-02-24-schwalmere
+  https://vast-ch.github.io/boedeli-im-sac/?event=2027-02-24-schwalmere
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-02-24-schwalmere
 END:VEVENT
 BEGIN:VEVENT
-UID:1262@belay-the-date
+UID:1262@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
@@ -197,11 +197,11 @@ DESCRIPTION:Kategorie: S/WS\nLeitung: Theiler Tobias\, tobias.theiler@gmx.d
  e\, +41 77 257 52 66\nTreffpunkt: Interlaken Ost\nKosten: Anfahrt\ndie Kos
  ten sind inklusiv Spesen der Tourenleitung.\n\nHauptziel Wildgärst\, Abfa
  hrt durch das Wischbääch und zurück zur Schwarzwaldalp.\n\nDetails und 
- Anmeldung: https://vast-ch.github.io/belay-the-date/?event=1262
-URL:https://vast-ch.github.io/belay-the-date/?event=1262
+ Anmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=1262
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1262
 END:VEVENT
 BEGIN:VEVENT
-UID:1222@belay-the-date
+UID:1222@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270306
@@ -211,56 +211,56 @@ DESCRIPTION:(ausgebucht)\nKategorie: S/ZS*\nLeitung: Ruef Hugo\, ruef.schlu
  Skitouren-Eldorado im schneesicheren Langtaufertal. Seine unzähligen 3.00
  0er rund um die Weisskugel bieten uns viele Tourenmöglichkeiten. Übernac
  hten werden wir in der Mountain Lodge in Melag.\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=1222
-URL:https://vast-ch.github.io/belay-the-date/?event=1222
+ https://vast-ch.github.io/boedeli-im-sac/?event=1222
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1222
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:1292@belay-the-date
+UID:1292@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Lauener-Rothore
 DESCRIPTION:Kategorie: S/WS+\nLeitung: Schoch Monika\, monika.schoch@bluewi
  n.ch\, +41 33 822 39 93\, +41 79 756 02 81\n\nDetails und Anmeldung: https
- ://vast-ch.github.io/belay-the-date/?event=1292
-URL:https://vast-ch.github.io/belay-the-date/?event=1292
+ ://vast-ch.github.io/boedeli-im-sac/?event=1292
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1292
 END:VEVENT
 BEGIN:VEVENT
-UID:1228@belay-the-date
+UID:1228@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270316
 SUMMARY:Plaisir-Tourenwoche Bivio
 DESCRIPTION:Kategorie: S/bis ZS*\nLeitung: Paepke Daniela\, pepgut@gmx.ch\,
-  +41 79 778 94 74\n\nDetails und Anmeldung: https://vast-ch.github.io/bela
- y-the-date/?event=1228
-URL:https://vast-ch.github.io/belay-the-date/?event=1228
+  +41 79 778 94 74\n\nDetails und Anmeldung: https://vast-ch.github.io/boed
+ eli-im-sac/?event=1228
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1228
 END:VEVENT
 BEGIN:VEVENT
-UID:1224@belay-the-date
+UID:1224@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Brisen
 DESCRIPTION:Kategorie: S/ZS\nLeitung: Schoch Monika\, monika.schoch@bluewin
  .ch\, +41 33 822 39 93\, +41 79 756 02 81\n\nDetails und Anmeldung: https:
- //vast-ch.github.io/belay-the-date/?event=1224
-URL:https://vast-ch.github.io/belay-the-date/?event=1224
+ //vast-ch.github.io/boedeli-im-sac/?event=1224
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1224
 END:VEVENT
 BEGIN:VEVENT
-UID:1293@belay-the-date
+UID:1293@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:Ausbildungs-WE Skihochtouren
 DESCRIPTION:Kategorie: S/ZS*\nLeitung: Urfer Stefan\, stefan.urfer@gmx.ch\,
-  +41 79 481 61 20\n\nDetails und Anmeldung: https://vast-ch.github.io/bela
- y-the-date/?event=1293
-URL:https://vast-ch.github.io/belay-the-date/?event=1293
+  +41 79 481 61 20\n\nDetails und Anmeldung: https://vast-ch.github.io/boed
+ eli-im-sac/?event=1293
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1293
 END:VEVENT
 BEGIN:VEVENT
-UID:1274@belay-the-date
+UID:1274@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270322
@@ -268,23 +268,23 @@ SUMMARY:Skitourenwochenende Liedernenhütte (Sektion und JO)
 DESCRIPTION:Kategorie: S/WS+\nLeitung: Ruef Hugo\, ruef.schluep@bluewin.ch\
  , 0000\n\nAufstieg zur Liedernenhütte. Touren nach Verhältnissen in der 
  Umgebung der Hütte am Samstag und am Sonntag. Für die JO ist Rahel Ruef 
- mit dabei.\n\nDetails und Anmeldung: https://vast-ch.github.io/belay-the-d
- ate/?event=1274
-URL:https://vast-ch.github.io/belay-the-date/?event=1274
+ mit dabei.\n\nDetails und Anmeldung: https://vast-ch.github.io/boedeli-im-
+ sac/?event=1274
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1274
 END:VEVENT
 BEGIN:VEVENT
-UID:1231@belay-the-date
+UID:1231@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270418
 SUMMARY:Skitourenlager Fiesch (JO und Sektion)
 DESCRIPTION:Kategorie: S/WS-S*\nLeitung: Anderegg Beat\, jo@sac-interlaken.
  ch\, +41 79 693 86 75\n\nDetails und Anmeldung: https://vast-ch.github.io/
- belay-the-date/?event=1231
-URL:https://vast-ch.github.io/belay-the-date/?event=1231
+ boedeli-im-sac/?event=1231
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1231
 END:VEVENT
 BEGIN:VEVENT
-UID:1203@belay-the-date
+UID:1203@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
@@ -294,43 +294,43 @@ DESCRIPTION:Kategorie: S/WS+\nLeitung: Wullschleger Peter\, peter@2-radler.
  ng Räterichsbodensee beim Grimsel\, soweit wie die Passtrasse geöffnet i
  st. 1100Hm Aufstieg zur Ostgratschulter des Älplistock. Über die weiten 
  Hänge der Bächliplatten geht’s auf hoffentlich perfektem Sulz zurück 
- zum Ausgangspunkt.\n\nDetails und Anmeldung: https://vast-ch.github.io/bel
- ay-the-date/?event=1203
-URL:https://vast-ch.github.io/belay-the-date/?event=1203
+ zum Ausgangspunkt.\n\nDetails und Anmeldung: https://vast-ch.github.io/boe
+ deli-im-sac/?event=1203
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1203
 END:VEVENT
 BEGIN:VEVENT
-UID:1294@belay-the-date
+UID:1294@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270518
 SUMMARY:Skihochtour Pfingsten mit JO
 DESCRIPTION:Kategorie: S/ZS*\nLeitung: Urfer Stefan\, stefan.urfer@gmx.ch\,
-  +41 79 481 61 20\n\nDetails und Anmeldung: https://vast-ch.github.io/bela
- y-the-date/?event=1294
-URL:https://vast-ch.github.io/belay-the-date/?event=1294
+  +41 79 481 61 20\n\nDetails und Anmeldung: https://vast-ch.github.io/boed
+ eli-im-sac/?event=1294
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1294
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-12-12-skitechnikkurs@belay-the-date
+UID:2027-12-12-skitechnikkurs@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20271212
 DTEND;VALUE=DATE:20271213
 SUMMARY:Skitechnikkurs
 DESCRIPTION:Kategorie: S/L\nLeitung: Anderegg Beat\, jo@sac-interlaken.ch\,
-  +41 79 693 86 75\n\nDetails und Anmeldung: https://vast-ch.github.io/bela
- y-the-date/?event=2027-12-12-skitechnikkurs
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-12-12-skitechnikku
+  +41 79 693 86 75\n\nDetails und Anmeldung: https://vast-ch.github.io/boed
+ eli-im-sac/?event=2027-12-12-skitechnikkurs
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-12-12-skitechnikku
  rs
 END:VEVENT
 BEGIN:VEVENT
-UID:2028-01-14-einsteigerkursskitouren@belay-the-date
+UID:2028-01-14-einsteigerkursskitouren@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20280114
 DTEND;VALUE=DATE:20280117
 SUMMARY:Einsteigerkurs Skitouren
 DESCRIPTION:Kategorie: S/WS*\nLeitung: Grossniklaus Kaspar\n\nDetails und A
- nmeldung: https://vast-ch.github.io/belay-the-date/?event=2028-01-14-einst
+ nmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2028-01-14-einst
  eigerkursskitouren
-URL:https://vast-ch.github.io/belay-the-date/?event=2028-01-14-einsteigerku
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2028-01-14-einsteigerku
  rsskitouren
 END:VEVENT
 END:VCALENDAR

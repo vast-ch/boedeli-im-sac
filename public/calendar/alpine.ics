@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//vast.ch//Belay the Date//DE
+PRODID:-//vast.ch//Bödeli im SAC//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SAC Interlaken: alpine
@@ -25,83 +25,83 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1293@belay-the-date
+UID:1293@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:Ausbildungs-WE Skihochtouren
 DESCRIPTION:Kategorie: S/ZS*\nLeitung: Urfer Stefan\, stefan.urfer@gmx.ch\,
-  +41 79 481 61 20\n\nDetails und Anmeldung: https://vast-ch.github.io/bela
- y-the-date/?event=1293
-URL:https://vast-ch.github.io/belay-the-date/?event=1293
+  +41 79 481 61 20\n\nDetails und Anmeldung: https://vast-ch.github.io/boed
+ eli-im-sac/?event=1293
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1293
 END:VEVENT
 BEGIN:VEVENT
-UID:1294@belay-the-date
+UID:1294@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270518
 SUMMARY:Skihochtour Pfingsten mit JO
 DESCRIPTION:Kategorie: S/ZS*\nLeitung: Urfer Stefan\, stefan.urfer@gmx.ch\,
-  +41 79 481 61 20\n\nDetails und Anmeldung: https://vast-ch.github.io/bela
- y-the-date/?event=1294
-URL:https://vast-ch.github.io/belay-the-date/?event=1294
+  +41 79 481 61 20\n\nDetails und Anmeldung: https://vast-ch.github.io/boed
+ eli-im-sac/?event=1294
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=1294
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-23-ausbildungstagsommer@belay-the-date
+UID:2027-05-23-ausbildungstagsommer@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Ausbildungstag Sommer
 DESCRIPTION:Kategorie: H*\nLeitung: Nyffeler Christian\, ch_nyffeler@me.com
  \, +41 79 573 80 56\n\nSchwerpunkt\n\nDetails und Anmeldung: https://vast-
- ch.github.io/belay-the-date/?event=2027-05-23-ausbildungstagsommer
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-05-23-ausbildungst
+ ch.github.io/boedeli-im-sac/?event=2027-05-23-ausbildungstagsommer
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-05-23-ausbildungst
  agsommer
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-29-hochtourenwoche@belay-the-date
+UID:2027-06-29-hochtourenwoche@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270704
 SUMMARY:Hochtourenwoche
 DESCRIPTION:Kategorie: H/ZS*\nLeitung: Grossniklaus Kaspar\n\nDetails und A
- nmeldung: https://vast-ch.github.io/belay-the-date/?event=2027-06-29-hocht
+ nmeldung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-06-29-hocht
  ourenwoche
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-06-29-hochtourenwo
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-06-29-hochtourenwo
  che
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-07-18-hochtourmitbergführer@belay-the-date
+UID:2027-07-18-hochtourmitbergführer@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270720
 SUMMARY:Hochtour mit Bergführer
 DESCRIPTION:Kategorie: H/ZS*\nLeitung: Theiler Tobias\n\nDetails und Anmeld
- ung: https://vast-ch.github.io/belay-the-date/?event=2027-07-18-hochtourmi
+ ung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-07-18-hochtourmi
  tbergf%C3%BChrer
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-07-18-hochtourmitb
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-07-18-hochtourmitb
  ergf%C3%BChrer
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-07-30-galenstock@belay-the-date
+UID:2027-07-30-galenstock@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270801
 SUMMARY:Galenstock
 DESCRIPTION:Kategorie: H/WS+\nLeitung: Rentsch Esther\n\nDetails und Anmeld
- ung: https://vast-ch.github.io/belay-the-date/?event=2027-07-30-galenstock
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-07-30-galenstock
+ ung: https://vast-ch.github.io/boedeli-im-sac/?event=2027-07-30-galenstock
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-07-30-galenstock
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-08-21-hochtourfründenhornmitjo@belay-the-date
+UID:2027-08-21-hochtourfründenhornmitjo@boedeli-im-sac
 DTSTAMP:20261215T224620Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270823
 SUMMARY:Hochtour Fründenhorn mit JO
 DESCRIPTION:Kategorie: H\nLeitung: Anderegg Beat\n\nDetails und Anmeldung: 
- https://vast-ch.github.io/belay-the-date/?event=2027-08-21-hochtourfr%C3%B
+ https://vast-ch.github.io/boedeli-im-sac/?event=2027-08-21-hochtourfr%C3%B
  Cndenhornmitjo
-URL:https://vast-ch.github.io/belay-the-date/?event=2027-08-21-hochtourfr%C
+URL:https://vast-ch.github.io/boedeli-im-sac/?event=2027-08-21-hochtourfr%C
  3%BCndenhornmitjo
 END:VEVENT
 END:VCALENDAR
