@@ -13,7 +13,7 @@ a ⋮. Belay the Date puts them together in one place:
 - **One list for the whole year**, month by month, from today on (past ones
   on request), merged from all six pages of the club's site.
 - **Filters that show their count**: activity (ski tour, snowshoe, alpine,
-  climbing, ...), group (Section, Jeudisten, Grizzlis, JO, Families), _sign-up
+  climbing, ...), group (Section, Jeudisten, Grizzlis, JO, Families), leader, _sign-up
   open_, _several days_, _starred_, and a search over title, leader, place and
   text. All of it lives in the URL, so a filtered view can be shared.
 - **A calendar view**, a month at a time, to see clashes and free weekends.
