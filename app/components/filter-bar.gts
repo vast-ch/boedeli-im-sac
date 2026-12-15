@@ -107,7 +107,8 @@ export default class FilterBar extends Component {
       data-test-filters
       {{measure}}
     >
-      <div class="flex items-center gap-2">
+      {{! The switch stretches to the search field's height }}
+      <div class="flex items-stretch gap-2">
         <div class="min-w-0 flex-1">
           <Input
             @type="search"
@@ -139,9 +140,10 @@ export default class FilterBar extends Component {
         <SegmentedControl
           @value={{this.calendar.view}}
           @onChange={{this.setView}}
-          @size="sm"
+          @size="md"
           @color="primary"
           aria-label={{t "view.label"}}
+          class="self-stretch"
           as |s|
         >
           <s.Item @value="list" data-test-view="list">

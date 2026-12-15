@@ -8,7 +8,7 @@
 - Filter by leader: a searchable picker among the filter chips (several at
   once, with counts), and "all events by this leader" in an event.
 - The search icon has room from the text, and the search field has one clear
-  button instead of two.
+  button instead of two; the List/Calendar switch is as tall as the search.
 - The month header in the list stays readable when it sticks while scrolling.
 - Buttons, tags and links are Frontile components throughout; in the
   calendar, booked-out events are struck through.
