@@ -3,7 +3,7 @@ import { tracked } from '@glimmer/tracking';
 import { service } from '@ember/service';
 import { concat } from '@ember/helper';
 import { t } from 'ember-intl';
-import { Button, Drawer } from 'frontile';
+import { Button, Chip, Drawer, ExternalLink } from 'frontile';
 
 import CalendarButtons from './calendar-buttons.gts';
 import GradeInfo from './grade-info.gts';
@@ -114,11 +114,7 @@ export default class EventDetail extends Component {
   }
 
   get mapUrl() {
-    const where = this.event?.meetingPoint;
-
-    return where
-      ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(where)}`
-      : undefined;
+    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(this.event?.meetingPoint ?? '')}`;
   }
 
   get paragraphs() {
@@ -192,17 +188,20 @@ export default class EventDetail extends Component {
               <div class="mt-2 flex flex-wrap items-center gap-1.5">
                 <StatusBadge @event={{e}} @size="md" />
                 {{#each this.activities as |a|}}
-                  <span
-                    class="inline-flex items-center gap-1 rounded-full bg-stone-100 px-2 py-0.5 text-sm text-stone-700 dark:bg-stone-800 dark:text-stone-300"
-                  ><span aria-hidden="true">{{a.icon}}</span>
-                    {{t (concat "activity." a.activity)}}</span>
+                  <Chip @variant="soft">
+                    <span aria-hidden="true">{{a.icon}}</span>
+                    {{t (concat "activity." a.activity)}}
+                  </Chip>
                 {{/each}}
                 {{#each this.groups as |g|}}
-                  <span
-                    class="inline-flex items-center gap-1 rounded-full bg-secondary-subtle px-2 py-0.5 text-sm text-secondary-bolder"
+                  <Chip
+                    @variant="soft"
+                    @color="secondary"
                     title={{t (concat "group." g.group ".about")}}
-                  ><span aria-hidden="true">{{g.icon}}</span>
-                    {{t (concat "group." g.group ".name")}}</span>
+                  >
+                    <span aria-hidden="true">{{g.icon}}</span>
+                    {{t (concat "group." g.group ".name")}}
+                  </Chip>
                 {{/each}}
               </div>
             </div>
@@ -318,12 +317,9 @@ export default class EventDetail extends Component {
                     }}</dt>
                   <dd>
                     {{e.meetingPoint}}
-                    <a
-                      href={{this.mapUrl}}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="ms-1 text-secondary underline"
-                    >{{t "detail.map"}}</a>
+                    <ExternalLink @href={{this.mapUrl}} @underline="always">{{t
+                        "detail.map"
+                      }}</ExternalLink>
                   </dd>
                 {{/if}}
 
@@ -370,19 +366,26 @@ export default class EventDetail extends Component {
                     <ul class="mt-1 flex flex-col gap-1">
                       {{#each e.leader.emails as |email|}}
                         <li>
-                          <a
-                            href={{this.mailto email}}
-                            class="break-all text-secondary underline"
+                          <ExternalLink
+                            @href={{this.mailto email}}
+                            @target="_self"
+                            @showIcon={{false}}
+                            @underline="always"
                             data-test-mail
-                          >✉️ {{email}}</a>
+                          >✉️
+                            <span
+                              class="break-all"
+                            >{{email}}</span></ExternalLink>
                         </li>
                       {{/each}}
                       {{#each e.leader.phones as |phone|}}
                         <li>
-                          <a
-                            href="tel:{{phone}}"
-                            class="text-secondary underline"
-                          >📞 {{phone}}</a>
+                          <ExternalLink
+                            @href="tel:{{phone}}"
+                            @target="_self"
+                            @showIcon={{false}}
+                            @underline="always"
+                          >📞 {{phone}}</ExternalLink>
                         </li>
                       {{/each}}
                     </ul>
@@ -392,12 +395,9 @@ export default class EventDetail extends Component {
                 {{#if e.pdf}}
                   <dt class="font-semibold text-stone-500">PDF</dt>
                   <dd>
-                    <a
-                      href={{e.pdf}}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="text-secondary underline"
-                    >{{t "detail.pdf"}}</a>
+                    <ExternalLink @href={{e.pdf}} @underline="always">{{t
+                        "detail.pdf"
+                      }}</ExternalLink>
                   </dd>
                 {{/if}}
               </dl>

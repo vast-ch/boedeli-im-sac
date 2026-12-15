@@ -2,9 +2,13 @@
 
 ## Unreleased
 
-- The month view is just the calendar, without the list below it; bigger
+- The month view is now called Calendar, and is just the calendar, without
+  the list below it; bigger
   tap targets for the events on a phone.
 - The search icon has room from the text.
+- The month header in the list stays readable when it sticks while scrolling.
+- Buttons, tags and links are Frontile components throughout; in the
+  calendar, booked-out events are struck through.
 
 ## 0.1.0 (2026-12-15)
 

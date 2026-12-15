@@ -1,7 +1,6 @@
 import Component from '@glimmer/component';
 import { service } from '@ember/service';
 import { concat, fn } from '@ember/helper';
-import { on } from '@ember/modifier';
 import { t } from 'ember-intl';
 import { Button, Input, SegmentedControl, ToggleButton } from 'frontile';
 
@@ -76,7 +75,7 @@ export default class FilterBar extends Component {
   setOpen = (open: boolean) => this.calendar.update({ open });
   setMultiDay = (multiDay: boolean) => this.calendar.update({ multiDay });
   setStarred = (starred: boolean) => this.calendar.update({ starred });
-  setPast = (past: boolean) => this.calendar.update({ past });
+  showPast = () => this.calendar.update({ past: true });
   setView = (view: View) => this.calendar.setView(view);
 
   <template>
@@ -128,10 +127,10 @@ export default class FilterBar extends Component {
             <span class="hidden sm:inline">{{t "view.list"}}</span>
             <span class="sr-only sm:hidden">{{t "view.list"}}</span>
           </s.Item>
-          <s.Item @value="month" data-test-view="month">
+          <s.Item @value="calendar" data-test-view="calendar">
             <span aria-hidden="true">▦</span>
-            <span class="hidden sm:inline">{{t "view.month"}}</span>
-            <span class="sr-only sm:hidden">{{t "view.month"}}</span>
+            <span class="hidden sm:inline">{{t "view.calendar"}}</span>
+            <span class="sr-only sm:hidden">{{t "view.calendar"}}</span>
           </s.Item>
         </SegmentedControl>
       </div>
@@ -226,12 +225,12 @@ export default class FilterBar extends Component {
           {{t "filters.count" count=this.calendar.visible.length}}
           {{#unless this.filters.past}}
             ·
-            <button
-              type="button"
-              class="underline decoration-dotted underline-offset-2 hover:text-stone-900 dark:hover:text-white"
-              {{on "click" (fn this.setPast true)}}
+            <Button
+              @variant="link"
+              @size="xs"
+              @onPress={{this.showPast}}
               data-test-show-past
-            >{{t "filters.showPast"}}</button>
+            >{{t "filters.showPast"}}</Button>
           {{/unless}}
         </p>
         {{#if this.calendar.isFiltered}}

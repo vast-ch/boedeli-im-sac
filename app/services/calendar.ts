@@ -16,10 +16,10 @@ import type { Activity, Group } from '../events/types.ts';
 import type EventsService from './events.ts';
 import type StarredService from './starred.ts';
 
-export type View = 'list' | 'month';
+export type View = 'list' | 'calendar';
 
 /**
- * What the visitor looks at: the filters, list or month, which month, which
+ * What the visitor looks at: the filters, list or calendar, which month, which
  * event is open. All of it lives in the URL, so a link shows the same thing
  * (`?act=ski&open=1&event=1244`), and Back closes an open event.
  */
@@ -29,7 +29,7 @@ export default class CalendarService extends Service {
 
   @tracked filters: Filters = NO_FILTERS;
   @tracked view: View = 'list';
-  /** The month the month view shows, YYYY-MM. */
+  /** The month the calendar shows, YYYY-MM. */
   @tracked month = '';
   @tracked openId?: string;
   /** The last event opened: the drawer shows it while it slides away. */
@@ -47,7 +47,7 @@ export default class CalendarService extends Service {
       activities: ACTIVITIES,
       groups: GROUPS,
     });
-    this.view = params.get('view') === 'month' ? 'month' : 'list';
+    this.view = params.get('view') === 'calendar' ? 'calendar' : 'list';
     this.month = /^\d{4}-\d{2}$/.test(params.get('month') ?? '')
       ? params.get('month')!
       : this.events.today.slice(0, 7);
@@ -66,10 +66,10 @@ export default class CalendarService extends Service {
       else url.searchParams.delete(key);
     };
 
-    set('view', this.view === 'month' ? 'month' : undefined);
+    set('view', this.view === 'calendar' ? 'calendar' : undefined);
     set(
       'month',
-      this.view === 'month' && this.month !== this.events.today.slice(0, 7)
+      this.view === 'calendar' && this.month !== this.events.today.slice(0, 7)
         ? this.month
         : undefined,
     );

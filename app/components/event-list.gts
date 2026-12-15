@@ -28,7 +28,7 @@ export default class EventList extends Component {
         <section class="mt-6" aria-labelledby="month-{{m.month}}">
           <h2
             id="month-{{m.month}}"
-            class="scroll-mt-header sticky top-[var(--filters-height,0)] z-10 mb-3 flex items-baseline gap-2 font-display text-xl font-bold text-stone-800 dark:text-stone-200"
+            class="scroll-mt-header sticky top-[var(--filters-height,0)] z-10 -mx-4 mb-3 flex items-baseline gap-2 border-b border-stone-200 bg-stone-50/95 px-4 py-2 font-display text-xl font-bold text-stone-800 backdrop-blur-md sm:-mx-6 sm:px-6 dark:border-stone-800 dark:bg-stone-950/95 dark:text-stone-200"
             data-test-month={{m.month}}
           >
             {{m.name}}

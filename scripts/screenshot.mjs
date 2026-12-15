@@ -3,7 +3,7 @@
 //   pnpm screenshot
 //     The README picture: builds the app, serves it, and puts three phone
 //     views side by side in phone frames, in docs/screenshots.jpg: the list,
-//     the month, an open tour.
+//     the calendar, an open tour.
 //
 //   pnpm screenshot <url> <out.png> [width] [height]
 //     One page of a running app as a PNG, with the console's errors.
@@ -25,7 +25,7 @@ async function one(url, out, width = '1440', height = '1000') {
 // What each phone shows: the page's query, and where to scroll to
 const SHOTS = [
   { query: 'lang=de', scrollTo: null },
-  { query: 'lang=de&view=month&month=2027-02', scrollTo: null },
+  { query: 'lang=de&view=calendar&month=2027-02', scrollTo: null },
   { query: 'lang=de&event=1014', scrollTo: null },
 ];
 

@@ -8,7 +8,7 @@ import AppFooter from '../components/app-footer.gts';
 import EventDetail from '../components/event-detail.gts';
 import EventList from '../components/event-list.gts';
 import FilterBar from '../components/filter-bar.gts';
-import MonthView from '../components/month-view.gts';
+import CalendarView from '../components/calendar-view.gts';
 
 import type CalendarService from '../services/calendar.ts';
 import type EventsService from '../services/events.ts';
@@ -17,8 +17,8 @@ export default class Application extends Component {
   @service declare calendar: CalendarService;
   @service declare events: EventsService;
 
-  get isMonth() {
-    return this.calendar.view === 'month';
+  get isCalendar() {
+    return this.calendar.view === 'calendar';
   }
 
   <template>
@@ -40,8 +40,8 @@ export default class Application extends Component {
         {{else}}
           <FilterBar />
 
-          {{#if this.isMonth}}
-            <MonthView />
+          {{#if this.isCalendar}}
+            <CalendarView />
           {{else}}
             <EventList />
           {{/if}}

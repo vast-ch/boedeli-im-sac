@@ -3,7 +3,7 @@
 **Every tour and event of SAC Sektion Interlaken: find it, star it, put it in
 your calendar, and sign up with the club in one click.**
 
-![The list, the month and an open tour, on a phone](docs/screenshots.jpg)
+![The list, the calendar and an open tour, on a phone](docs/screenshots.jpg)
 
 The club's own calendar is spread over several pages (Termine, Ausschreibungen,
 Jahresprogramm, the Jeudisten, Grizzli and FABE calendars), each with a
@@ -16,7 +16,7 @@ a ⋮. Belay the Date puts them together in one place:
   climbing, ...), group (Section, Jeudisten, Grizzlis, JO, Families), _sign-up
   open_, _several days_, _starred_, and a search over title, leader, place and
   text. All of it lives in the URL, so a filtered view can be shared.
-- **A month view** to see clashes and free weekends.
+- **A calendar view**, a month at a time, to see clashes and free weekends.
 - **Each event in full**: date and duration, what the grade means (SAC
   scales), meeting point with a map, cost, what the form asks, the leader with
   a mail already addressed, the PDF, and where it stands: _online sign-up
@@ -71,6 +71,6 @@ pnpm screenshot    # remake docs/screenshots.jpg
   Shared by the scraper, the app and the Node tests.
 - `app/services/`: `events` (the data), `calendar` (filters, view and open
   event, synced to the URL), `starred`, `locale`.
-- `app/components/`: the header, filter bar, list, month view, event card and
+- `app/components/`: the header, filter bar, list, calendar view, event card and
   drawer, subscribe dialog.
 - `translations/`: `de.json` (the reference) and `en.json`.

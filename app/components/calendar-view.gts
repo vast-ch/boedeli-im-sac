@@ -1,7 +1,6 @@
 import Component from '@glimmer/component';
 import { service } from '@ember/service';
 import { fn } from '@ember/helper';
-import { on } from '@ember/modifier';
 import { t } from 'ember-intl';
 import { Button } from 'frontile';
 
@@ -19,26 +18,12 @@ import type EventsService from '../services/events.ts';
 import type LocaleService from '../services/locale.ts';
 import type { ClubEvent } from '../events/types.ts';
 
-// Written out in full: Tailwind only builds classes it can read here
-const PILL: Record<string, string> = {
-  success:
-    'bg-success-subtle text-success-bolder border-success-soft hover:bg-success-muted',
-  warning:
-    'bg-warning-subtle text-warning-bolder border-warning-soft hover:bg-warning-muted',
-  danger:
-    'bg-danger-subtle text-danger-bolder border-danger-soft hover:bg-danger-muted line-through decoration-1',
-  secondary:
-    'bg-secondary-subtle text-secondary-bolder border-secondary-soft hover:bg-secondary-muted',
-  neutral:
-    'bg-stone-100 text-stone-700 border-stone-200 hover:bg-stone-200 dark:bg-stone-800 dark:text-stone-300 dark:border-stone-700',
-};
-
 /**
  * A month on a wall calendar: what's on which day, so clashes and free
  * weekends show at a glance. A multi-day tour is on each of its days. On a
  * phone the days show an icon per event; a tap opens it.
  */
-export default class MonthView extends Component {
+export default class CalendarView extends Component {
   @service declare calendar: CalendarService;
   @service declare events: EventsService;
   @service declare locale: LocaleService;
@@ -82,7 +67,8 @@ export default class MonthView extends Component {
             icon: event.activities[0]
               ? ACTIVITY_ICON[event.activities[0]]
               : '•',
-            pill: PILL[statusOf(event, today).color] ?? PILL.neutral,
+            color: statusOf(event, today).color,
+            isFull: event.full,
             continues: event.start < day,
           }));
 
@@ -169,30 +155,36 @@ export default class MonthView extends Component {
                   {{! Phone: a dot per event; wider: a pill with the title }}
                   <div class="flex flex-wrap gap-0.5 sm:hidden">
                     {{#each cell.events as |e|}}
-                      <button
-                        type="button"
-                        class="flex min-h-6 min-w-6 items-center justify-center rounded border text-xs
-                          {{e.pill}}"
+                      <Button
+                        @variant="soft"
+                        @color={{e.color}}
+                        @size="xs"
+                        @onPress={{fn this.calendar.open e.event.id}}
                         title={{e.event.title}}
                         aria-label={{e.event.title}}
-                        {{on "click" (fn this.calendar.open e.event.id)}}
-                      >{{e.icon}}</button>
+                      >{{e.icon}}</Button>
                     {{/each}}
                   </div>
-                  <div class="hidden flex-col gap-0.5 sm:flex">
+                  {{! A grid track: the button fills the day, the title truncates }}
+                  <div class="hidden grid-cols-[minmax(0,1fr)] gap-0.5 sm:grid">
                     {{#each cell.events as |e|}}
-                      <button
-                        type="button"
-                        class="truncate rounded-md border px-1 py-0.5 text-start text-xs leading-tight
-                          {{e.pill}}
-                          {{if e.continues 'opacity-70'}}"
+                      <Button
+                        @variant="soft"
+                        @color={{e.color}}
+                        @size="xs"
+                        @onPress={{fn this.calendar.open e.event.id}}
                         title={{e.event.title}}
-                        {{on "click" (fn this.calendar.open e.event.id)}}
                         data-test-pill={{e.event.id}}
                       >
-                        {{#if e.continues}}↳{{else}}{{e.icon}}{{/if}}
-                        {{e.event.title}}
-                      </button>
+                        <span
+                          class="min-w-0 flex-1 truncate text-start
+                            {{if e.isFull 'line-through'}}
+                            {{if e.continues 'opacity-70'}}"
+                        >
+                          {{#if e.continues}}↳{{else}}{{e.icon}}{{/if}}
+                          {{e.event.title}}
+                        </span>
+                      </Button>
                     {{/each}}
                   </div>
                 </div>

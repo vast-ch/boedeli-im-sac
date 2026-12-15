@@ -20,7 +20,7 @@
   "view": {
     "label": "View",
     "list": "List",
-    "month": "Month"
+    "calendar": "Calendar"
   },
   "activity": {
     "ski": "Ski tour",

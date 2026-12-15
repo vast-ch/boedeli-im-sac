@@ -141,9 +141,9 @@ module('Acceptance | the calendar', function (hooks) {
     assert.deepEqual(shown(), ['1222']);
   });
 
-  test('the month view', async function (assert) {
+  test('the calendar view', async function (assert) {
     await visit('/');
-    await click('[data-test-view="month"]');
+    await click('[data-test-view="calendar"]');
 
     assert.dom('[data-test-month-title]').hasText('Dezember 2026');
 

@@ -1,6 +1,7 @@
 import Component from '@glimmer/component';
 import { service } from '@ember/service';
 import { t } from 'ember-intl';
+import { ExternalLink } from 'frontile';
 
 import type EventsService from '../services/events.ts';
 import type LocaleService from '../services/locale.ts';
@@ -32,26 +33,20 @@ export default class AppFooter extends Component {
         {{/if}}
         <p>
           {{t "footer.unofficial"}}
-          <a
-            href="https://sac-interlaken.ch/index.php/termine?view=termine"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="underline"
-          >sac-interlaken.ch</a>.
-          <a
-            href="https://sac-interlaken.ch/dokumente/jahresprogramm/Jahresprogramm_2027.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="underline"
-          >{{t "footer.pdf"}}</a>
+          <ExternalLink
+            @href="https://sac-interlaken.ch/index.php/termine?view=termine"
+            @underline="always"
+          >sac-interlaken.ch</ExternalLink>.
+          <ExternalLink
+            @href="https://sac-interlaken.ch/dokumente/jahresprogramm/Jahresprogramm_2027.pdf"
+            @underline="always"
+          >{{t "footer.pdf"}}</ExternalLink>
         </p>
         <p>
-          <a
-            href="https://github.com/vast-ch/belay-the-date"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="underline"
-          >GitHub</a>
+          <ExternalLink
+            @href="https://github.com/vast-ch/belay-the-date"
+            @underline="always"
+          >GitHub</ExternalLink>
           ·
           {{t "footer.made"}}
         </p>

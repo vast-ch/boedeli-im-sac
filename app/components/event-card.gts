@@ -3,6 +3,7 @@ import { service } from '@ember/service';
 import { concat } from '@ember/helper';
 import { on } from '@ember/modifier';
 import { t } from 'ember-intl';
+import { Chip } from 'frontile';
 
 import DateBlock from './date-block.gts';
 import StarButton from './star-button.gts';
@@ -103,18 +104,15 @@ export default class EventCard extends Component<Signature> {
 
         <div class="mt-2 flex flex-wrap items-center gap-1.5">
           {{#each this.activities as |a|}}
-            <span
-              class="inline-flex items-center gap-1 rounded-full bg-stone-100 px-2 py-0.5 text-xs font-medium text-stone-700 dark:bg-stone-800 dark:text-stone-300"
-            >
+            <Chip @variant="soft" @size="xs">
               <span aria-hidden="true">{{a.icon}}</span>
               {{t (concat "activity." a.activity)}}
-            </span>
+            </Chip>
           {{/each}}
           {{#if @event.grade}}
-            <span
-              class="inline-flex items-center rounded-full border border-stone-300 px-2 py-0.5 font-mono text-xs text-stone-700 dark:border-stone-700 dark:text-stone-300"
-              title={{t "event.grade"}}
-            >{{@event.grade}}</span>
+            <Chip @variant="outline" @size="xs" title={{t "event.grade"}}><span
+                class="font-mono"
+              >{{@event.grade}}</span></Chip>
           {{/if}}
           <StatusBadge @event={{@event}} />
         </div>
