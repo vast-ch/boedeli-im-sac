@@ -31,7 +31,8 @@ export default defineConfig({
         name: 'Bödeli im SAC: Touren der SAC Sektion Interlaken',
         short_name: 'Bödeli im SAC',
         description:
-          'Every tour and event of SAC Interlaken: find it, star it, put it in your calendar.',
+          'Alle Touren und Anlässe der SAC Sektion Interlaken: finden, merken, in den Kalender.',
+        lang: 'de',
         theme_color: '#e0f2fe',
         background_color: '#fafaf9',
         display: 'standalone',
