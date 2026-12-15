@@ -78,3 +78,7 @@ pnpm screenshot    # remake docs/screenshots.jpg
 - `app/components/`: the header, filter bar, list, calendar view, event card and
   drawer, subscribe dialog.
 - `translations/`: `de.json` (the reference) and `en.json`.
+
+## Made by
+
+[vast.ch](https://vast.ch). Not affiliated with the SAC.

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The footer says who made it: vast.ch.
 - A new logo and app icon to match the name: a sack with a peak sticking
   out of it.
 - Renamed to **Bödeli im SAC** (was Belay the Date): new address

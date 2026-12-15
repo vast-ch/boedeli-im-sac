@@ -49,6 +49,11 @@ export default class AppFooter extends Component {
           >GitHub</ExternalLink>
           ·
           {{t "footer.made"}}
+          <ExternalLink
+            @href="https://vast.ch"
+            @underline="always"
+            data-test-vast
+          >vast.ch</ExternalLink>
         </p>
       </div>
     </footer>
