@@ -3,8 +3,9 @@
 ## Unreleased
 
 - The footer says who made it: vast.ch.
-- A new logo and app icon to match the name: a sack with a peak sticking
-  out of it.
+- A new logo and app icon to match the name: an ibex (Steinbock, from the
+  Interlaken and Unterseen arms) peeking out of a sack and looking right,
+  with a white border so it shows on dark backgrounds.
 - Renamed to **Bödeli im SAC** (was Belay the Date): new address
   vast-ch.github.io/boedeli-im-sac.
 - The month view is now called Calendar, and is just the calendar, without

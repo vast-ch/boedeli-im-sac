@@ -7,7 +7,8 @@ your calendar, and sign up with the club in one click.**
 
 The name: the Bödeli is the plain between the lakes where Interlaken lies,
 and "die Katze im Sack kaufen" is buying a pig in a poke. Here you know
-exactly what's in the SAC.
+exactly what's in the SAC. The logo is an ibex (Steinbock, from the
+Interlaken and Unterseen coats of arms) peeking out of one.
 
 The club's own calendar is spread over several pages (Termine, Ausschreibungen,
 Jahresprogramm, the Jeudisten, Grizzli and FABE calendars), each with a
