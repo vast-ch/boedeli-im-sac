@@ -6,7 +6,7 @@
   the list below it; bigger
   tap targets for the events on a phone.
 - Filter by leader: a searchable picker among the filter chips (several at
-  once, with counts), and "all events by this leader" in an event.
+  once, with counts), and an "All events by this leader" button in an event.
 - The search icon has room from the text, and the search field has one clear
   button instead of two; the List/Calendar switch is as tall as the search.
 - The month header in the list stays readable when it sticks while scrolling.

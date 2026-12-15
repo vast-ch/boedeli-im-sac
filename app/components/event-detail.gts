@@ -362,15 +362,7 @@ export default class EventDetail extends Component {
                       "detail.leader"
                     }}</dt>
                   <dd data-test-leader>
-                    <p class="flex flex-wrap items-baseline gap-x-2">
-                      {{e.leader.name}}
-                      <Button
-                        @variant="link"
-                        @size="xs"
-                        @onPress={{fn this.calendar.showLeader e.leader.name}}
-                        data-test-leader-events
-                      >{{t "detail.leaderEvents"}}</Button>
-                    </p>
+                    <p>{{e.leader.name}}</p>
                     <ul class="mt-1 flex flex-col gap-1">
                       {{#each e.leader.emails as |email|}}
                         <li>
@@ -397,6 +389,18 @@ export default class EventDetail extends Component {
                         </li>
                       {{/each}}
                     </ul>
+                    <Button
+                      @variant="soft"
+                      @color="secondary"
+                      @size="sm"
+                      @onPress={{fn this.calendar.showLeader e.leader.name}}
+                      class="mt-2"
+                      data-test-leader-events
+                    >
+                      <span aria-hidden="true">🔎</span>
+                      {{t "detail.leaderEvents"}}
+                      <span aria-hidden="true">→</span>
+                    </Button>
                   </dd>
                 {{/if}}
 

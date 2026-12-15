@@ -106,7 +106,7 @@
     "signUpTo": "Anmeldung an",
     "formAsks": "Das Formular fragt",
     "leader": "Leitung",
-    "leaderEvents": "alle Anlässe dieser Leitung",
+    "leaderEvents": "Alle Anlässe dieser Leitung",
     "pdf": "Ausschreibung als PDF",
     "source": "Alle Angaben von sac-interlaken.ch, täglich übernommen. Verbindlich ist die Ausschreibung des SAC.",
     "mailSubject": "Anmeldung: {title} ({date})"
