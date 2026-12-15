@@ -10,6 +10,8 @@
   once, with counts), and an "All events by this leader" button in an event.
 - The search icon has room from the text, and the search field has one clear
   button instead of two; the List/Calendar switch is as tall as the search.
+- On a phone, the page no longer gets wider than the screen (the event
+  drawer was cut off on the right).
 - The month header in the list stays readable when it sticks while scrolling.
 - Buttons, tags and links are Frontile components throughout; in the
   calendar, booked-out events are struck through.

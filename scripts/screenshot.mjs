@@ -64,6 +64,18 @@ async function showcase() {
           }, above);
       }
       await page.waitForTimeout(800);
+
+      // Anything wider than the phone widens the whole page and cuts off
+      // the drawer: fail loudly rather than take a pretty picture of it
+      const wide = await page.evaluate(
+        () => globalThis.document.documentElement.scrollWidth,
+      );
+      if (wide > PHONE.width) {
+        throw new Error(
+          `${query}: the page is ${wide}px wide on a ${PHONE.width}px phone`,
+        );
+      }
+
       shots.push((await page.screenshot()).toString('base64'));
       if (errors.length) console.log(`${query}:`, errors.join('\n'));
       await page.close();

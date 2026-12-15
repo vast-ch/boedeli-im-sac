@@ -241,7 +241,7 @@ export default class FilterBar extends Component {
           {{/each}}
         </div>
 
-        <div class="w-48 shrink-0" data-test-leaders>
+        <div class="relative w-48 shrink-0" data-test-leaders>
           <Select
             @selectionMode="multiple"
             @selectedItemsDisplay="text"
