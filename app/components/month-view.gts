@@ -5,7 +5,6 @@ import { on } from '@ember/modifier';
 import { t } from 'ember-intl';
 import { Button } from 'frontile';
 
-import EventCard from './event-card.gts';
 import { ACTIVITY_ICON } from './labels.ts';
 import {
   addMonths,
@@ -36,8 +35,8 @@ const PILL: Record<string, string> = {
 
 /**
  * A month on a wall calendar: what's on which day, so clashes and free
- * weekends show at a glance. A multi-day tour is on each of its days. Below
- * it, the month's events as cards. On a phone the days show dots.
+ * weekends show at a glance. A multi-day tour is on each of its days. On a
+ * phone the days show an icon per event; a tap opens it.
  */
 export default class MonthView extends Component {
   @service declare calendar: CalendarService;
@@ -98,10 +97,6 @@ export default class MonthView extends Component {
         };
       }),
     );
-  }
-
-  get list() {
-    return this.inMonth;
   }
 
   previous = () => this.calendar.showMonth(addMonths(this.month, -1));
@@ -176,7 +171,8 @@ export default class MonthView extends Component {
                     {{#each cell.events as |e|}}
                       <button
                         type="button"
-                        class="rounded border px-0.5 text-xs {{e.pill}}"
+                        class="flex min-h-6 min-w-6 items-center justify-center rounded border text-xs
+                          {{e.pill}}"
                         title={{e.event.title}}
                         aria-label={{e.event.title}}
                         {{on "click" (fn this.calendar.open e.event.id)}}
@@ -211,17 +207,14 @@ export default class MonthView extends Component {
         {{/each}}
       </div>
 
-      {{#if this.list.length}}
-        <ol class="mt-6 flex flex-col gap-3">
-          {{#each this.list key="id" as |event|}}
-            <li><EventCard @event={{event}} /></li>
-          {{/each}}
-        </ol>
-      {{else}}
-        <p class="mt-6 text-center text-stone-600 dark:text-stone-400">
+      {{#unless this.inMonth.length}}
+        <p
+          class="mt-6 text-center text-stone-600 dark:text-stone-400"
+          data-test-month-empty
+        >
           {{t "month.empty"}}
         </p>
-      {{/if}}
+      {{/unless}}
     </section>
   </template>
 }

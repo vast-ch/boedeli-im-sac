@@ -99,7 +99,18 @@ export default class FilterBar extends Component {
             data-test-search
           >
             <:startContent>
-              <span aria-hidden="true" class="ps-1 text-stone-400">🔎</span>
+              <svg
+                viewBox="0 0 24 24"
+                class="size-4 text-stone-500 dark:text-stone-400"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <circle cx="10.5" cy="10.5" r="6.5" />
+                <path d="m15.5 15.5 5 5" />
+              </svg>
             </:startContent>
           </Input>
         </div>

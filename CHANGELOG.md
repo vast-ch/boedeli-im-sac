@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- The month view is just the calendar, without the list below it; bigger
+  tap targets for the events on a phone.
+- The search icon has room from the text.
+
 ## 0.1.0 (2026-12-15)
 
 - The SAC Interlaken calendar in one list: the Jahresprogramm, Ausschreibungen,

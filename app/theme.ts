@@ -66,6 +66,12 @@ registerCustomStyles({
     base: 'font-semibold',
   }),
 
+  // Room between the search icon and the text
+  input: tv({
+    extend: components.input,
+    compoundVariants: [{ hasStartContent: true, class: { input: 'ps-10' } }],
+  }),
+
   segmentedControl: tv({
     extend: components.segmentedControl,
     slots: {
