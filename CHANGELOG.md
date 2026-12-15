@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- A new logo and app icon to match the name: a sack with a peak sticking
+  out of it.
 - Renamed to **Bödeli im SAC** (was Belay the Date): new address
   vast-ch.github.io/boedeli-im-sac.
 - The month view is now called Calendar, and is just the calendar, without
