@@ -37,6 +37,10 @@ their calendar and sign up. See README.md for the features, stack and layout.
   (`registerCustomStyles`), not by `@class`. Use `@color`/`@variant`
   (`@intent`/`@appearance` are deprecated). ToggleButton only renders
   `outline`; the star is a plain `Button` with `aria-pressed`.
+- Frontile for every control, tag and text link (Button, ToggleButton,
+  SegmentedControl, Chip, Badge, ExternalLink, Input, Drawer, Modal). A link
+  that looks like a button is an `<a>` with the Button's `classNames`
+  (`@isRenderless`). Only the whole-card link and the logo stay plain `<a>`.
 - Overlays portal to `<body>`: the app root is `isolate` so its sticky
   z-indexes don't cover them; in tests, assert on them with
   `assert.dom(selector, document.body)`.
