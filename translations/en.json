@@ -10,6 +10,7 @@
     "search": "Search: tour, peak, leader, place ...",
     "activities": "Activity",
     "groups": "Group",
+    "leaders": "Leader",
     "open": "Sign-up open",
     "multiDay": "Several days",
     "starred": "Starred ({count})",
@@ -105,6 +106,7 @@
     "signUpTo": "Sign up with",
     "formAsks": "The form asks",
     "leader": "Leader",
+    "leaderEvents": "all events by this leader",
     "pdf": "Announcement as PDF",
     "source": "Everything from sac-interlaken.ch, copied daily. The SAC's announcement is what counts.",
     "mailSubject": "Anmeldung: {title} ({date})"

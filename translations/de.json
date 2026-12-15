@@ -10,6 +10,7 @@
     "search": "Suchen: Tour, Gipfel, Leitung, Ort ...",
     "activities": "Aktivität",
     "groups": "Gruppe",
+    "leaders": "Leitung",
     "open": "Anmeldung offen",
     "multiDay": "Mehrtägig",
     "starred": "Gemerkt ({count})",
@@ -105,6 +106,7 @@
     "signUpTo": "Anmeldung an",
     "formAsks": "Das Formular fragt",
     "leader": "Leitung",
+    "leaderEvents": "alle Anlässe dieser Leitung",
     "pdf": "Ausschreibung als PDF",
     "source": "Alle Angaben von sac-interlaken.ch, täglich übernommen. Verbindlich ist die Ausschreibung des SAC.",
     "mailSubject": "Anmeldung: {title} ({date})"

@@ -1,7 +1,7 @@
 import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
 import { service } from '@ember/service';
-import { concat } from '@ember/helper';
+import { concat, fn } from '@ember/helper';
 import { t } from 'ember-intl';
 import { Button, Chip, Drawer, ExternalLink } from 'frontile';
 
@@ -362,7 +362,15 @@ export default class EventDetail extends Component {
                       "detail.leader"
                     }}</dt>
                   <dd data-test-leader>
-                    <p>{{e.leader.name}}</p>
+                    <p class="flex flex-wrap items-baseline gap-x-2">
+                      {{e.leader.name}}
+                      <Button
+                        @variant="link"
+                        @size="xs"
+                        @onPress={{fn this.calendar.showLeader e.leader.name}}
+                        data-test-leader-events
+                      >{{t "detail.leaderEvents"}}</Button>
+                    </p>
                     <ul class="mt-1 flex flex-col gap-1">
                       {{#each e.leader.emails as |email|}}
                         <li>

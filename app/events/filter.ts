@@ -10,6 +10,8 @@ export interface Filters {
   q: string;
   activities: Activity[];
   groups: Group[];
+  /** Led by one of these, by the name as the club writes it. */
+  leaders: string[];
   /** Only those you can still sign up for: published and not booked out. */
   open: boolean;
   /** Only those of two days or more. */
@@ -24,6 +26,7 @@ export const NO_FILTERS: Filters = {
   q: '',
   activities: [],
   groups: [],
+  leaders: [],
   open: false,
   multiDay: false,
   starred: false,
@@ -101,6 +104,13 @@ export function applyFilters(
       return false;
     }
 
+    if (
+      filters.leaders.length &&
+      !filters.leaders.includes(event.leader?.name ?? '')
+    ) {
+      return false;
+    }
+
     if (words.length) {
       const text = haystack(event);
 
@@ -136,7 +146,7 @@ export function byMonth(events: readonly ClubEvent[]): MonthGroup[] {
   return [...months].map(([month, list]) => ({ month, events: list }));
 }
 
-/** How many events of each activity the other filters leave. */
+/** How many events of each activity (or leader...) the other filters leave. */
 export function countBy<T extends string>(
   events: readonly ClubEvent[],
   pick: (event: ClubEvent) => readonly T[],
@@ -150,7 +160,7 @@ export function countBy<T extends string>(
   return counts;
 }
 
-// --- The URL: ?q=&act=ski,hiking&grp=jo&open=1&multi=1&star=1&past=1 ------
+// --- The URL: ?q=&act=ski,hiking&grp=jo&lead=Jost+Beatrice&open=1&star=1 --
 
 export function filtersToParams(filters: Filters, params: URLSearchParams) {
   const set = (key: string, value: string | undefined) => {
@@ -161,6 +171,7 @@ export function filtersToParams(filters: Filters, params: URLSearchParams) {
   set('q', filters.q.trim() || undefined);
   set('act', filters.activities.join(',') || undefined);
   set('grp', filters.groups.join(',') || undefined);
+  set('lead', filters.leaders.join(',') || undefined);
   set('open', filters.open ? '1' : undefined);
   set('multi', filters.multiDay ? '1' : undefined);
   set('star', filters.starred ? '1' : undefined);
@@ -180,6 +191,8 @@ export function filtersFromParams(
     q: params.get('q') ?? '',
     activities: list<Activity>('act', known.activities),
     groups: list<Group>('grp', known.groups),
+    // Any name: the data may not be loaded yet, and an unknown one shows none
+    leaders: (params.get('lead') ?? '').split(',').filter(Boolean),
     open: params.get('open') === '1',
     multiDay: params.get('multi') === '1',
     starred: params.get('star') === '1',

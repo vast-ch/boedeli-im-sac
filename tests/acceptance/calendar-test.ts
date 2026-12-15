@@ -141,6 +141,25 @@ module('Acceptance | the calendar', function (hooks) {
     assert.deepEqual(shown(), ['1222']);
   });
 
+  test('by leader: picked from the list, or from an event', async function (assert) {
+    await visit('/');
+    await click('[data-test-leaders] input');
+    await click(
+      document.body.querySelector('[data-test-leader-option="Balmer Monika"]')!,
+    );
+
+    assert.deepEqual(shown(), ['1014']);
+    assert.strictEqual(search().get('lead'), 'Balmer Monika');
+
+    await click('[data-test-reset]');
+    await click('[data-test-event="2027-07-30-galenstock"] a');
+    await click(document.body.querySelector('[data-test-leader-events]')!);
+
+    assert.strictEqual(search().get('event'), null);
+    assert.strictEqual(search().get('lead'), 'Muster Hans');
+    assert.deepEqual(shown(), ['2027-07-30-galenstock']);
+  });
+
   test('the calendar view', async function (assert) {
     await visit('/');
     await click('[data-test-view="calendar"]');

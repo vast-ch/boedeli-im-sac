@@ -5,6 +5,8 @@
 - The month view is now called Calendar, and is just the calendar, without
   the list below it; bigger
   tap targets for the events on a phone.
+- Filter by leader: a searchable picker among the filter chips (several at
+  once, with counts), and "all events by this leader" in an event.
 - The search icon has room from the text.
 - The month header in the list stays readable when it sticks while scrolling.
 - Buttons, tags and links are Frontile components throughout; in the

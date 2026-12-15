@@ -72,6 +72,26 @@ registerCustomStyles({
     compoundVariants: [{ hasStartContent: true, class: { input: 'ps-10' } }],
   }),
 
+  // The leader picker sits among the filter chips, so it looks like one:
+  // the same height, pill, type and colours, tinted once someone is picked
+  select: tv({
+    extend: components.select,
+    compoundVariants: [
+      {
+        size: 'sm',
+        class: {
+          input: `h-[31px] rounded-full py-1 font-header text-strong-sm font-medium placeholder:text-stone-700 dark:placeholder:text-stone-300 ${RESTING}`,
+          startContent: 'ps-3',
+        },
+      },
+      {
+        size: 'sm',
+        hasSelection: true,
+        class: { input: SELECTED.secondary },
+      },
+    ],
+  }),
+
   segmentedControl: tv({
     extend: components.segmentedControl,
     slots: {

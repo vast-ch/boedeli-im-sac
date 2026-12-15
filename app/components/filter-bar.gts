@@ -2,7 +2,13 @@ import Component from '@glimmer/component';
 import { service } from '@ember/service';
 import { concat, fn } from '@ember/helper';
 import { t } from 'ember-intl';
-import { Button, Input, SegmentedControl, ToggleButton } from 'frontile';
+import {
+  Button,
+  Input,
+  SegmentedControl,
+  Select,
+  ToggleButton,
+} from 'frontile';
 
 import { modifier } from 'ember-modifier';
 
@@ -65,6 +71,21 @@ export default class FilterBar extends Component {
     );
   }
 
+  /**
+   * Every leader the other filters leave, the busiest first; a picked one
+   * stays even when nothing is left.
+   */
+  get leaders() {
+    const counts = this.calendar.leaderCounts;
+    const names = new Set([...counts.keys(), ...this.filters.leaders]);
+
+    return [...names]
+      .map((name) => ({ key: name, label: name, count: counts.get(name) ?? 0 }))
+      .sort(
+        (a, b) => b.count - a.count || a.label.localeCompare(b.label, 'de'),
+      );
+  }
+
   get filters() {
     return this.calendar.filters;
   }
@@ -75,6 +96,7 @@ export default class FilterBar extends Component {
   setOpen = (open: boolean) => this.calendar.update({ open });
   setMultiDay = (multiDay: boolean) => this.calendar.update({ multiDay });
   setStarred = (starred: boolean) => this.calendar.update({ starred });
+  setLeaders = (leaders: string[]) => this.calendar.setLeaders(leaders);
   showPast = () => this.calendar.update({ past: true });
   setView = (view: View) => this.calendar.setView(view);
 
@@ -215,6 +237,39 @@ export default class FilterBar extends Component {
                 }}</span>
             </ToggleButton>
           {{/each}}
+        </div>
+
+        <div class="w-48 shrink-0" data-test-leaders>
+          <Select
+            @selectionMode="multiple"
+            @selectedItemsDisplay="text"
+            @items={{this.leaders}}
+            @selectedKeys={{this.filters.leaders}}
+            @onSelectionChange={{this.setLeaders}}
+            @isFilterable={{true}}
+            @isClearable={{true}}
+            @closeOnItemSelect={{false}}
+            @inputSize="sm"
+            @popoverSize="md"
+            @placeholder={{t "filters.leaders"}}
+            aria-label={{t "filters.leaders"}}
+          >
+            <:startContent>
+              <span aria-hidden="true">👤</span>
+            </:startContent>
+            <:item as |l|>
+              <l.Item
+                @key={{l.key}}
+                @textValue={{l.label}}
+                data-test-leader-option={{l.key}}
+              >
+                <span class="flex w-full items-baseline justify-between gap-3">
+                  <span>{{l.label}}</span>
+                  <span class="text-xs opacity-60">{{l.item.count}}</span>
+                </span>
+              </l.Item>
+            </:item>
+          </Select>
         </div>
       </div>
 

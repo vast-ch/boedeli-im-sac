@@ -139,6 +139,19 @@ export default class CalendarService extends Service {
     );
   }
 
+  /** Every leader with how many events the other filters leave, by name. */
+  get leaderCounts() {
+    return countBy(
+      applyFilters(
+        this.events.all,
+        { ...this.filters, leaders: [] },
+        this.events.today,
+        this.starred.ids,
+      ),
+      (e) => (e.leader ? [e.leader.name] : []),
+    );
+  }
+
   get isFiltered() {
     const f = this.filters;
 
@@ -146,6 +159,7 @@ export default class CalendarService extends Service {
       f.q ||
       f.activities.length ||
       f.groups.length ||
+      f.leaders.length ||
       f.open ||
       f.multiDay ||
       f.starred ||
@@ -180,6 +194,16 @@ export default class CalendarService extends Service {
         ? now.filter((g) => g !== group)
         : [...now, group],
     });
+  };
+
+  setLeaders = (leaders: string[]) => this.update({ leaders });
+
+  /** Only this leader's events, from the event's drawer. */
+  showLeader = (name: string) => {
+    this.filters = { ...NO_FILTERS, leaders: [name] };
+    this.view = 'list';
+    this.openId = undefined;
+    this.syncUrl(true);
   };
 
   reset = () => {
