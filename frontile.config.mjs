@@ -2,7 +2,7 @@
 // dark at night (<html class="dark">, set in index.html from the system).
 //   primary    alpenglow red   the main actions, what you picked
 //   secondary  glacier blue    links, dates
-//   success    pine green      sign-up open
+//   success    pine green      sign-up open, what you're interested in
 //   warning    sun amber       waiting list, deadline soon
 //   danger     red             booked out
 // The other colours are Frontile's own.
@@ -60,6 +60,21 @@ const glacier = {
   950: '#0e273e',
 };
 
+// Deep enough to read as text on white (Frontile's own green is a pale lime)
+const pine = {
+  50: '#effaf3',
+  100: '#d8f3e1',
+  200: '#b4e6c7',
+  300: '#82d2a5',
+  400: '#4db67f',
+  500: '#2a9a63',
+  600: '#1c7d4f',
+  700: '#186441',
+  800: '#165036',
+  900: '#13422e',
+  950: '#09251a',
+};
+
 export default frontile({
   defaultTheme: 'light',
   themes: {
@@ -67,12 +82,14 @@ export default frontile({
       colors: {
         primary: light(alpenglow),
         secondary: light(glacier),
+        success: light(pine),
       },
     },
     dark: {
       colors: {
         primary: dark(alpenglow),
         secondary: dark(glacier),
+        success: dark(pine),
       },
     },
   },
