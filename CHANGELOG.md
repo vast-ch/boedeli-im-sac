@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The page's background goes all the way: scrolling past the end (or the
+  bounce on a phone) no longer shows grey in dark mode, or white in light.
 - On a phone, the filters no longer make you scroll sideways through twenty
   chips: they're all in a sheet behind one "Filter" button (with how many
   are on), and the bar shows only the ones switched on, each a chip that

@@ -43,8 +43,17 @@
   scroll-margin-top: 9rem;
 }
 
+/* The page's own colour, the same as the app's: what shows past its end,
+   when you scroll beyond the top or bottom (the bounce on a phone) */
 html {
   -webkit-tap-highlight-color: transparent;
+  background-color: var(--color-stone-50);
+  color-scheme: light;
+}
+
+html.dark {
+  background-color: var(--color-stone-950);
+  color-scheme: dark;
 }
 
 @media (prefers-reduced-motion: reduce) {
