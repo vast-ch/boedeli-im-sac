@@ -1,15 +1,16 @@
 name: GitHub Pages
 
-# Every push to main, and every morning: read the club's calendar, test,
-# build under /<repo>/ and publish. The club changes its tours (booked out,
-# new announcements) without telling anyone, so the daily run is the update.
+# Every push to main, and every Monday morning: read the club's calendar,
+# test, build under /<repo>/ and publish. The club changes its tours (booked
+# out, new announcements) without telling anyone, so the weekly run is the
+# update; the club's own site is what counts in between.
 on:
   push:
     branches:
       - main
   schedule:
-    # 04:17 UTC: early morning in Switzerland, off the full hour
-    - cron: '17 4 * * *'
+    # Mondays 04:17 UTC: early morning in Switzerland, off the full hour
+    - cron: '17 4 * * 1'
   workflow_dispatch: {}
 
 permissions:

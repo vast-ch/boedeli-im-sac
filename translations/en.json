@@ -114,7 +114,7 @@
     "leader": "Leader",
     "leaderEvents": "All events by this leader",
     "pdf": "Announcement as PDF",
-    "source": "Everything from sac-interlaken.ch, copied daily. The SAC's announcement is what counts.",
+    "source": "Everything from sac-interlaken.ch, copied once a week. The SAC's announcement is what counts.",
     "mailSubject": "Anmeldung: {title} ({date})"
   },
   "calendar": {
@@ -126,7 +126,7 @@
     "button": "Subscribe",
     "title": "The SAC tours in your calendar",
     "liveTitle": "Subscribe: stays up to date",
-    "liveText": "Your calendar fetches new and changed tours by itself, every day. All events, or just one activity.",
+    "liveText": "Your calendar fetches new and changed tours by itself, every week. All events, or just one activity.",
     "all": "All events",
     "apple": "Subscribe",
     "copy": "Copy link",
@@ -227,7 +227,7 @@
       },
       "calendar": {
         "title": "In your own calendar",
-        "text": "One event: \"Add to calendar\" as a file, or straight into Google Calendar. Under \"Subscribe\", all events or one activity as a subscription your calendar updates by itself every day, or a copy of the starred or currently shown events."
+        "text": "One event: \"Add to calendar\" as a file, or straight into Google Calendar. Under \"Subscribe\", all events or one activity as a subscription your calendar updates by itself every week, or a copy of the starred or currently shown events."
       },
       "install": {
         "title": "As an app",
@@ -249,8 +249,9 @@
     },
     "data": {
       "title": "Where the data comes from",
-      "daily": "Every morning a program reads these six pages of the club and puts them together:",
+      "daily": "Once a week, on Monday morning, a program reads these six pages of the club and puts them together:",
       "fresh": "Last read: {at}.",
+      "weekly": "What the club changes during the week (booked out, newly announced, moved) only shows here after the next Monday. So always check with the SAC before signing up.",
       "activities": "The activity (ski tour, hiking ...) comes from the club's icons and, where those are missing, from the grade and the title. That can be wrong; when in doubt, the announcement counts.",
       "grades": "The grades (for example S/WS, T3 or WT2) are explained with the SAC's scales."
     },

@@ -22,7 +22,7 @@ interface Signature {
 
 /**
  * The club in your own calendar. A subscription stays up to date by itself
- * (the feeds are rewritten every day); a download is a copy of now: the
+ * (the feeds are rewritten every week); a download is a copy of now: the
  * starred ones, or what the filters show.
  */
 export default class SubscribeDialog extends Component<Signature> {

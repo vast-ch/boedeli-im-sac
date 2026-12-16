@@ -178,8 +178,8 @@ export function toIcs(events: ClubEvent[], options: IcsOptions): string {
     `X-WR-CALNAME:${escapeText(options.name)}`,
     'X-WR-TIMEZONE:Europe/Zurich',
     // Subscribed: look again twice a day
-    'REFRESH-INTERVAL;VALUE=DURATION:PT12H',
-    'X-PUBLISHED-TTL:PT12H',
+    'REFRESH-INTERVAL;VALUE=DURATION:P1D',
+    'X-PUBLISHED-TTL:P1D',
     ...ZURICH,
     ...events.flatMap((event) => vevent(event, options, now)),
     'END:VCALENDAR',

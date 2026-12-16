@@ -31,7 +31,7 @@ a ⋮. Bödeli im SAC puts them together in one place:
   signing up stays on its site).
 - **In your calendar**: one event as .ics or Google Calendar, the starred ones
   or the current list as a file, or a **subscription** (all events, or one
-  activity) that updates itself every day.
+  activity) that updates itself every week.
 - **Star** events to keep a shortlist, and **tick** the ones you're
   interested in: they show with a green border in the list, the
   calendar and the event (both only in this browser; filters for each).
@@ -53,7 +53,7 @@ and writes:
 - `public/data/events.json`: every event (`app/events/types.ts`)
 - `public/calendar/*.ics`: the feeds to subscribe to, all and per activity
 
-GitHub Actions runs it every morning and on every push, then tests, builds
+GitHub Actions runs it every Monday morning and on every push, then tests, builds
 and publishes to GitHub Pages (`.github/workflows/pages.yml`). If the club's
 site is down, the last data in the repo is published.
 

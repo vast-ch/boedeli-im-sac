@@ -198,6 +198,9 @@ export default class HelpPage extends Component {
                 at=this.scrapedAt
               }}</p>
           {{/if}}
+          <p class="font-semibold text-stone-900 dark:text-white">{{t
+              "help.data.weekly"
+            }}</p>
           <p>{{t "help.data.activities"}}</p>
           <p>{{t "help.data.grades"}}</p>
         </div>

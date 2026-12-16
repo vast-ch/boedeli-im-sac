@@ -114,7 +114,7 @@
     "leader": "Leitung",
     "leaderEvents": "Alle Anlässe dieser Leitung",
     "pdf": "Ausschreibung als PDF",
-    "source": "Alle Angaben von sac-interlaken.ch, täglich übernommen. Verbindlich ist die Ausschreibung des SAC.",
+    "source": "Alle Angaben von sac-interlaken.ch, einmal pro Woche übernommen. Verbindlich ist die Ausschreibung des SAC.",
     "mailSubject": "Anmeldung: {title} ({date})"
   },
   "calendar": {
@@ -126,7 +126,7 @@
     "button": "Abonnieren",
     "title": "Die SAC-Touren in deinem Kalender",
     "liveTitle": "Abonnieren: bleibt aktuell",
-    "liveText": "Dein Kalender holt sich neue und geänderte Touren selbst, jeden Tag. Alle Anlässe, oder nur eine Aktivität.",
+    "liveText": "Dein Kalender holt sich neue und geänderte Touren selbst, jede Woche. Alle Anlässe, oder nur eine Aktivität.",
     "all": "Alle Anlässe",
     "apple": "Abonnieren",
     "copy": "Link kopieren",
@@ -227,7 +227,7 @@
       },
       "calendar": {
         "title": "In den eigenen Kalender",
-        "text": "Ein Anlass: «In den Kalender» als Datei, oder direkt in Google Kalender. Unter «Abonnieren» alle Anlässe oder eine Aktivität als Abo, das dein Kalender jeden Tag selbst aktualisiert, oder eine Kopie der gemerkten oder gerade gezeigten Anlässe."
+        "text": "Ein Anlass: «In den Kalender» als Datei, oder direkt in Google Kalender. Unter «Abonnieren» alle Anlässe oder eine Aktivität als Abo, das dein Kalender jede Woche selbst aktualisiert, oder eine Kopie der gemerkten oder gerade gezeigten Anlässe."
       },
       "install": {
         "title": "Als App",
@@ -249,8 +249,9 @@
     },
     "data": {
       "title": "Woher die Daten kommen",
-      "daily": "Jeden Morgen liest ein Programm diese sechs Seiten des Clubs und legt sie zusammen:",
+      "daily": "Einmal pro Woche, am Montagmorgen, liest ein Programm diese sechs Seiten des Clubs und legt sie zusammen:",
       "fresh": "Zuletzt gelesen: {at}.",
+      "weekly": "Was der Club unter der Woche ändert (ausgebucht, neu ausgeschrieben, verschoben), steht hier erst nach dem nächsten Montag. Darum: vor dem Anmelden immer beim SAC nachschauen.",
       "activities": "Die Aktivität (Skitour, Wandern ...) kommt von den Symbolen des Clubs und, wo die fehlen, aus Kategorie und Titel. Das kann danebenliegen; im Zweifel gilt die Ausschreibung.",
       "grades": "Die Kategorien (zum Beispiel S/WS, T3 oder WT2) sind nach den Skalen des SAC erklärt."
     },
