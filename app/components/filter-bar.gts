@@ -191,25 +191,36 @@ export default class FilterBar extends Component {
       });
     }
 
-    const quick = [
-      ['open', '✍️', 'filters.open', 'success'],
-      ['multiDay', '🏕️', 'filters.multiDay', 'secondary'],
-      ['starred', '★', 'filters.starred', 'warning'],
-      ['interested', '✓', 'filters.interested', 'success'],
-    ] as const;
+    const toggles = (
+      list: readonly (readonly [
+        'open' | 'multiDay' | 'starred' | 'interested',
+        string,
+        string,
+        'primary' | 'secondary' | 'success' | 'warning',
+      ])[],
+    ) =>
+      list
+        .filter(([key]) => f[key])
+        .map(([key, icon, label, color]) => ({
+          key,
+          icon,
+          label: t(label),
+          color,
+          remove: () => this.calendar.update({ [key]: false }),
+        }));
 
-    for (const [key, icon, label, color] of quick) {
-      if (!f[key]) continue;
-      chips.push({
-        key,
-        icon,
-        label: t(label),
-        color,
-        remove: () => this.calendar.update({ [key]: false }),
-      });
-    }
-
-    return chips;
+    // In the order of the sheet: Meine first, Allgemein last
+    return [
+      ...toggles([
+        ['starred', '★', 'filters.starred', 'warning'],
+        ['interested', '✓', 'filters.interested', 'success'],
+      ]),
+      ...chips,
+      ...toggles([
+        ['open', '✍️', 'filters.open', 'success'],
+        ['multiDay', '🏕️', 'filters.multiDay', 'secondary'],
+      ]),
+    ];
   }
 
   get hasPicked() {
@@ -290,6 +301,15 @@ export default class FilterBar extends Component {
       {{! What: on a phone these are in the filter sheet }}
       {{! Computers: every filter, a row per kind, named as in the sheet }}
       <div class="mt-2 hidden items-start gap-2 sm:flex">
+        <span
+          class="w-24 shrink-0 pt-1.5 text-sm font-semibold text-stone-500"
+        >{{t "filters.mine"}}</span>
+        <div class="flex flex-1 flex-wrap items-center gap-1.5">
+          <MineChips @bar={{this}} />
+        </div>
+      </div>
+
+      <div class="mt-1.5 hidden items-start gap-2 sm:flex">
         <span
           class="w-24 shrink-0 pt-1.5 text-sm font-semibold text-stone-500"
         >{{t "filters.activities"}}</span>
@@ -430,6 +450,14 @@ export default class FilterBar extends Component {
       <d.Header>{{t "filters.more"}}</d.Header>
       <d.Body>
         <div class="flex flex-col gap-5 pb-2">
+          <section>
+            <h3 class="mb-2 text-sm font-semibold text-stone-500">{{t
+                "filters.mine"
+              }}</h3>
+            <div class="flex flex-wrap gap-1.5">
+              <MineChips @bar={{this}} />
+            </div>
+          </section>
           <section>
             <h3 class="mb-2 text-sm font-semibold text-stone-500">{{t
                 "filters.activities"
@@ -580,6 +608,9 @@ const QuickChips: TOC<{ Args: { bar: FilterBar } }> = <template>
     <span class="whitespace-nowrap">{{t "filters.multiDay"}}</span>
     <span class={{COUNT}}>{{@bar.calendar.quickCounts.multiDay}}</span>
   </ToggleButton>
+</template>;
+
+const MineChips: TOC<{ Args: { bar: FilterBar } }> = <template>
   <ToggleButton
     @isSelected={{@bar.filters.starred}}
     @onChange={{@bar.setStarred}}

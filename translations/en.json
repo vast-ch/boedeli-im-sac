@@ -22,7 +22,8 @@
     "clearPicked": "Clear",
     "showCount": "{count, plural, one {Show # event} other {Show # events}}",
     "quick": "General",
-    "remove": "Remove {name}"
+    "remove": "Remove {name}",
+    "mine": "Mine"
   },
   "view": {
     "label": "View",

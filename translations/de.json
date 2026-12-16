@@ -22,7 +22,8 @@
     "clearPicked": "Löschen",
     "showCount": "{count, plural, one {# Anlass zeigen} other {# Anlässe zeigen}}",
     "quick": "Allgemein",
-    "remove": "{name} entfernen"
+    "remove": "{name} entfernen",
+    "mine": "Meine"
   },
   "view": {
     "label": "Ansicht",

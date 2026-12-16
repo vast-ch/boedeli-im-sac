@@ -7,8 +7,8 @@
   are on), and the bar shows only the ones switched on, each a chip that
   switches it off with a tap.
 - On a computer, the filters are grouped and named as in the sheet: a row
-  each for Aktivität, Gruppe, Leitung and Allgemein, without the
-  unexplained divider.
+  each for Meine (★ Gemerkt, ✓ Interessiert, first), Aktivität, Gruppe,
+  Leitung and Allgemein, without the unexplained divider.
 - Scrolling the list, a card's ✓ and ☆ no longer show over the sticky month
   heading.
 - The header's subtitle says what it shows, "Touren und Anlässe der SAC
