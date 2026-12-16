@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Scrolling the list, a card's ✓ and ☆ no longer show over the sticky month
+  heading.
 - The header's subtitle says what it shows, "Touren und Anlässe der SAC
   Sektion Interlaken", without the list of what you can do.
 

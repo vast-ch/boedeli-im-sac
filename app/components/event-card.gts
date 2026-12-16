@@ -130,7 +130,8 @@ export default class EventCard extends Component<Signature> {
         </div>
       </div>
 
-      <div class="absolute end-2 top-2 z-10 flex items-center gap-1">
+      {{! Above the card's link (z-1), below the sticky month heading (z-10) }}
+      <div class="absolute end-2 top-2 z-1 flex items-center gap-1">
         <InterestedButton @event={{@event}} />
         <StarButton @event={{@event}} />
       </div>
