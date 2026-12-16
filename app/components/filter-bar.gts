@@ -44,6 +44,10 @@ const measure = modifier((element: HTMLElement) => {
   return () => observer.disconnect();
 });
 
+// A chip's count: monospace, three characters wide, right-aligned, so
+// "  1", " 23" and "110" take the same room and the chips don't jump as they change
+const COUNT = 'inline-block min-w-[3ch] text-end font-mono text-xs opacity-60';
+
 export default class FilterBar extends Component {
   @service declare calendar: CalendarService;
   @service declare intl: IntlService;
@@ -207,7 +211,7 @@ export default class FilterBar extends Component {
             <span class="whitespace-nowrap">{{t
                 (concat "activity." a.activity)
               }}</span>
-            <span class="text-xs opacity-60">{{a.count}}</span>
+            <span class={{COUNT}}>{{a.count}}</span>
           </ToggleButton>
         {{/each}}
       </div>
@@ -224,9 +228,7 @@ export default class FilterBar extends Component {
         >
           <span aria-hidden="true">✍️</span>
           <span class="whitespace-nowrap">{{t "filters.open"}}</span>
-          <span
-            class="text-xs opacity-60"
-          >{{this.calendar.quickCounts.open}}</span>
+          <span class={{COUNT}}>{{this.calendar.quickCounts.open}}</span>
         </ToggleButton>
         <ToggleButton
           @isSelected={{this.filters.multiDay}}
@@ -236,9 +238,7 @@ export default class FilterBar extends Component {
         >
           <span aria-hidden="true">🏕️</span>
           <span class="whitespace-nowrap">{{t "filters.multiDay"}}</span>
-          <span
-            class="text-xs opacity-60"
-          >{{this.calendar.quickCounts.multiDay}}</span>
+          <span class={{COUNT}}>{{this.calendar.quickCounts.multiDay}}</span>
         </ToggleButton>
         <ToggleButton
           @isSelected={{this.filters.starred}}
@@ -248,9 +248,7 @@ export default class FilterBar extends Component {
         >
           <span aria-hidden="true">★</span>
           <span class="whitespace-nowrap">{{t "filters.starred"}}</span>
-          <span
-            class="text-xs opacity-60"
-          >{{this.calendar.quickCounts.starred}}</span>
+          <span class={{COUNT}}>{{this.calendar.quickCounts.starred}}</span>
         </ToggleButton>
         <ToggleButton
           @isSelected={{this.filters.interested}}
@@ -260,9 +258,7 @@ export default class FilterBar extends Component {
         >
           <span aria-hidden="true">✓</span>
           <span class="whitespace-nowrap">{{t "filters.interested"}}</span>
-          <span
-            class="text-xs opacity-60"
-          >{{this.calendar.quickCounts.interested}}</span>
+          <span class={{COUNT}}>{{this.calendar.quickCounts.interested}}</span>
         </ToggleButton>
 
         <span
@@ -286,7 +282,7 @@ export default class FilterBar extends Component {
               <span class="whitespace-nowrap">{{t
                   (concat "group." g.group ".name")
                 }}</span>
-              <span class="text-xs opacity-60">{{g.count}}</span>
+              <span class={{COUNT}}>{{g.count}}</span>
             </ToggleButton>
           {{/each}}
         </div>
@@ -317,7 +313,7 @@ export default class FilterBar extends Component {
               >
                 <span class="flex w-full items-baseline justify-between gap-3">
                   <span>{{l.label}}</span>
-                  <span class="text-xs opacity-60">{{l.item.count}}</span>
+                  <span class={{COUNT}}>{{l.item.count}}</span>
                 </span>
               </l.Item>
             </:item>
