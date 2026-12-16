@@ -384,4 +384,19 @@ module('Acceptance | the calendar', function (hooks) {
       [...names].sort((a, b) => a.localeCompare(b, 'de')),
     );
   });
+
+  test('phones: activity, group and leader in a sheet', async function (assert) {
+    await visit('/');
+    await click('[data-test-open-filters]');
+
+    const sheet = () => document.body.querySelector('[data-test-filter-sheet]');
+
+    assert.ok(sheet(), 'the sheet opens');
+    await click(sheet()!.querySelector('[data-test-activity="ski"]')!);
+    assert.strictEqual(search().get('act'), 'ski');
+    assert.dom('[data-test-open-filters]').includesText('1');
+
+    await click(sheet()!.querySelector('[data-test-sheet-done]')!);
+    assert.deepEqual(shown(), ['1222']);
+  });
 });

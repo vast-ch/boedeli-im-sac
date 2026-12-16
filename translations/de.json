@@ -17,7 +17,10 @@
     "count": "{count, plural, =0 {keine Anlässe} one {# Anlass} other {# Anlässe}}",
     "showPast": "auch vergangene zeigen",
     "reset": "Alle Filter löschen",
-    "interested": "Interessiert"
+    "interested": "Interessiert",
+    "more": "Filter",
+    "clearPicked": "Löschen",
+    "showCount": "{count, plural, one {# Anlass zeigen} other {# Anlässe zeigen}}"
   },
   "view": {
     "label": "Ansicht",

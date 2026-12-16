@@ -1,10 +1,12 @@
 import Component from '@glimmer/component';
+import type { TOC } from '@ember/component/template-only';
 import { service } from '@ember/service';
 import { tracked } from '@glimmer/tracking';
 import { concat, fn } from '@ember/helper';
 import { t } from 'ember-intl';
 import {
   Button,
+  Drawer,
   Input,
   SegmentedControl,
   Select,
@@ -133,6 +135,27 @@ export default class FilterBar extends Component {
   };
   setLeaders = (leaders: string[]) => this.calendar.setLeaders(leaders);
   showPast = () => this.calendar.update({ past: true });
+
+  // --- The filter sheet (phones) ------------------------------------------
+
+  @tracked sheetOpen = false;
+
+  openSheet = () => (this.sheetOpen = true);
+  closeSheet = () => (this.sheetOpen = false);
+
+  /** How many activities, groups and leaders are picked: on the button. */
+  get pickedCount() {
+    const f = this.filters;
+
+    return f.activities.length + f.groups.length + f.leaders.length;
+  }
+
+  get hasPicked() {
+    return this.pickedCount > 0;
+  }
+
+  clearPicked = () =>
+    this.calendar.update({ activities: [], groups: [], leaders: [] });
   setView = (view: View) => this.calendar.setView(view);
 
   <template>
@@ -194,32 +217,49 @@ export default class FilterBar extends Component {
         </SegmentedControl>
       </div>
 
-      {{! What: one row that scrolls sideways on a phone }}
+      {{! What: on a phone these are in the filter sheet }}
       <div
-        class="-mx-4 mt-2 flex gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0"
+        class="mt-2 hidden flex-wrap gap-1.5 sm:flex"
         role="group"
         aria-label={{t "filters.activities"}}
       >
-        {{#each this.activities as |a|}}
-          <ToggleButton
-            @isSelected={{a.isSelected}}
-            @onChange={{fn this.toggleActivity a.activity}}
-            @color="primary"
-            data-test-activity={{a.activity}}
-          >
-            <span aria-hidden="true">{{a.icon}}</span>
-            <span class="whitespace-nowrap">{{t
-                (concat "activity." a.activity)
-              }}</span>
-            <span class={{COUNT}}>{{a.count}}</span>
-          </ToggleButton>
-        {{/each}}
+        <ActivityChips @bar={{this}} />
       </div>
 
-      {{! Who, and the quick ones }}
+      {{! Who: on a phone these are in the filter sheet }}
+      <div class="mt-1.5 hidden flex-wrap items-center gap-1.5 sm:flex">
+        <div
+          class="flex gap-1.5"
+          role="group"
+          aria-label={{t "filters.groups"}}
+        >
+          <GroupChips @bar={{this}} />
+        </div>
+
+        <div class="relative w-48 shrink-0" data-test-leaders>
+          <LeaderPicker @bar={{this}} />
+        </div>
+      </div>
+
+      {{! The quick ones; on a phone also the button to the filter sheet }}
       <div
-        class="-mx-4 mt-1.5 flex items-center gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0"
+        class="-mx-4 mt-2 flex items-center gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:mt-1.5 sm:flex-wrap sm:overflow-visible sm:px-0"
       >
+        <ToggleButton
+          @isSelected={{this.hasPicked}}
+          @onChange={{this.openSheet}}
+          @color="primary"
+          class="sm:hidden"
+          data-test-open-filters
+        >
+          <span aria-hidden="true">🎚️</span>
+          <span class="whitespace-nowrap">{{t "filters.more"}}</span>
+          {{#if this.pickedCount}}
+            <span
+              class="inline-flex size-5 items-center justify-center rounded-full bg-primary text-xs font-bold text-white"
+            >{{this.pickedCount}}</span>
+          {{/if}}
+        </ToggleButton>
         <ToggleButton
           @isSelected={{this.filters.open}}
           @onChange={{this.setOpen}}
@@ -261,64 +301,6 @@ export default class FilterBar extends Component {
           <span class={{COUNT}}>{{this.calendar.quickCounts.interested}}</span>
         </ToggleButton>
 
-        <span
-          class="mx-1 h-5 w-px shrink-0 bg-stone-300 dark:bg-stone-700"
-          aria-hidden="true"
-        ></span>
-
-        <div
-          class="flex gap-1.5"
-          role="group"
-          aria-label={{t "filters.groups"}}
-        >
-          {{#each this.groups as |g|}}
-            <ToggleButton
-              @isSelected={{g.isSelected}}
-              @onChange={{fn this.toggleGroup g.group}}
-              @color="secondary"
-              data-test-group={{g.group}}
-            >
-              <span aria-hidden="true">{{g.icon}}</span>
-              <span class="whitespace-nowrap">{{t
-                  (concat "group." g.group ".name")
-                }}</span>
-              <span class={{COUNT}}>{{g.count}}</span>
-            </ToggleButton>
-          {{/each}}
-        </div>
-
-        <div class="relative w-48 shrink-0" data-test-leaders>
-          <Select
-            @selectionMode="multiple"
-            @selectedItemsDisplay="text"
-            @items={{this.leaders}}
-            @selectedKeys={{this.filters.leaders}}
-            @onSelectionChange={{this.setLeaders}}
-            @isFilterable={{true}}
-            @isClearable={{true}}
-            @closeOnItemSelect={{false}}
-            @inputSize="sm"
-            @popoverSize="md"
-            @placeholder={{t "filters.leaders"}}
-            aria-label={{t "filters.leaders"}}
-          >
-            <:startContent>
-              <span aria-hidden="true">👤</span>
-            </:startContent>
-            <:item as |l|>
-              <l.Item
-                @key={{l.key}}
-                @textValue={{l.label}}
-                data-test-leader-option={{l.key}}
-              >
-                <span class="flex w-full items-baseline justify-between gap-3">
-                  <span>{{l.label}}</span>
-                  <span class={{COUNT}}>{{l.item.count}}</span>
-                </span>
-              </l.Item>
-            </:item>
-          </Select>
-        </div>
       </div>
 
       <div
@@ -365,5 +347,137 @@ export default class FilterBar extends Component {
         </div>
       </div>
     </section>
+
+    {{! Phones: everything but the quick ones, wrapped, no scrolling sideways }}
+    <Drawer
+      @isOpen={{this.sheetOpen}}
+      @onClose={{this.closeSheet}}
+      @placement="bottom"
+      @size="xl"
+      @variant="flat"
+      data-test-filter-sheet
+      as |d|
+    >
+      <d.Header>{{t "filters.more"}}</d.Header>
+      <d.Body>
+        <div class="flex flex-col gap-5 pb-2">
+          <section>
+            <h3 class="mb-2 text-sm font-semibold text-stone-500">{{t
+                "filters.activities"
+              }}</h3>
+            <div class="flex flex-wrap gap-1.5">
+              <ActivityChips @bar={{this}} />
+            </div>
+          </section>
+          <section>
+            <h3 class="mb-2 text-sm font-semibold text-stone-500">{{t
+                "filters.groups"
+              }}</h3>
+            <div class="flex flex-wrap gap-1.5">
+              <GroupChips @bar={{this}} />
+            </div>
+          </section>
+          <section>
+            <h3 class="mb-2 text-sm font-semibold text-stone-500">{{t
+                "filters.leaders"
+              }}</h3>
+            <div class="relative">
+              <LeaderPicker @bar={{this}} />
+            </div>
+          </section>
+        </div>
+      </d.Body>
+      <d.Footer>
+        <div class="flex w-full gap-2">
+          {{#if this.pickedCount}}
+            <Button
+              @variant="plain"
+              @onPress={{this.clearPicked}}
+              data-test-sheet-clear
+            ><span class="whitespace-nowrap">{{t
+                  "filters.clearPicked"
+                }}</span></Button>
+          {{/if}}
+          <Button
+            @color="primary"
+            @onPress={{this.closeSheet}}
+            class="flex-1"
+            data-test-sheet-done
+          ><span class="whitespace-nowrap">{{t
+                "filters.showCount"
+                count=this.calendar.visible.length
+              }}</span></Button>
+        </div>
+      </d.Footer>
+    </Drawer>
   </template>
 }
+
+// The chips and the leader picker, the same in the bar (wide screens) and in
+// the filter sheet (phones)
+const ActivityChips: TOC<{ Args: { bar: FilterBar } }> = <template>
+  {{#each @bar.activities as |a|}}
+    <ToggleButton
+      @isSelected={{a.isSelected}}
+      @onChange={{fn @bar.toggleActivity a.activity}}
+      @color="primary"
+      data-test-activity={{a.activity}}
+    >
+      <span aria-hidden="true">{{a.icon}}</span>
+      <span class="whitespace-nowrap">{{t
+          (concat "activity." a.activity)
+        }}</span>
+      <span class={{COUNT}}>{{a.count}}</span>
+    </ToggleButton>
+  {{/each}}
+</template>;
+
+const GroupChips: TOC<{ Args: { bar: FilterBar } }> = <template>
+  {{#each @bar.groups as |g|}}
+    <ToggleButton
+      @isSelected={{g.isSelected}}
+      @onChange={{fn @bar.toggleGroup g.group}}
+      @color="secondary"
+      data-test-group={{g.group}}
+    >
+      <span aria-hidden="true">{{g.icon}}</span>
+      <span class="whitespace-nowrap">{{t
+          (concat "group." g.group ".name")
+        }}</span>
+      <span class={{COUNT}}>{{g.count}}</span>
+    </ToggleButton>
+  {{/each}}
+</template>;
+
+const LeaderPicker: TOC<{ Args: { bar: FilterBar } }> = <template>
+  <Select
+    @selectionMode="multiple"
+    @selectedItemsDisplay="text"
+    @items={{@bar.leaders}}
+    @selectedKeys={{@bar.filters.leaders}}
+    @onSelectionChange={{@bar.setLeaders}}
+    @isFilterable={{true}}
+    @isClearable={{true}}
+    @closeOnItemSelect={{false}}
+    @inputSize="sm"
+    @popoverSize="md"
+    @placeholder={{t "filters.leaders"}}
+    aria-label={{t "filters.leaders"}}
+  >
+    <:startContent>
+      <span aria-hidden="true">👤</span>
+    </:startContent>
+    <:item as |l|>
+      <l.Item
+        @key={{l.key}}
+        @textValue={{l.label}}
+        data-test-leader-option={{l.key}}
+      >
+        <span class="flex w-full items-baseline justify-between gap-3">
+          <span>{{l.label}}</span>
+          <span class={{COUNT}}>{{l.item.count}}</span>
+        </span>
+      </l.Item>
+    </:item>
+  </Select>
+</template>;

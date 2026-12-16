@@ -17,7 +17,10 @@
     "count": "{count, plural, =0 {no events} one {# event} other {# events}}",
     "showPast": "show past ones too",
     "reset": "Clear all filters",
-    "interested": "Interested"
+    "interested": "Interested",
+    "more": "Filters",
+    "clearPicked": "Clear",
+    "showCount": "{count, plural, one {Show # event} other {Show # events}}"
   },
   "view": {
     "label": "View",

@@ -25,7 +25,9 @@ a ⋮. Bödeli im SAC puts them together in one place:
   (A to Z), _sign-up open_, _several days_, _starred_, _interested_, and a
   search over title, leader, place and text. Every chip counts what it would
   show with the other filters (0 included, never hidden). All of it lives in
-  the URL, so a filtered view can be shared.
+  the URL, so a filtered view can be shared. On a phone, activity, group and
+  leader sit in a sheet behind one **Filter** button, so the bar stays one
+  short row.
 - **A calendar view**, a month at a time, to see clashes and free weekends.
 - **Each event in full**: date and duration, what the grade means (SAC
   scales), meeting point with a map, cost, what the form asks, the leader with
