@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.1 (2026-12-16)
 
 - The header's icon buttons are Frontile's soft button, a light opaque grey
   (dark grey at night) with a thin border and a bit more padding, instead
