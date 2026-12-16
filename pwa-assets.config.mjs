@@ -5,14 +5,16 @@ import {
   minimal2023Preset,
 } from '@vite-pwa/assets-generator/config';
 
-const night = { background: '#e0f2fe' };
+// The sky behind, and no padding: public/pwa-icon.svg has its own margin
+const sky = { background: '#e0f2fe' };
 
 export default defineConfig({
   headLinkOptions: { preset: '2023' },
   preset: {
     ...minimal2023Preset,
-    maskable: { ...minimal2023Preset.maskable, resizeOptions: night },
-    apple: { ...minimal2023Preset.apple, resizeOptions: night },
+    transparent: { ...minimal2023Preset.transparent, padding: 0 },
+    maskable: { ...minimal2023Preset.maskable, padding: 0, resizeOptions: sky },
+    apple: { ...minimal2023Preset.apple, padding: 0, resizeOptions: sky },
   },
   images: ['public/pwa-icon.svg'],
 });

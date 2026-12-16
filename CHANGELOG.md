@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- A favicon that reads in a browser tab: cropped tight, the small details
+  left out, thicker lines.
+- A bigger ibex on the installed app icon: it filled about half the icon,
+  now three quarters (the build no longer pads it a second time).
+- The logo's white edge is CSS now, not part of the drawing.
+
 ## 0.2.1 (2026-12-16)
 
 - The header's icon buttons are Frontile's soft button, a light opaque grey
