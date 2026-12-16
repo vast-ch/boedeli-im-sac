@@ -39,6 +39,8 @@ a ⋮. Bödeli im SAC puts them together in one place:
   works offline with the last data it saw.
 - **A help page** (`/help`) with all the small print: how it works, what the
   status colours mean, where the data comes from, privacy, the name, credits.
+  It sits behind the **?** in the header, next to 📅 (subscribe) and the
+  language's flag: three icon buttons, so the header stays calm.
 
 It's unofficial and not affiliated with the SAC: nothing here signs you up,
 the data may be wrong, and the club's own calendar is what counts. The help
@@ -86,7 +88,8 @@ pnpm screenshot    # remake docs/screenshots.jpg
 - `app/templates/`: `index` (the calendar) and `help`, inside `application`
   (the header).
 - `app/components/`: the header, filter bar, list, calendar view, event card and
-  drawer, subscribe dialog, help page.
+  drawer, subscribe dialog, help page. The header's icon buttons share one
+  look from `app/utils/icon-button.ts`.
 - `translations/`: `de.json` (the reference) and `en.json`.
 
 ## Made by
