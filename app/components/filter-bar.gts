@@ -134,7 +134,6 @@ export default class FilterBar extends Component {
     setTimeout(() => (this.listCopied = false), 2000);
   };
   setLeaders = (leaders: string[]) => this.calendar.setLeaders(leaders);
-  showPast = () => this.calendar.update({ past: true });
 
   // --- The filter sheet (phones) ------------------------------------------
 
@@ -181,15 +180,6 @@ export default class FilterBar extends Component {
         remove: () => this.toggleGroup(g),
       });
     }
-    for (const name of f.leaders) {
-      chips.push({
-        key: `lead-${name}`,
-        icon: '👤',
-        label: name,
-        color: 'secondary',
-        remove: () => this.setLeaders(f.leaders.filter((l) => l !== name)),
-      });
-    }
 
     const toggles = (
       list: readonly (readonly [
@@ -209,7 +199,15 @@ export default class FilterBar extends Component {
           remove: () => this.calendar.update({ [key]: false }),
         }));
 
-    // In the order of the sheet: Meine first, Allgemein last
+    const leaders = f.leaders.map((name) => ({
+      key: `lead-${name}`,
+      icon: '👤',
+      label: name,
+      color: 'secondary' as const,
+      remove: () => this.setLeaders(f.leaders.filter((l) => l !== name)),
+    }));
+
+    // In the order of the sheet: Meine first, Leitung last
     return [
       ...toggles([
         ['starred', '★', 'filters.starred', 'warning'],
@@ -220,6 +218,7 @@ export default class FilterBar extends Component {
         ['open', '✍️', 'filters.open', 'success'],
         ['multiDay', '🏕️', 'filters.multiDay', 'secondary'],
       ]),
+      ...leaders,
     ];
   }
 
@@ -341,18 +340,18 @@ export default class FilterBar extends Component {
       <div class="mt-1.5 hidden items-start gap-2 sm:flex">
         <span
           class="w-24 shrink-0 pt-1.5 text-sm font-semibold text-stone-500"
-        >{{t "filters.leaders"}}</span>
-        <div class="relative w-64" data-test-leaders>
-          <LeaderPicker @bar={{this}} />
+        >{{t "filters.quick"}}</span>
+        <div class="flex flex-1 flex-wrap items-center gap-1.5">
+          <QuickChips @bar={{this}} />
         </div>
       </div>
 
       <div class="mt-1.5 hidden items-start gap-2 sm:flex">
         <span
           class="w-24 shrink-0 pt-1.5 text-sm font-semibold text-stone-500"
-        >{{t "filters.quick"}}</span>
-        <div class="flex flex-1 flex-wrap items-center gap-1.5">
-          <QuickChips @bar={{this}} />
+        >{{t "filters.leaders"}}</span>
+        <div class="relative w-64" data-test-leaders>
+          <LeaderPicker @bar={{this}} />
         </div>
       </div>
 
@@ -397,15 +396,6 @@ export default class FilterBar extends Component {
       >
         <p aria-live="polite" data-test-count>
           {{t "filters.count" count=this.calendar.visible.length}}
-          {{#unless this.filters.past}}
-            ·
-            <Button
-              @variant="link"
-              @size="xs"
-              @onPress={{this.showPast}}
-              data-test-show-past
-            >{{t "filters.showPast"}}</Button>
-          {{/unless}}
         </p>
         <div class="ms-auto flex shrink-0 items-center gap-1">
           {{#if this.canShareList}}
@@ -476,18 +466,18 @@ export default class FilterBar extends Component {
           </section>
           <section>
             <h3 class="mb-2 text-sm font-semibold text-stone-500">{{t
-                "filters.leaders"
-              }}</h3>
-            <div class="relative">
-              <LeaderPicker @bar={{this}} />
-            </div>
-          </section>
-          <section>
-            <h3 class="mb-2 text-sm font-semibold text-stone-500">{{t
                 "filters.quick"
               }}</h3>
             <div class="flex flex-wrap gap-1.5">
               <QuickChips @bar={{this}} />
+            </div>
+          </section>
+          <section>
+            <h3 class="mb-2 text-sm font-semibold text-stone-500">{{t
+                "filters.leaders"
+              }}</h3>
+            <div class="relative">
+              <LeaderPicker @bar={{this}} />
             </div>
           </section>
         </div>
