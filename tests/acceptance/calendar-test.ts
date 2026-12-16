@@ -160,6 +160,55 @@ module('Acceptance | the calendar', function (hooks) {
     assert.deepEqual(shown(), ['2027-07-30-galenstock']);
   });
 
+  // A click outside an open dialog or drawer is cancelled by its focus trap,
+  // so a download's link has to be clicked inside it
+  const catchDownloads = () => {
+    const clicked: boolean[] = [];
+    // eslint-disable-next-line @typescript-eslint/unbound-method -- put back by the returned function
+    const original = HTMLAnchorElement.prototype.click;
+
+    HTMLAnchorElement.prototype.click = function (this: HTMLAnchorElement) {
+      if (this.download) {
+        clicked.push(Boolean(this.closest('[role="dialog"], dialog')));
+      } else {
+        original.call(this);
+      }
+    };
+
+    return {
+      clicked,
+      restore: () => (HTMLAnchorElement.prototype.click = original),
+    };
+  };
+
+  test('a download from the subscribe dialog starts inside it', async function (assert) {
+    const downloads = catchDownloads();
+
+    try {
+      await visit('/');
+      await click('[data-test-subscribe]');
+      await click(document.body.querySelector('[data-test-download-visible]')!);
+    } finally {
+      downloads.restore();
+    }
+
+    assert.deepEqual(downloads.clicked, [true]);
+  });
+
+  test("an event's .ics download starts inside its drawer", async function (assert) {
+    const downloads = catchDownloads();
+
+    try {
+      await visit('/');
+      await click('[data-test-event="1014"] [data-test-open]');
+      await click(document.body.querySelector('[data-test-ics]')!);
+    } finally {
+      downloads.restore();
+    }
+
+    assert.deepEqual(downloads.clicked, [true]);
+  });
+
   test('the calendar view', async function (assert) {
     await visit('/');
     await click('[data-test-view="calendar"]');

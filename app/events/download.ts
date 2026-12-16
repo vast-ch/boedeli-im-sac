@@ -6,7 +6,12 @@ export function download(name: string, text: string, type: string) {
 
   link.href = url;
   link.download = name;
-  document.body.append(link);
+  // Inside the open dialog or drawer, if any: their focus trap cancels
+  // clicks outside them, and so would cancel this one
+  const here =
+    document.activeElement?.closest('[role="dialog"], dialog') ?? document.body;
+
+  here.append(link);
   link.click();
   link.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
