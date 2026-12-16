@@ -7,6 +7,8 @@
   link to the club's calendar; then how it works, what each status colour
   means, where the data comes from and how fresh it is, privacy, the name
   and the credits.
+- Opening or reloading /help (or any other path) on GitHub Pages loads the
+  app instead of a 404.
 - Tick the events you're interested in (✓ next to the star): they show with
   a green border and a ✓ in the list, the calendar and the event, and
   "Interessiert" filters to just those. Kept in this browser, like the stars.
