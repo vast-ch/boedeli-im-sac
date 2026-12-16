@@ -227,15 +227,15 @@
       "title": "So geht's",
       "filter": {
         "title": "Filtern",
-        "text": "Oben nach Aktivität, Gruppe, Leitung oder Stichwort. Die Zahl auf jedem Filter zeigt, wie viele Anlässe es dazu gibt. Alles steht in der Adresse: ein Link teilt genau diese Auswahl."
+        "text": "Die Filter sind in Gruppen: Meine (☆ Gemerkt, ✓ Interessiert), Aktivität, Gruppe, Allgemein (Anmeldung offen, Mehrtägig) und Leitung, dazu die Suche. Am Computer stehen alle oben; auf dem Handy öffnet «Filter» ein Blatt mit allen, und oben bleiben nur die eingeschalteten, ein Tipp schaltet einen aus. Die Zahl auf jedem Filter zeigt, wie viele Anlässe du damit siehst, auch 0. Alles steht in der Adresse: ein Link teilt genau diese Auswahl."
       },
       "views": {
         "title": "Liste oder Kalender",
-        "text": "Die Liste zeigt das ganze Jahr, Monat für Monat, und beginnt bei heute: Vergangenes steht blass darüber, über einer Linie bei heute. Der Kalender zeigt einen Monat, mit freien Wochenenden und Überschneidungen auf einen Blick."
+        "text": "Die Liste zeigt alle Anlässe, Monat für Monat, und beginnt bei heute. Ist seit dem letzten Lesen etwas vorbei, steht es blass über einer roten Linie bei heute. Kommst du von einem Anlass, vom Kalender oder von hier zurück, ist die Liste dort, wo du warst. Der Kalender zeigt einen Monat, mit freien Wochenenden und Überschneidungen auf einen Blick."
       },
       "mine": {
-        "title": "☆ Merken und ✓ Interessiert",
-        "text": "Mit dem Stern merkst du dir Anlässe, mit dem Haken markierst du, was dich interessiert: diese sind überall grün umrandet. Beides bleibt in diesem Browser, und oben gibt es für beides einen Filter."
+        "title": "☆ Merken, ✓ Interessiert und teilen",
+        "text": "Mit dem Stern merkst du dir Anlässe; mit dem Haken markierst du, was dich interessiert, diese sind überall grün umrandet. Beides bleibt in diesem Browser, und unter «Meine» gibt es für beides einen Filter. Ist einer davon an, teilt «Diese teilen» genau diese Anlässe als Link: wer ihn öffnet, sieht nur sie und kann sie alle merken oder als interessant markieren."
       },
       "signUp": {
         "title": "Anmelden",
@@ -273,7 +273,7 @@
     },
     "privacy": {
       "title": "Datenschutz",
-      "text": "Kein Konto, keine Cookies, keine Statistik. Was du merkst oder als interessant markierst, bleibt in deinem Browser und geht nirgends hin.",
+      "text": "Kein Konto, keine Cookies, keine Statistik. Was du merkst oder als interessant markierst, bleibt in deinem Browser und geht nirgends hin. Teilst du eine Liste, stehen ihre Anlässe im Link selbst, sonst nichts.",
       "leaders": "Namen, Mails und Telefonnummern der Leitungen stehen hier so, wie der Club sie veröffentlicht."
     },
     "name": {

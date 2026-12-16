@@ -227,15 +227,15 @@
       "title": "How it works",
       "filter": {
         "title": "Filter",
-        "text": "At the top, by activity, group, leader or keyword. The number on each filter shows how many events it has. It's all in the address: a link shares exactly this selection."
+        "text": "The filters come in groups: Mine (☆ Starred, ✓ Interested), Activity, Group, General (sign-up open, several days) and Leader, plus the search. On a computer they're all at the top; on a phone, \"Filters\" opens a sheet with all of them, and the bar keeps only those switched on, a tap switches one off. The number on each filter shows how many events you'd see with it, 0 too. It's all in the address: a link shares exactly this selection."
       },
       "views": {
         "title": "List or calendar",
-        "text": "The list shows the whole year, month by month, and starts at today: past events sit faded above a line at today. The calendar shows one month, with free weekends and clashes at a glance."
+        "text": "The list shows every event, month by month, and starts at today. If something has ended since the data was last read, it sits faded above a red line at today. Coming back from an event, the calendar or this page, the list is where you left it. The calendar shows one month, with free weekends and clashes at a glance."
       },
       "mine": {
-        "title": "☆ Star and ✓ Interested",
-        "text": "Star events to remember them, tick the ones you're interested in: those have a green border everywhere. Both stay in this browser, and each has a filter at the top."
+        "title": "☆ Star, ✓ Interested and share",
+        "text": "Star events to remember them; tick the ones you're interested in, those have a green border everywhere. Both stay in this browser, and each has a filter under \"Mine\". With either on, \"Share these\" shares exactly those events as a link: whoever opens it sees just them and can star them all or mark them all interested."
       },
       "signUp": {
         "title": "Signing up",
@@ -273,7 +273,7 @@
     },
     "privacy": {
       "title": "Privacy",
-      "text": "No account, no cookies, no analytics. What you star or mark as interesting stays in your browser and goes nowhere.",
+      "text": "No account, no cookies, no analytics. What you star or mark as interesting stays in your browser and goes nowhere. If you share a list, its events are in the link itself, nothing else.",
       "leaders": "The leaders' names, emails and phone numbers are shown here as the club publishes them."
     },
     "name": {

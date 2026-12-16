@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.1 (2026-12-16)
+
+- The help page matches the app again: the filter groups and the phone's
+  filter sheet, the list opening at today and keeping its place, that only
+  ✓ Interessiert has the green border, sharing a list as a link, and what a
+  shared link holds.
+
 ## 0.4.0 (2026-12-16)
 
 - No more "auch vergangene zeigen": the list holds everything and opens at
