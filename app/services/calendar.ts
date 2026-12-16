@@ -37,7 +37,17 @@ export default class CalendarService extends Service {
   /** The last event opened: the drawer shows it while it slides away. */
   @tracked lastId?: string;
 
+  /**
+   * Where the list was scrolled to, and for which filters: back on the list
+   * with the same filters, it's there again; new filters start at today.
+   * For this visit only, so a reload starts at today.
+   */
+  listPlace?: { y: number; filters: Filters };
+
   setup() {
+    // The list decides where it starts (today, or where you were), not the
+    // browser
+    window.history.scrollRestoration = 'manual';
     this.#read();
     window.addEventListener('popstate', () => this.#read());
   }
@@ -45,10 +55,16 @@ export default class CalendarService extends Service {
   #read() {
     const params = new URLSearchParams(window.location.search);
 
-    this.filters = filtersFromParams(params, {
+    const filters = filtersFromParams(params, {
       activities: ACTIVITIES,
       groups: GROUPS,
     });
+
+    // The same filters stay the same object: the list then knows nothing
+    // changed (Back from the help) and keeps its place
+    if (JSON.stringify(filters) !== JSON.stringify(this.filters)) {
+      this.filters = filters;
+    }
     this.view = params.get('view') === 'calendar' ? 'calendar' : 'list';
     this.month = /^\d{4}-\d{2}$/.test(params.get('month') ?? '')
       ? params.get('month')!
@@ -89,17 +105,6 @@ export default class CalendarService extends Service {
     return applyFilters(
       this.events.all,
       this.filters,
-      this.events.today,
-      this.starred.ids,
-      this.interested.ids,
-    );
-  }
-
-  /** The same, past events too (the month view shows whole months). */
-  get visibleWithPast() {
-    return applyFilters(
-      this.events.all,
-      { ...this.filters, past: true },
       this.events.today,
       this.starred.ids,
       this.interested.ids,
@@ -190,7 +195,6 @@ export default class CalendarService extends Service {
       f.multiDay ||
       f.starred ||
       f.interested ||
-      f.past ||
       f.ids.length,
     );
   }

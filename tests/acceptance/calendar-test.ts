@@ -19,17 +19,18 @@ const search = () => new URLSearchParams(window.location.search);
 module('Acceptance | the calendar', function (hooks) {
   setupApplicationTest(hooks);
 
-  test('it lists what is coming, month by month', async function (assert) {
+  test('it lists the year, month by month', async function (assert) {
     await visit('/');
 
     assert.deepEqual(shown(), [
+      '900',
       '1014',
       '2027-01-14-chuemattentrail',
       '1222',
       '2027-07-30-galenstock',
     ]);
     assert.dom('[data-test-month="2027-01"]').includesText('Januar 2027');
-    assert.dom('[data-test-count]').includesText('4 Anlässe');
+    assert.dom('[data-test-count]').includesText('5 Anlässe');
     assert
       .dom('[data-test-event="1222"] [data-test-status]')
       .hasText('Ausgebucht');
@@ -38,12 +39,17 @@ module('Acceptance | the calendar', function (hooks) {
       .hasText('Noch nicht ausgeschrieben');
   });
 
-  test('past ones come back on request', async function (assert) {
+  test('past ones above a line at today', async function (assert) {
     await visit('/');
-    await click('[data-test-show-past]');
 
     assert.strictEqual(shown()[0], '900');
-    assert.strictEqual(search().get('past'), '1');
+    assert.dom('[data-test-today]').exists({ count: 1 });
+
+    // The line sits right above the first one still to come
+    const line = find('[data-test-today]')!;
+    const next = line.nextElementSibling?.querySelector('[data-test-event]');
+
+    assert.strictEqual(next?.getAttribute('data-test-event'), '1014');
   });
 
   test('filters narrow it down and live in the URL', async function (assert) {
@@ -58,7 +64,7 @@ module('Acceptance | the calendar', function (hooks) {
     assert.strictEqual(search().get('act'), 'ski,alpine');
 
     await click('[data-test-reset]');
-    assert.strictEqual(shown().length, 4);
+    assert.strictEqual(shown().length, 5);
     assert.strictEqual(search().get('act'), null);
   });
 
@@ -261,7 +267,7 @@ module('Acceptance | the calendar', function (hooks) {
     await visit('/');
     await waitUntil(() => find('[data-test-count]'));
 
-    assert.dom('[data-test-count]').includesText('4 events');
+    assert.dom('[data-test-count]').includesText('5 events');
     assert
       .dom('[data-test-event="1222"] [data-test-status]')
       .hasText('Booked out');
@@ -404,5 +410,13 @@ module('Acceptance | the calendar', function (hooks) {
     await click('[data-test-active-filter="act-ski"]');
     assert.strictEqual(search().get('act'), null);
     assert.dom('[data-test-active-filter]').doesNotExist();
+  });
+
+  test('no line at today when nothing in the list is over', async function (assert) {
+    await visit('/');
+    await click('[data-test-activity="ski"]');
+
+    assert.deepEqual(shown(), ['1222']);
+    assert.dom('[data-test-today]').doesNotExist();
   });
 });

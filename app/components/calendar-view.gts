@@ -50,12 +50,12 @@ export default class CalendarView extends Component {
     );
   }
 
-  /** The filtered events, past ones too: a month is a month. */
+  /** The filtered events (past ones too, as in the list). */
   get inMonth(): ClubEvent[] {
     const first = `${this.month}-01`;
     const last = `${this.month}-31`;
 
-    return this.calendar.visibleWithPast.filter(
+    return this.calendar.visible.filter(
       (e) => e.start <= last && e.end >= first,
     );
   }

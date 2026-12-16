@@ -15,7 +15,6 @@
     "multiDay": "Mehrtägig",
     "starred": "Gemerkt",
     "count": "{count, plural, =0 {keine Anlässe} one {# Anlass} other {# Anlässe}}",
-    "showPast": "auch vergangene zeigen",
     "reset": "Alle Filter löschen",
     "interested": "Interessiert",
     "more": "Filter",
@@ -232,7 +231,7 @@
       },
       "views": {
         "title": "Liste oder Kalender",
-        "text": "Die Liste zeigt Monat für Monat, was kommt; vergangene Anlässe auf Wunsch. Der Kalender zeigt einen Monat, mit freien Wochenenden und Überschneidungen auf einen Blick."
+        "text": "Die Liste zeigt das ganze Jahr, Monat für Monat, und beginnt bei heute: Vergangenes steht blass darüber, über einer Linie bei heute. Der Kalender zeigt einen Monat, mit freien Wochenenden und Überschneidungen auf einen Blick."
       },
       "mine": {
         "title": "☆ Merken und ✓ Interessiert",
@@ -292,5 +291,8 @@
       "issuesLink": "Hier melden",
       "data": "Die Touren, Texte und Kontakte gehören der SAC Sektion Interlaken."
     }
+  },
+  "list": {
+    "today": "Heute, {date}"
   }
 }

@@ -21,7 +21,6 @@ function forget() {
     'star',
     'interested',
     'ids',
-    'past',
     'view',
     'month',
     'event',

@@ -18,8 +18,11 @@ Jahresprogramm, the Jeudisten, Grizzli and FABE calendars), each with a
 different layout, a dropdown that reloads the page, and details hidden behind
 a ⋮. Bödeli im SAC puts them together in one place:
 
-- **One list for the whole year**, month by month, from today on (past ones
-  on request), merged from all six pages of the club's site.
+- **One list for the whole year**, month by month, merged from all six pages
+  of the club's site. It opens at today: anything already over sits faded
+  above a red line at today (no line when nothing is over). Back from an
+  event, the calendar or the help, it's where you left it; new filters start
+  at today again.
 - **Filters that show their count**: activity (ski tour, snowshoe, alpine,
   climbing, ...), group (Section, Jeudisten, Grizzlis, JO, Families), leader
   (A to Z), _sign-up open_, _several days_, _starred_, _interested_, and a
@@ -28,7 +31,7 @@ a ⋮. Bödeli im SAC puts them together in one place:
   the URL, so a filtered view can be shared. On a phone they all sit in a sheet
   behind one **Filter** button, and the bar shows just the ones switched on;
   on a computer they're in named rows (Meine, Aktivität, Gruppe,
-  Leitung, Allgemein).
+  Allgemein, Leitung).
 - **A calendar view**, a month at a time, to see clashes and free weekends.
 - **Each event in full**: date and duration, what the grade means (SAC
   scales), meeting point with a map, cost, what the form asks, the leader with

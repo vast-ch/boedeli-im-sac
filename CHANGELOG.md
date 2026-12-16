@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- No more "auch vergangene zeigen": the list holds everything and opens at
+  today, past events faded above a red "Heute" line (shown only when
+  something is over). Coming back from an event, the calendar or the help
+  (or with the browser's Back), it's where you left it; new filters start at
+  today again. The help page always opens at its top.
+- The Leitung filter is last: on a computer, in the sheet, and in the phone
+  bar's chips.
 - The calendar's previous and next month buttons are bold chevrons instead
   of thin ‹ and › characters.
 - The page's background goes all the way: scrolling past the end (or the
@@ -12,7 +19,7 @@
   switches it off with a tap.
 - On a computer, the filters are grouped and named as in the sheet: a row
   each for Meine (★ Gemerkt, ✓ Interessiert, first), Aktivität, Gruppe,
-  Leitung and Allgemein, without the unexplained divider.
+  Allgemein and Leitung (last), without the unexplained divider.
 - Scrolling the list, a card's ✓ and ☆ no longer show over the sticky month
   heading.
 - The header's subtitle says what it shows, "Touren und Anlässe der SAC

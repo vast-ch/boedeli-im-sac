@@ -17,13 +17,8 @@ import { EVENTS, TODAY } from '../fixtures/events.ts';
 
 const ids = (events: { id: string }[]) => events.map((e) => e.id);
 
-test('past events are hidden unless asked for', () => {
-  assert.ok(!ids(applyFilters(EVENTS, NO_FILTERS, TODAY)).includes('900'));
-  assert.ok(
-    ids(applyFilters(EVENTS, { ...NO_FILTERS, past: true }, TODAY)).includes(
-      '900',
-    ),
-  );
+test('past events stay in: the list shows them above today', () => {
+  assert.ok(ids(applyFilters(EVENTS, NO_FILTERS, TODAY)).includes('900'));
 });
 
 test('activities and groups: any of the picked ones', () => {
@@ -161,6 +156,7 @@ test('by month', () => {
   assert.deepEqual(
     months.map((m) => [m.month, m.events.length]),
     [
+      ['2026-12', 1],
       ['2027-01', 2],
       ['2027-02', 1],
       ['2027-07', 1],

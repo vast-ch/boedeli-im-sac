@@ -15,7 +15,6 @@
     "multiDay": "Several days",
     "starred": "Starred",
     "count": "{count, plural, =0 {no events} one {# event} other {# events}}",
-    "showPast": "show past ones too",
     "reset": "Clear all filters",
     "interested": "Interested",
     "more": "Filters",
@@ -232,7 +231,7 @@
       },
       "views": {
         "title": "List or calendar",
-        "text": "The list shows what's coming, month by month; past events on request. The calendar shows one month, with free weekends and clashes at a glance."
+        "text": "The list shows the whole year, month by month, and starts at today: past events sit faded above a line at today. The calendar shows one month, with free weekends and clashes at a glance."
       },
       "mine": {
         "title": "☆ Star and ✓ Interested",
@@ -292,5 +291,8 @@
       "issuesLink": "Tell us here",
       "data": "The tours, texts and contacts belong to SAC Sektion Interlaken."
     }
+  },
+  "list": {
+    "today": "Today, {date}"
   }
 }

@@ -20,8 +20,6 @@ export interface Filters {
   starred: boolean;
   /** Only the ones you ticked as interested. */
   interested: boolean;
-  /** Also those that are over. */
-  past: boolean;
   /** Only these events, past or not: a list someone shared (?ids=). */
   ids: string[];
 }
@@ -35,7 +33,6 @@ export const NO_FILTERS: Filters = {
   multiDay: false,
   starred: false,
   interested: false,
-  past: false,
   ids: [],
 };
 
@@ -95,8 +92,6 @@ export function applyFilters(
 
   return events.filter((event) => {
     if (only && !only.has(event.id)) return false;
-    // A shared list shows what was shared, over or not
-    if (!only && !filters.past && isPast(event, today)) return false;
     if (filters.starred && !starred.has(event.id)) return false;
     if (filters.interested && !interested.has(event.id)) return false;
     if (filters.open && !canSignUp(event, today)) return false;
@@ -188,7 +183,6 @@ export function filtersToParams(filters: Filters, params: URLSearchParams) {
   set('multi', filters.multiDay ? '1' : undefined);
   set('star', filters.starred ? '1' : undefined);
   set('interested', filters.interested ? '1' : undefined);
-  set('past', filters.past ? '1' : undefined);
   set('ids', filters.ids.join(',') || undefined);
 }
 
@@ -230,7 +224,6 @@ export function filtersFromParams(
     multiDay: params.get('multi') === '1',
     starred: params.get('star') === '1',
     interested: params.get('interested') === '1',
-    past: params.get('past') === '1',
     ids: (params.get('ids') ?? '')
       .split(',')
       .filter((id) => /^[\w-]+$/.test(id)),
