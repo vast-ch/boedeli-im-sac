@@ -171,7 +171,8 @@ export default class CalendarService extends Service {
       f.multiDay ||
       f.starred ||
       f.interested ||
-      f.past,
+      f.past ||
+      f.ids.length,
     );
   }
 
@@ -213,6 +214,16 @@ export default class CalendarService extends Service {
     this.openId = undefined;
     this.syncUrl(true);
   };
+
+  /** A list someone shared: these events only. */
+  get sharedIds() {
+    return this.filters.ids;
+  }
+
+  /** What a "share this list" link holds: the events on screen. */
+  get shareIds() {
+    return this.visible.map(({ id }) => id);
+  }
 
   reset = () => {
     this.filters = NO_FILTERS;

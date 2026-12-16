@@ -297,4 +297,65 @@ module('Acceptance | the calendar', function (hooks) {
     assert.dom('[data-test-subscribe]').hasAttribute('aria-label', 'Subscribe');
     assert.strictEqual(search().get('lang'), 'en');
   });
+
+  test('share a list: ★ on, share, and the link shows just those', async function (assert) {
+    await visit('/');
+    await click('[data-test-event="1014"] [data-test-star]');
+    await click('[data-test-event="1222"] [data-test-star]');
+    assert.dom('[data-test-share-list]').doesNotExist();
+
+    await click('[data-test-quick="starred"]');
+    assert.dom('[data-test-share-list]').exists();
+
+    // No share sheet here: it copies the link. Own properties hide the
+    // prototype's, and deleting them brings those back
+    let copied = '';
+    const clipboard = navigator.clipboard;
+
+    Object.defineProperty(navigator, 'share', {
+      value: undefined,
+      configurable: true,
+    });
+    Object.defineProperty(clipboard, 'writeText', {
+      value: (text: string) => {
+        copied = text;
+
+        return Promise.resolve();
+      },
+      configurable: true,
+    });
+    try {
+      await click('[data-test-share-list]');
+    } finally {
+      Reflect.deleteProperty(navigator, 'share');
+      Reflect.deleteProperty(clipboard, 'writeText');
+    }
+
+    const link = new URL(copied);
+
+    assert.strictEqual(link.searchParams.get('ids'), '1014,1222');
+    assert.strictEqual(link.searchParams.get('star'), null);
+  });
+
+  test('a shared list: banner, keep them all, or show everything', async function (assert) {
+    window.history.replaceState(
+      null,
+      '',
+      `${window.location.pathname}?ids=1222,1014`,
+    );
+    await visit('/');
+    assert.deepEqual(shown(), ['1014', '1222']);
+    assert.dom('[data-test-shared-list]').exists();
+
+    await click('[data-test-shared-interested]');
+    assert.deepEqual(
+      JSON.parse(window.localStorage.getItem('boedeli-im-sac:interested')!),
+      ['1222', '1014'],
+    );
+
+    await click('[data-test-shared-all]');
+    assert.dom('[data-test-shared-list]').doesNotExist();
+    assert.strictEqual(search().get('ids'), null);
+    assert.true(shown().length > 2);
+  });
 });

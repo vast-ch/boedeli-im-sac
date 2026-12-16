@@ -9,6 +9,7 @@ import {
   filtersToParams,
   NO_FILTERS,
   normalize,
+  shareListUrl,
 } from '../../app/events/filter.ts';
 import { statusOf } from '../../app/events/status.ts';
 import { ACTIVITIES, GROUPS } from '../../app/events/types.ts';
@@ -89,6 +90,31 @@ test('starred and interested: only those in their set', () => {
   );
 });
 
+test('a shared list: just those, even the ones that are over', () => {
+  assert.deepEqual(
+    ids(applyFilters(EVENTS, { ...NO_FILTERS, ids: ['1222', '900'] }, TODAY)),
+    ['900', '1222'],
+  );
+});
+
+test('the link to a shared list: only the ids, and the language', () => {
+  assert.equal(
+    shareListUrl(
+      'https://x.ch/app/?star=1&act=ski&event=1014#top',
+      ['1014', '1222'],
+      'en',
+    ),
+    'https://x.ch/app/?ids=1014%2C1222&lang=en',
+  );
+
+  const params = new URLSearchParams('ids=1014%2C1222,<script>');
+
+  assert.deepEqual(
+    filtersFromParams(params, { activities: ACTIVITIES, groups: GROUPS }).ids,
+    ['1014', '1222'],
+  );
+});
+
 test('open: announced, not booked out', () => {
   assert.deepEqual(
     ids(applyFilters(EVENTS, { ...NO_FILTERS, open: true }, TODAY)),
@@ -151,13 +177,14 @@ test('the URL round trip', () => {
     leaders: ['Balmer Monika', 'von Känel Stefan'],
     open: true,
     interested: true,
+    ids: ['1014', '1222'],
   };
   const params = new URLSearchParams('lang=de');
 
   filtersToParams(filters, params);
   assert.equal(
     params.toString(),
-    'lang=de&q=ski&act=ski&grp=jo&lead=Balmer+Monika%2Cvon+K%C3%A4nel+Stefan&open=1&interested=1',
+    'lang=de&q=ski&act=ski&grp=jo&lead=Balmer+Monika%2Cvon+K%C3%A4nel+Stefan&open=1&interested=1&ids=1014%2C1222',
   );
   assert.deepEqual(
     filtersFromParams(params, { activities: ACTIVITIES, groups: GROUPS }),

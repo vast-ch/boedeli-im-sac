@@ -15,6 +15,7 @@ export default class InterestedService extends Service {
 
   has = (id: string) => this.#store.has(id);
   toggle = (id: string) => this.#store.toggle(id);
+  addAll = (ids: readonly string[]) => this.#store.addAll(ids);
 }
 
 declare module '@ember/service' {

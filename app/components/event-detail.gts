@@ -16,6 +16,8 @@ import { canSignUp } from '../events/filter.ts';
 import { formatDay, formatRange } from '../events/format.ts';
 import { AUSSCHREIBUNG_URL, SAC_PAGES } from '../events/types.ts';
 
+import { shareLink } from '../utils/share.ts';
+
 import type InterestedService from '../services/interested.ts';
 import type CalendarService from '../services/calendar.ts';
 import type EventsService from '../services/events.ts';
@@ -144,20 +146,9 @@ export default class EventDetail extends Component {
   };
 
   share = async () => {
-    const url = window.location.href;
-    const title = this.event?.title ?? '';
+    const how = await shareLink(window.location.href, this.event?.title ?? '');
 
-    if (navigator.share) {
-      try {
-        await navigator.share({ title, url });
-      } catch {
-        // Cancelled
-      }
-
-      return;
-    }
-
-    await navigator.clipboard.writeText(url);
+    if (how !== 'copied') return;
     this.copied = true;
     setTimeout(() => (this.copied = false), 2000);
   };

@@ -38,6 +38,8 @@ a ⋮. Bödeli im SAC puts them together in one place:
 - **Star** events to keep a shortlist, and **tick** the ones you're
   interested in: they show with a green border in the list, the
   calendar and the event (both only in this browser; filters for each).
+  **Share** either list as a link (`?ids=1014,939`): whoever opens it sees
+  just those events, and can star them all or mark them all interested.
 - German and English, light and dark, a phone first, installable (PWA),
   works offline with the last data it saw.
 - **A help page** (`/help`) with all the small print: how it works, what the

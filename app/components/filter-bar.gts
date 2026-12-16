@@ -1,5 +1,6 @@
 import Component from '@glimmer/component';
 import { service } from '@ember/service';
+import { tracked } from '@glimmer/tracking';
 import { concat, fn } from '@ember/helper';
 import { t } from 'ember-intl';
 import {
@@ -14,7 +15,10 @@ import { modifier } from 'ember-modifier';
 
 import { ACTIVITY_ICON, GROUP_ICON } from './labels.ts';
 import { ACTIVITIES, GROUPS } from '../events/types.ts';
+import { shareListUrl } from '../events/filter.ts';
+import { shareLink } from '../utils/share.ts';
 
+import type IntlService from 'ember-intl/services/intl';
 import type CalendarService from '../services/calendar.ts';
 import type { View } from '../services/calendar.ts';
 import type InterestedService from '../services/interested.ts';
@@ -42,6 +46,7 @@ const measure = modifier((element: HTMLElement) => {
 
 export default class FilterBar extends Component {
   @service declare calendar: CalendarService;
+  @service declare intl: IntlService;
   @service declare starred: StarredService;
   @service declare interested: InterestedService;
 
@@ -99,6 +104,32 @@ export default class FilterBar extends Component {
   setMultiDay = (multiDay: boolean) => this.calendar.update({ multiDay });
   setStarred = (starred: boolean) => this.calendar.update({ starred });
   setInterested = (interested: boolean) => this.calendar.update({ interested });
+
+  @tracked listCopied = false;
+
+  /** With ★ or ✓ on: a link to just these events, for someone else. */
+  get canShareList() {
+    const f = this.filters;
+
+    return (
+      (f.starred || f.interested) &&
+      !f.ids.length &&
+      this.calendar.shareIds.length > 0
+    );
+  }
+
+  shareList = async () => {
+    const url = shareListUrl(
+      window.location.href,
+      this.calendar.shareIds,
+      new URLSearchParams(window.location.search).get('lang') ?? undefined,
+    );
+    const how = await shareLink(url, this.intl.t('app.title'));
+
+    if (how !== 'copied') return;
+    this.listCopied = true;
+    setTimeout(() => (this.listCopied = false), 2000);
+  };
   setLeaders = (leaders: string[]) => this.calendar.setLeaders(leaders);
   showPast = () => this.calendar.update({ past: true });
   setView = (view: View) => this.calendar.setView(view);
@@ -291,7 +322,7 @@ export default class FilterBar extends Component {
       </div>
 
       <div
-        class="mt-1 flex min-h-8 items-center justify-between gap-2 text-sm text-stone-600 dark:text-stone-400"
+        class="mt-1 flex min-h-8 flex-wrap items-center justify-between gap-x-2 gap-y-1 text-sm text-stone-600 dark:text-stone-400"
       >
         <p aria-live="polite" data-test-count>
           {{t "filters.count" count=this.calendar.visible.length}}
@@ -305,16 +336,33 @@ export default class FilterBar extends Component {
             >{{t "filters.showPast"}}</Button>
           {{/unless}}
         </p>
-        {{#if this.calendar.isFiltered}}
-          <Button
-            @variant="plain"
-            @size="xs"
-            @onPress={{this.calendar.reset}}
-            data-test-reset
-          >
-            <span class="whitespace-nowrap">✕ {{t "filters.reset"}}</span>
-          </Button>
-        {{/if}}
+        <div class="ms-auto flex shrink-0 items-center gap-1">
+          {{#if this.canShareList}}
+            <Button
+              @size="xs"
+              @variant="soft"
+              @onPress={{this.shareList}}
+              data-test-share-list
+            >
+              <span aria-hidden="true">🔗</span>
+              <span class="whitespace-nowrap">{{if
+                  this.listCopied
+                  (t "shared.copied")
+                  (t "shared.share" count=this.calendar.shareIds.length)
+                }}</span>
+            </Button>
+          {{/if}}
+          {{#if this.calendar.isFiltered}}
+            <Button
+              @variant="plain"
+              @size="xs"
+              @onPress={{this.calendar.reset}}
+              data-test-reset
+            >
+              <span class="whitespace-nowrap">✕ {{t "filters.reset"}}</span>
+            </Button>
+          {{/if}}
+        </div>
       </div>
     </section>
   </template>

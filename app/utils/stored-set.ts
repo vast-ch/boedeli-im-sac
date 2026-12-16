@@ -2,8 +2,8 @@ import { tracked } from '@glimmer/tracking';
 
 /**
  * A set of event ids kept in this browser's localStorage under `key`: the
- * starred ones, the ones you're interested in. Without storage (private mode) it lasts
- * for the visit.
+ * starred ones, the ones you're interested in. Without storage (private
+ * mode) it lasts for the visit.
  */
 export class StoredSet {
   @tracked ids: ReadonlySet<string>;
@@ -30,6 +30,15 @@ export class StoredSet {
     if (next.has(id)) next.delete(id);
     else next.add(id);
 
+    this.#write(next);
+  };
+
+  /** All of these too: a shared list, kept. */
+  addAll = (ids: readonly string[]) => {
+    this.#write(new Set([...this.ids, ...ids]));
+  };
+
+  #write(next: ReadonlySet<string>) {
     this.ids = next;
 
     try {
@@ -37,5 +46,5 @@ export class StoredSet {
     } catch {
       // Private mode: for this visit only
     }
-  };
+  }
 }

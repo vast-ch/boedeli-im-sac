@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Share your starred or interested events as a link: with ★ or ✓ on,
+  "🔗 Diese 2 teilen" shares (or copies) a link to exactly those. Whoever
+  opens it sees just that list, with "Alle merken", "Alle interessant" and
+  "Alle Anlässe zeigen".
 - A favicon that reads in a browser tab: cropped tight, the small details
   left out, thicker lines.
 - A bigger ibex on the installed app icon: it filled about half the icon,

@@ -85,6 +85,17 @@
     "remove": "Doch nicht interessiert",
     "interested": "Interessiert"
   },
+  "shared": {
+    "share": "{count, plural, one {Diesen teilen} other {Diese # teilen}}",
+    "copied": "Link kopiert",
+    "title": "Geteilte Liste:",
+    "text": "{count, plural, one {# Anlass} other {# Anlässe}}, die dir jemand geschickt hat.",
+    "starAll": "Alle merken",
+    "starred": "Alle gemerkt",
+    "interestAll": "Alle interessant",
+    "interested": "Alle interessant markiert",
+    "showAll": "Alle Anlässe zeigen"
+  },
   "empty": {
     "title": "Hier ist gerade nichts los",
     "text": "Mit diesen Filtern gibt es keine Anlässe. Lockere die Filter, oder lösche sie alle."

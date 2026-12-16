@@ -85,6 +85,17 @@
     "remove": "Not interested after all",
     "interested": "Interested"
   },
+  "shared": {
+    "share": "Share {count, plural, one {this #} other {these #}}",
+    "copied": "Link copied",
+    "title": "Shared list:",
+    "text": "{count, plural, one {# event} other {# events}} someone sent you.",
+    "starAll": "Star all",
+    "starred": "All starred",
+    "interestAll": "All interested",
+    "interested": "All marked interested",
+    "showAll": "Show all events"
+  },
   "empty": {
     "title": "Nothing going on here",
     "text": "No events match these filters. Loosen them, or clear them all."

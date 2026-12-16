@@ -22,6 +22,8 @@ export interface Filters {
   interested: boolean;
   /** Also those that are over. */
   past: boolean;
+  /** Only these events, past or not: a list someone shared (?ids=). */
+  ids: string[];
 }
 
 export const NO_FILTERS: Filters = {
@@ -34,6 +36,7 @@ export const NO_FILTERS: Filters = {
   starred: false,
   interested: false,
   past: false,
+  ids: [],
 };
 
 /** "Schnee schuh" finds "Schneeschuhtour", "ö" finds "oe" and the other way. */
@@ -88,8 +91,12 @@ export function applyFilters(
 ): ClubEvent[] {
   const words = normalize(filters.q).split(' ').filter(Boolean);
 
+  const only = filters.ids.length ? new Set(filters.ids) : undefined;
+
   return events.filter((event) => {
-    if (!filters.past && isPast(event, today)) return false;
+    if (only && !only.has(event.id)) return false;
+    // A shared list shows what was shared, over or not
+    if (!only && !filters.past && isPast(event, today)) return false;
     if (filters.starred && !starred.has(event.id)) return false;
     if (filters.interested && !interested.has(event.id)) return false;
     if (filters.open && !canSignUp(event, today)) return false;
@@ -165,7 +172,7 @@ export function countBy<T extends string>(
   return counts;
 }
 
-// --- The URL: ?q=&act=ski,hiking&grp=jo&lead=Jost+Beatrice&open=1&star=1 --
+// --- The URL: ?q=&act=ski,hiking&grp=jo&lead=Jost+Beatrice&open=1&ids=1,2 --
 
 export function filtersToParams(filters: Filters, params: URLSearchParams) {
   const set = (key: string, value: string | undefined) => {
@@ -182,6 +189,26 @@ export function filtersToParams(filters: Filters, params: URLSearchParams) {
   set('star', filters.starred ? '1' : undefined);
   set('interested', filters.interested ? '1' : undefined);
   set('past', filters.past ? '1' : undefined);
+  set('ids', filters.ids.join(',') || undefined);
+}
+
+/**
+ * A link to exactly these events (?ids=1014,939), for someone else: their own
+ * stars mean nothing to them, so the list goes in the link instead.
+ */
+export function shareListUrl(
+  href: string,
+  ids: readonly string[],
+  lang?: string,
+): string {
+  const url = new URL(href);
+
+  url.search = '';
+  url.hash = '';
+  url.searchParams.set('ids', ids.join(','));
+  if (lang) url.searchParams.set('lang', lang);
+
+  return url.href;
 }
 
 export function filtersFromParams(
@@ -204,5 +231,8 @@ export function filtersFromParams(
     starred: params.get('star') === '1',
     interested: params.get('interested') === '1',
     past: params.get('past') === '1',
+    ids: (params.get('ids') ?? '')
+      .split(',')
+      .filter((id) => /^[\w-]+$/.test(id)),
   };
 }

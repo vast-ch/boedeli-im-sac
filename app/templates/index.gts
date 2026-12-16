@@ -5,6 +5,7 @@ import Component from '@glimmer/component';
 import EventDetail from '../components/event-detail.gts';
 import EventList from '../components/event-list.gts';
 import FilterBar from '../components/filter-bar.gts';
+import SharedList from '../components/shared-list.gts';
 import CalendarView from '../components/calendar-view.gts';
 
 import type CalendarService from '../services/calendar.ts';
@@ -29,6 +30,7 @@ export default class Index extends Component {
         </p>
       {{else}}
         <FilterBar />
+        <SharedList />
 
         {{#if this.isCalendar}}
           <CalendarView />
