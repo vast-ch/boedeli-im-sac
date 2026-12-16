@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Downloads work again: "… Anlässe aus der Liste" and "Gemerkte" in the
+  subscribe dialog, and "In den Kalender" in an event, did nothing.
+- The subscribed calendars are named in German, e.g. "SAC Interlaken:
+  Versammlung" instead of "meeting".
 - The footer says who made it: vast.ch.
 - A new logo and app icon to match the name: an ibex (Steinbock, from the
   Interlaken and Unterseen arms) peeking out of a sack and looking right,

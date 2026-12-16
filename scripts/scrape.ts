@@ -412,11 +412,17 @@ async function scrape(): Promise<EventData> {
 async function writeFeeds(data: EventData) {
   await mkdir(OUT_ICS, { recursive: true });
 
+  // The feeds' names in the calendar app, in German like the app's default:
+  // "SAC Interlaken: Versammlung", not the code's "meeting"
+  const de = JSON.parse(
+    await readFile(new URL('../translations/de.json', import.meta.url), 'utf8'),
+  ) as { activity: Record<string, string> };
+
   const feeds: [string, string, ClubEvent[]][] = [
     ['all', 'SAC Interlaken', data.events],
     ...ACTIVITIES.map((activity): [string, string, ClubEvent[]] => [
       activity,
-      `SAC Interlaken: ${activity}`,
+      `SAC Interlaken: ${de.activity[activity] ?? activity}`,
       data.events.filter((e) => e.activities.includes(activity)),
     ]),
   ];
