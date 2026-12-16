@@ -143,11 +143,73 @@ export default class FilterBar extends Component {
   openSheet = () => (this.sheetOpen = true);
   closeSheet = () => (this.sheetOpen = false);
 
-  /** How many activities, groups and leaders are picked: on the button. */
+  /** How many filters in the sheet are on: on the button. */
   get pickedCount() {
-    const f = this.filters;
+    return this.activeChips.length;
+  }
 
-    return f.activities.length + f.groups.length + f.leaders.length;
+  /**
+   * Phones: each filter that's on, as a chip in the bar; tapping it switches
+   * that one off. The rest wait in the sheet.
+   */
+  get activeChips() {
+    const f = this.filters;
+    const t = (key: string) => this.intl.t(key);
+    const chips: {
+      key: string;
+      icon: string;
+      label: string;
+      color: 'primary' | 'secondary' | 'success' | 'warning';
+      remove: () => void;
+    }[] = [];
+
+    for (const a of f.activities) {
+      chips.push({
+        key: `act-${a}`,
+        icon: ACTIVITY_ICON[a],
+        label: t(`activity.${a}`),
+        color: 'primary',
+        remove: () => this.toggleActivity(a),
+      });
+    }
+    for (const g of f.groups) {
+      chips.push({
+        key: `grp-${g}`,
+        icon: GROUP_ICON[g],
+        label: t(`group.${g}.name`),
+        color: 'secondary',
+        remove: () => this.toggleGroup(g),
+      });
+    }
+    for (const name of f.leaders) {
+      chips.push({
+        key: `lead-${name}`,
+        icon: '👤',
+        label: name,
+        color: 'secondary',
+        remove: () => this.setLeaders(f.leaders.filter((l) => l !== name)),
+      });
+    }
+
+    const quick = [
+      ['open', '✍️', 'filters.open', 'success'],
+      ['multiDay', '🏕️', 'filters.multiDay', 'secondary'],
+      ['starred', '★', 'filters.starred', 'warning'],
+      ['interested', '✓', 'filters.interested', 'success'],
+    ] as const;
+
+    for (const [key, icon, label, color] of quick) {
+      if (!f[key]) continue;
+      chips.push({
+        key,
+        icon,
+        label: t(label),
+        color,
+        remove: () => this.calendar.update({ [key]: false }),
+      });
+    }
+
+    return chips;
   }
 
   get hasPicked() {
@@ -155,7 +217,15 @@ export default class FilterBar extends Component {
   }
 
   clearPicked = () =>
-    this.calendar.update({ activities: [], groups: [], leaders: [] });
+    this.calendar.update({
+      activities: [],
+      groups: [],
+      leaders: [],
+      open: false,
+      multiDay: false,
+      starred: false,
+      interested: false,
+    });
   setView = (view: View) => this.calendar.setView(view);
 
   <template>
@@ -218,38 +288,64 @@ export default class FilterBar extends Component {
       </div>
 
       {{! What: on a phone these are in the filter sheet }}
-      <div
-        class="mt-2 hidden flex-wrap gap-1.5 sm:flex"
-        role="group"
-        aria-label={{t "filters.activities"}}
-      >
-        <ActivityChips @bar={{this}} />
+      {{! Computers: every filter, a row per kind, named as in the sheet }}
+      <div class="mt-2 hidden items-start gap-2 sm:flex">
+        <span
+          class="w-24 shrink-0 pt-1.5 text-sm font-semibold text-stone-500"
+        >{{t "filters.activities"}}</span>
+        <div
+          class="flex flex-1 flex-wrap gap-1.5"
+          role="group"
+          aria-label={{t "filters.activities"}}
+        >
+          <ActivityChips @bar={{this}} />
+        </div>
       </div>
 
-      {{! Who: on a phone these are in the filter sheet }}
-      <div class="mt-1.5 hidden flex-wrap items-center gap-1.5 sm:flex">
-        <div
-          class="flex gap-1.5"
-          role="group"
-          aria-label={{t "filters.groups"}}
-        >
-          <GroupChips @bar={{this}} />
-        </div>
+      <div class="mt-1.5 hidden items-start gap-2 sm:flex">
+        <span
+          class="w-24 shrink-0 pt-1.5 text-sm font-semibold text-stone-500"
+        >{{t "filters.groups"}}</span>
+        <div class="flex flex-1 flex-wrap items-center gap-1.5">
+          <div
+            class="flex gap-1.5"
+            role="group"
+            aria-label={{t "filters.groups"}}
+          >
+            <GroupChips @bar={{this}} />
+          </div>
 
-        <div class="relative w-48 shrink-0" data-test-leaders>
+        </div>
+      </div>
+
+      <div class="mt-1.5 hidden items-start gap-2 sm:flex">
+        <span
+          class="w-24 shrink-0 pt-1.5 text-sm font-semibold text-stone-500"
+        >{{t "filters.leaders"}}</span>
+        <div class="relative w-64" data-test-leaders>
           <LeaderPicker @bar={{this}} />
         </div>
       </div>
 
-      {{! The quick ones; on a phone also the button to the filter sheet }}
+      <div class="mt-1.5 hidden items-start gap-2 sm:flex">
+        <span
+          class="w-24 shrink-0 pt-1.5 text-sm font-semibold text-stone-500"
+        >{{t "filters.quick"}}</span>
+        <div class="flex flex-1 flex-wrap items-center gap-1.5">
+          <QuickChips @bar={{this}} />
+        </div>
+      </div>
+
+      {{! Phones: the button to the filter sheet, then what's switched on }}
       <div
-        class="-mx-4 mt-2 flex items-center gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:mt-1.5 sm:flex-wrap sm:overflow-visible sm:px-0"
+        class="-mx-4 mt-2 flex items-center gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:hidden"
+        data-test-active-filters
       >
         <ToggleButton
           @isSelected={{this.hasPicked}}
           @onChange={{this.openSheet}}
           @color="primary"
-          class="sm:hidden"
+          class="shrink-0"
           data-test-open-filters
         >
           <span aria-hidden="true">🎚️</span>
@@ -260,47 +356,20 @@ export default class FilterBar extends Component {
             >{{this.pickedCount}}</span>
           {{/if}}
         </ToggleButton>
-        <ToggleButton
-          @isSelected={{this.filters.open}}
-          @onChange={{this.setOpen}}
-          @color="success"
-          data-test-quick="open"
-        >
-          <span aria-hidden="true">✍️</span>
-          <span class="whitespace-nowrap">{{t "filters.open"}}</span>
-          <span class={{COUNT}}>{{this.calendar.quickCounts.open}}</span>
-        </ToggleButton>
-        <ToggleButton
-          @isSelected={{this.filters.multiDay}}
-          @onChange={{this.setMultiDay}}
-          @color="secondary"
-          data-test-quick="multi"
-        >
-          <span aria-hidden="true">🏕️</span>
-          <span class="whitespace-nowrap">{{t "filters.multiDay"}}</span>
-          <span class={{COUNT}}>{{this.calendar.quickCounts.multiDay}}</span>
-        </ToggleButton>
-        <ToggleButton
-          @isSelected={{this.filters.starred}}
-          @onChange={{this.setStarred}}
-          @color="warning"
-          data-test-quick="starred"
-        >
-          <span aria-hidden="true">★</span>
-          <span class="whitespace-nowrap">{{t "filters.starred"}}</span>
-          <span class={{COUNT}}>{{this.calendar.quickCounts.starred}}</span>
-        </ToggleButton>
-        <ToggleButton
-          @isSelected={{this.filters.interested}}
-          @onChange={{this.setInterested}}
-          @color="success"
-          data-test-quick="interested"
-        >
-          <span aria-hidden="true">✓</span>
-          <span class="whitespace-nowrap">{{t "filters.interested"}}</span>
-          <span class={{COUNT}}>{{this.calendar.quickCounts.interested}}</span>
-        </ToggleButton>
-
+        {{#each this.activeChips key="key" as |c|}}
+          <ToggleButton
+            @isSelected={{true}}
+            @onChange={{c.remove}}
+            @color={{c.color}}
+            class="shrink-0"
+            aria-label={{t "filters.remove" name=c.label}}
+            data-test-active-filter={{c.key}}
+          >
+            <span aria-hidden="true">{{c.icon}}</span>
+            <span class="whitespace-nowrap">{{c.label}}</span>
+            <span aria-hidden="true" class="ms-0.5 opacity-70">✕</span>
+          </ToggleButton>
+        {{/each}}
       </div>
 
       <div
@@ -383,6 +452,14 @@ export default class FilterBar extends Component {
               }}</h3>
             <div class="relative">
               <LeaderPicker @bar={{this}} />
+            </div>
+          </section>
+          <section>
+            <h3 class="mb-2 text-sm font-semibold text-stone-500">{{t
+                "filters.quick"
+              }}</h3>
+            <div class="flex flex-wrap gap-1.5">
+              <QuickChips @bar={{this}} />
             </div>
           </section>
         </div>
@@ -480,4 +557,47 @@ const LeaderPicker: TOC<{ Args: { bar: FilterBar } }> = <template>
       </l.Item>
     </:item>
   </Select>
+</template>;
+
+const QuickChips: TOC<{ Args: { bar: FilterBar } }> = <template>
+  <ToggleButton
+    @isSelected={{@bar.filters.open}}
+    @onChange={{@bar.setOpen}}
+    @color="success"
+    data-test-quick="open"
+  >
+    <span aria-hidden="true">✍️</span>
+    <span class="whitespace-nowrap">{{t "filters.open"}}</span>
+    <span class={{COUNT}}>{{@bar.calendar.quickCounts.open}}</span>
+  </ToggleButton>
+  <ToggleButton
+    @isSelected={{@bar.filters.multiDay}}
+    @onChange={{@bar.setMultiDay}}
+    @color="secondary"
+    data-test-quick="multi"
+  >
+    <span aria-hidden="true">🏕️</span>
+    <span class="whitespace-nowrap">{{t "filters.multiDay"}}</span>
+    <span class={{COUNT}}>{{@bar.calendar.quickCounts.multiDay}}</span>
+  </ToggleButton>
+  <ToggleButton
+    @isSelected={{@bar.filters.starred}}
+    @onChange={{@bar.setStarred}}
+    @color="warning"
+    data-test-quick="starred"
+  >
+    <span aria-hidden="true">★</span>
+    <span class="whitespace-nowrap">{{t "filters.starred"}}</span>
+    <span class={{COUNT}}>{{@bar.calendar.quickCounts.starred}}</span>
+  </ToggleButton>
+  <ToggleButton
+    @isSelected={{@bar.filters.interested}}
+    @onChange={{@bar.setInterested}}
+    @color="success"
+    data-test-quick="interested"
+  >
+    <span aria-hidden="true">✓</span>
+    <span class="whitespace-nowrap">{{t "filters.interested"}}</span>
+    <span class={{COUNT}}>{{@bar.calendar.quickCounts.interested}}</span>
+  </ToggleButton>
 </template>;

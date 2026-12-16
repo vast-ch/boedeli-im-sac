@@ -385,7 +385,7 @@ module('Acceptance | the calendar', function (hooks) {
     );
   });
 
-  test('phones: activity, group and leader in a sheet', async function (assert) {
+  test('phones: every filter in a sheet, what is on in the bar', async function (assert) {
     await visit('/');
     await click('[data-test-open-filters]');
 
@@ -398,5 +398,11 @@ module('Acceptance | the calendar', function (hooks) {
 
     await click(sheet()!.querySelector('[data-test-sheet-done]')!);
     assert.deepEqual(shown(), ['1222']);
+
+    // What's on shows in the bar, and a tap switches it off
+    assert.dom('[data-test-active-filter="act-ski"]').exists();
+    await click('[data-test-active-filter="act-ski"]');
+    assert.strictEqual(search().get('act'), null);
+    assert.dom('[data-test-active-filter]').doesNotExist();
   });
 });

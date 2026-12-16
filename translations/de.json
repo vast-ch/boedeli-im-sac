@@ -20,7 +20,9 @@
     "interested": "Interessiert",
     "more": "Filter",
     "clearPicked": "Löschen",
-    "showCount": "{count, plural, one {# Anlass zeigen} other {# Anlässe zeigen}}"
+    "showCount": "{count, plural, one {# Anlass zeigen} other {# Anlässe zeigen}}",
+    "quick": "Allgemein",
+    "remove": "{name} entfernen"
   },
   "view": {
     "label": "Ansicht",

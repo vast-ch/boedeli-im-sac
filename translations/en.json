@@ -20,7 +20,9 @@
     "interested": "Interested",
     "more": "Filters",
     "clearPicked": "Clear",
-    "showCount": "{count, plural, one {Show # event} other {Show # events}}"
+    "showCount": "{count, plural, one {Show # event} other {Show # events}}",
+    "quick": "General",
+    "remove": "Remove {name}"
   },
   "view": {
     "label": "View",
