@@ -369,4 +369,19 @@ module('Acceptance | the calendar', function (hooks) {
     assert.dom('[data-test-quick="interested"]').includesText('0');
     assert.dom('[data-test-group="sektion"]').hasText(/\d/);
   });
+
+  test('the leaders are listed A to Z', async function (assert) {
+    await visit('/');
+    await click('[data-test-leaders] input');
+
+    const names = [
+      ...document.body.querySelectorAll('[data-test-leader-option]'),
+    ].map((item) => item.getAttribute('data-test-leader-option') ?? '');
+
+    assert.true(names.length > 1);
+    assert.deepEqual(
+      names,
+      [...names].sort((a, b) => a.localeCompare(b, 'de')),
+    );
+  });
 });

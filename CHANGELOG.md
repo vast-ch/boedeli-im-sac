@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The leaders in the Leitung filter are listed A to Z, not busiest first.
 - An event over a month's end shows its whole span: "31–1" over "Dez–Jan"
   instead of a puzzling "31.–" over "Dez".
 - Every filter chip shows its count, not just the activities: the groups,

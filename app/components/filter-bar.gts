@@ -80,8 +80,8 @@ export default class FilterBar extends Component {
   }
 
   /**
-   * Every leader the other filters leave, the busiest first; a picked one
-   * stays even when nothing is left.
+   * Every leader the other filters leave, A to Z as the club writes them
+   * (surname first); a picked one stays even when nothing is left.
    */
   get leaders() {
     const counts = this.calendar.leaderCounts;
@@ -89,8 +89,8 @@ export default class FilterBar extends Component {
 
     return [...names]
       .map((name) => ({ key: name, label: name, count: counts.get(name) ?? 0 }))
-      .sort(
-        (a, b) => b.count - a.count || a.label.localeCompare(b.label, 'de'),
+      .sort((a, b) =>
+        a.label.localeCompare(b.label, 'de', { sensitivity: 'base' }),
       );
   }
 
