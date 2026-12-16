@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The calendar's previous and next month buttons are bold chevrons instead
+  of thin ‹ and › characters.
 - The page's background goes all the way: scrolling past the end (or the
   bounce on a phone) no longer shows grey in dark mode, or white in light.
 - On a phone, the filters no longer make you scroll sideways through twenty

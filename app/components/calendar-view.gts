@@ -114,14 +114,32 @@ export default class CalendarView extends Component {
           @onPress={{this.previous}}
           aria-label={{t "month.previous"}}
           data-test-previous
-        ><span aria-hidden="true" class="rtl:rotate-180">‹</span></Button>
+        ><svg
+            viewBox="0 0 24 24"
+            class="size-4 rtl:rotate-180"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          ><path d="m15 5-7 7 7 7" /></svg></Button>
         <Button
           @size="sm"
           @variant="outline"
           @onPress={{this.next}}
           aria-label={{t "month.next"}}
           data-test-next
-        ><span aria-hidden="true" class="rtl:rotate-180">›</span></Button>
+        ><svg
+            viewBox="0 0 24 24"
+            class="size-4 rtl:rotate-180"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          ><path d="m9 5 7 7-7 7" /></svg></Button>
       </div>
 
       <div
