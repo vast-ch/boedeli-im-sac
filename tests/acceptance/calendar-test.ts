@@ -141,6 +141,37 @@ module('Acceptance | the calendar', function (hooks) {
     assert.deepEqual(shown(), ['1222']);
   });
 
+  test('interested: checked off, green everywhere, and a filter', async function (assert) {
+    await visit('/');
+    await click('[data-test-event="1014"] [data-test-interest]');
+
+    assert
+      .dom('[data-test-event="1014"]')
+      .hasAttribute('data-test-interested', 'yes');
+    assert
+      .dom('[data-test-event="1222"]')
+      .doesNotHaveAttribute('data-test-interested');
+    assert.strictEqual(
+      window.localStorage.getItem('boedeli-im-sac:interested'),
+      '["1014"]',
+    );
+
+    await click('[data-test-quick="interested"]');
+    assert.deepEqual(shown(), ['1014']);
+    assert.strictEqual(search().get('interested'), '1');
+
+    await click('[data-test-view="calendar"]');
+    await click('[data-test-next]');
+    assert
+      .dom('[data-test-day="2027-01-10"] [data-test-pill="1014"]')
+      .hasAttribute('data-test-interested', 'yes');
+
+    await click('[data-test-day="2027-01-10"] [data-test-pill="1014"]');
+    assert
+      .dom('[data-test-detail] [data-test-interest]', document.body)
+      .hasAttribute('data-test-interest', 'on');
+  });
+
   test('by leader: picked from the list, or from an event', async function (assert) {
     await visit('/');
     await click('[data-test-leaders] input');

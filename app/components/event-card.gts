@@ -5,12 +5,14 @@ import { on } from '@ember/modifier';
 import { t } from 'ember-intl';
 import { Chip } from 'frontile';
 
+import InterestedButton from './interested-button.gts';
 import DateBlock from './date-block.gts';
 import StarButton from './star-button.gts';
 import StatusBadge from './status-badge.gts';
 import { ACTIVITY_ICON } from './labels.ts';
 import { daysBetween } from '../events/dates.ts';
 
+import type InterestedService from '../services/interested.ts';
 import type CalendarService from '../services/calendar.ts';
 import type EventsService from '../services/events.ts';
 import type { ClubEvent } from '../events/types.ts';
@@ -29,6 +31,7 @@ const gt = (a: number, b: number) => a > b;
 export default class EventCard extends Component<Signature> {
   @service declare calendar: CalendarService;
   @service declare events: EventsService;
+  @service declare interested: InterestedService;
 
   get days() {
     return daysBetween(this.args.event.start, this.args.event.end);
@@ -49,6 +52,10 @@ export default class EventCard extends Component<Signature> {
     return url.pathname + url.search;
   }
 
+  get isInterested() {
+    return this.interested.has(this.args.event.id);
+  }
+
   get isPast() {
     return this.args.event.end < this.events.today;
   }
@@ -65,14 +72,19 @@ export default class EventCard extends Component<Signature> {
   <template>
     <article
       class="group relative flex gap-3 rounded-2xl border border-stone-200 bg-white p-3 shadow-sm transition hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-md sm:gap-4 sm:p-4 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-stone-700
-        {{if this.isPast 'opacity-60'}}"
+        {{if this.isPast 'opacity-60'}}
+        {{if
+          this.isInterested
+          'border-2 border-success bg-success-subtle shadow-lg shadow-success/20 hover:border-success dark:border-success dark:bg-success-subtle dark:hover:border-success'
+        }}"
       data-test-event={{@event.id}}
+      data-test-interested={{if this.isInterested "yes"}}
     >
       <DateBlock @event={{@event}} />
 
       <div class="min-w-0 flex-1">
         <h3
-          class="pe-10 font-display text-lg leading-snug font-bold text-stone-900 dark:text-white"
+          class="pe-24 font-display text-lg leading-snug font-bold text-stone-900 dark:text-white"
         >
           <a
             href={{this.href}}
@@ -118,7 +130,8 @@ export default class EventCard extends Component<Signature> {
         </div>
       </div>
 
-      <div class="absolute end-2 top-2 z-10">
+      <div class="absolute end-2 top-2 z-10 flex items-center gap-1">
+        <InterestedButton @event={{@event}} />
         <StarButton @event={{@event}} />
       </div>
     </article>

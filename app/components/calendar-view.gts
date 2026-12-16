@@ -13,6 +13,7 @@ import {
 } from '../events/format.ts';
 import { statusOf } from '../events/status.ts';
 
+import type InterestedService from '../services/interested.ts';
 import type CalendarService from '../services/calendar.ts';
 import type EventsService from '../services/events.ts';
 import type LocaleService from '../services/locale.ts';
@@ -23,10 +24,16 @@ import type { ClubEvent } from '../events/types.ts';
  * weekends show at a glance. A multi-day tour is on each of its days. On a
  * phone the days show an icon per event; a tap opens it.
  */
+// One you're interested in: a green ring and a tick, whatever its status
+// colour
+const INTERESTED =
+  'ring-2 ring-success ring-offset-1 ring-offset-white font-bold shadow-md shadow-success/30 dark:ring-offset-stone-900';
+
 export default class CalendarView extends Component {
   @service declare calendar: CalendarService;
   @service declare events: EventsService;
   @service declare locale: LocaleService;
+  @service declare interested: InterestedService;
 
   get month() {
     return this.calendar.month;
@@ -69,6 +76,7 @@ export default class CalendarView extends Component {
               : '•',
             color: statusOf(event, today).color,
             isFull: event.full,
+            isInterested: this.interested.has(event.id),
             continues: event.start < day,
           }));
 
@@ -162,6 +170,8 @@ export default class CalendarView extends Component {
                         @onPress={{fn this.calendar.open e.event.id}}
                         title={{e.event.title}}
                         aria-label={{e.event.title}}
+                        class={{if e.isInterested INTERESTED}}
+                        data-test-interested={{if e.isInterested "yes"}}
                       >{{e.icon}}</Button>
                     {{/each}}
                   </div>
@@ -174,13 +184,16 @@ export default class CalendarView extends Component {
                         @size="xs"
                         @onPress={{fn this.calendar.open e.event.id}}
                         title={{e.event.title}}
+                        class={{if e.isInterested INTERESTED}}
                         data-test-pill={{e.event.id}}
+                        data-test-interested={{if e.isInterested "yes"}}
                       >
                         <span
                           class="min-w-0 flex-1 truncate text-start
                             {{if e.isFull 'line-through'}}
                             {{if e.continues 'opacity-70'}}"
                         >
+                          {{#if e.isInterested}}✓{{/if}}
                           {{#if e.continues}}↳{{else}}{{e.icon}}{{/if}}
                           {{e.event.title}}
                         </span>

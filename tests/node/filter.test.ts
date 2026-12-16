@@ -59,6 +59,36 @@ test('leaders: any of the picked ones, by name', () => {
   );
 });
 
+test('starred and interested: only those in their set', () => {
+  const starred = new Set(['1014']);
+  const interested = new Set(['1222']);
+
+  assert.deepEqual(
+    ids(
+      applyFilters(
+        EVENTS,
+        { ...NO_FILTERS, starred: true },
+        TODAY,
+        starred,
+        interested,
+      ),
+    ),
+    ['1014'],
+  );
+  assert.deepEqual(
+    ids(
+      applyFilters(
+        EVENTS,
+        { ...NO_FILTERS, interested: true },
+        TODAY,
+        starred,
+        interested,
+      ),
+    ),
+    ['1222'],
+  );
+});
+
 test('open: announced, not booked out', () => {
   assert.deepEqual(
     ids(applyFilters(EVENTS, { ...NO_FILTERS, open: true }, TODAY)),
@@ -120,13 +150,14 @@ test('the URL round trip', () => {
     groups: ['jo' as const],
     leaders: ['Balmer Monika', 'von Känel Stefan'],
     open: true,
+    interested: true,
   };
   const params = new URLSearchParams('lang=de');
 
   filtersToParams(filters, params);
   assert.equal(
     params.toString(),
-    'lang=de&q=ski&act=ski&grp=jo&lead=Balmer+Monika%2Cvon+K%C3%A4nel+Stefan&open=1',
+    'lang=de&q=ski&act=ski&grp=jo&lead=Balmer+Monika%2Cvon+K%C3%A4nel+Stefan&open=1&interested=1',
   );
   assert.deepEqual(
     filtersFromParams(params, { activities: ACTIVITIES, groups: GROUPS }),

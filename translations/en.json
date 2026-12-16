@@ -16,7 +16,8 @@
     "starred": "Starred ({count})",
     "count": "{count, plural, =0 {no events} one {# event} other {# events}}",
     "showPast": "show past ones too",
-    "reset": "Clear all filters"
+    "reset": "Clear all filters",
+    "interested": "Interested ({count})"
   },
   "view": {
     "label": "View",
@@ -78,6 +79,11 @@
     "add": "Star",
     "remove": "Unstar",
     "starred": "Starred"
+  },
+  "interested": {
+    "add": "Interested?",
+    "remove": "Not interested after all",
+    "interested": "Interested"
   },
   "empty": {
     "title": "Nothing going on here",

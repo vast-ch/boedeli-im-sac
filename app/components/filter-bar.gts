@@ -17,6 +17,7 @@ import { ACTIVITIES, GROUPS } from '../events/types.ts';
 
 import type CalendarService from '../services/calendar.ts';
 import type { View } from '../services/calendar.ts';
+import type InterestedService from '../services/interested.ts';
 import type StarredService from '../services/starred.ts';
 import type { Activity, Group } from '../events/types.ts';
 
@@ -42,6 +43,7 @@ const measure = modifier((element: HTMLElement) => {
 export default class FilterBar extends Component {
   @service declare calendar: CalendarService;
   @service declare starred: StarredService;
+  @service declare interested: InterestedService;
 
   get activities() {
     const counts = this.calendar.activityCounts;
@@ -96,6 +98,7 @@ export default class FilterBar extends Component {
   setOpen = (open: boolean) => this.calendar.update({ open });
   setMultiDay = (multiDay: boolean) => this.calendar.update({ multiDay });
   setStarred = (starred: boolean) => this.calendar.update({ starred });
+  setInterested = (interested: boolean) => this.calendar.update({ interested });
   setLeaders = (leaders: string[]) => this.calendar.setLeaders(leaders);
   showPast = () => this.calendar.update({ past: true });
   setView = (view: View) => this.calendar.setView(view);
@@ -213,6 +216,18 @@ export default class FilterBar extends Component {
           <span class="whitespace-nowrap">{{t
               "filters.starred"
               count=this.starred.ids.size
+            }}</span>
+        </ToggleButton>
+        <ToggleButton
+          @isSelected={{this.filters.interested}}
+          @onChange={{this.setInterested}}
+          @color="success"
+          data-test-quick="interested"
+        >
+          <span aria-hidden="true">✓</span>
+          <span class="whitespace-nowrap">{{t
+              "filters.interested"
+              count=this.interested.ids.size
             }}</span>
         </ToggleButton>
 

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Tick the events you're interested in (✓ next to the star): they show with
+  a green border and a ✓ in the list, the calendar and the event, and
+  "Interessiert" filters to just those. Kept in this browser, like the stars.
+- The star and the ✓ are the same toggle as the filter chips.
+- A deeper, readable green for "sign-up open" and "interested" (was a
+  pale lime).
 - Downloads work again: "… Anlässe aus der Liste" and "Gemerkte" in the
   subscribe dialog, and "In den Kalender" in an event, did nothing.
 - The subscribed calendars are named in German, e.g. "SAC Interlaken:

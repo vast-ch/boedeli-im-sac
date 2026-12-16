@@ -32,7 +32,9 @@ a ⋮. Bödeli im SAC puts them together in one place:
 - **In your calendar**: one event as .ics or Google Calendar, the starred ones
   or the current list as a file, or a **subscription** (all events, or one
   activity) that updates itself every day.
-- **Star** events to keep a shortlist (in this browser).
+- **Star** events to keep a shortlist, and **tick** the ones you're
+  interested in: they show with a green border in the list, the
+  calendar and the event (both only in this browser; filters for each).
 - German and English, light and dark, a phone first, installable (PWA),
   works offline with the last data it saw.
 
@@ -75,7 +77,8 @@ pnpm screenshot    # remake docs/screenshots.jpg
   activity and group guessing, filters, status, grade explanations, iCalendar.
   Shared by the scraper, the app and the Node tests.
 - `app/services/`: `events` (the data), `calendar` (filters, view and open
-  event, synced to the URL), `starred`, `locale`.
+  event, synced to the URL), `starred` and `interested` (sets of ids in
+  localStorage), `locale`.
 - `app/components/`: the header, filter bar, list, calendar view, event card and
   drawer, subscribe dialog.
 - `translations/`: `de.json` (the reference) and `en.json`.

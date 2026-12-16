@@ -14,6 +14,7 @@ import { ACTIVITIES, GROUPS } from '../events/types.ts';
 import type { Filters } from '../events/filter.ts';
 import type { Activity, Group } from '../events/types.ts';
 import type EventsService from './events.ts';
+import type InterestedService from './interested.ts';
 import type StarredService from './starred.ts';
 
 export type View = 'list' | 'calendar';
@@ -26,6 +27,7 @@ export type View = 'list' | 'calendar';
 export default class CalendarService extends Service {
   @service declare events: EventsService;
   @service declare starred: StarredService;
+  @service declare interested: InterestedService;
 
   @tracked filters: Filters = NO_FILTERS;
   @tracked view: View = 'list';
@@ -89,6 +91,7 @@ export default class CalendarService extends Service {
       this.filters,
       this.events.today,
       this.starred.ids,
+      this.interested.ids,
     );
   }
 
@@ -99,6 +102,7 @@ export default class CalendarService extends Service {
       { ...this.filters, past: true },
       this.events.today,
       this.starred.ids,
+      this.interested.ids,
     );
   }
 
@@ -122,6 +126,7 @@ export default class CalendarService extends Service {
         { ...this.filters, activities: [] },
         this.events.today,
         this.starred.ids,
+        this.interested.ids,
       ),
       (e) => e.activities,
     );
@@ -134,6 +139,7 @@ export default class CalendarService extends Service {
         { ...this.filters, groups: [] },
         this.events.today,
         this.starred.ids,
+        this.interested.ids,
       ),
       (e) => e.groups,
     );
@@ -147,6 +153,7 @@ export default class CalendarService extends Service {
         { ...this.filters, leaders: [] },
         this.events.today,
         this.starred.ids,
+        this.interested.ids,
       ),
       (e) => (e.leader ? [e.leader.name] : []),
     );
@@ -163,6 +170,7 @@ export default class CalendarService extends Service {
       f.open ||
       f.multiDay ||
       f.starred ||
+      f.interested ||
       f.past,
     );
   }

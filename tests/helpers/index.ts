@@ -30,6 +30,7 @@ function forget() {
   try {
     window.localStorage.removeItem('boedeli-im-sac:locale');
     window.localStorage.removeItem('boedeli-im-sac:starred');
+    window.localStorage.removeItem('boedeli-im-sac:interested');
   } catch {
     // No storage, nothing to forget
   }

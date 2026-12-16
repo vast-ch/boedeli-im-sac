@@ -18,6 +18,8 @@ export interface Filters {
   multiDay: boolean;
   /** Only the starred ones. */
   starred: boolean;
+  /** Only the ones you ticked as interested. */
+  interested: boolean;
   /** Also those that are over. */
   past: boolean;
 }
@@ -30,6 +32,7 @@ export const NO_FILTERS: Filters = {
   open: false,
   multiDay: false,
   starred: false,
+  interested: false,
   past: false,
 };
 
@@ -81,12 +84,14 @@ export function applyFilters(
   filters: Filters,
   today: string,
   starred: ReadonlySet<string> = new Set(),
+  interested: ReadonlySet<string> = new Set(),
 ): ClubEvent[] {
   const words = normalize(filters.q).split(' ').filter(Boolean);
 
   return events.filter((event) => {
     if (!filters.past && isPast(event, today)) return false;
     if (filters.starred && !starred.has(event.id)) return false;
+    if (filters.interested && !interested.has(event.id)) return false;
     if (filters.open && !canSignUp(event, today)) return false;
     if (filters.multiDay && !isMultiDay(event)) return false;
 
@@ -175,6 +180,7 @@ export function filtersToParams(filters: Filters, params: URLSearchParams) {
   set('open', filters.open ? '1' : undefined);
   set('multi', filters.multiDay ? '1' : undefined);
   set('star', filters.starred ? '1' : undefined);
+  set('interested', filters.interested ? '1' : undefined);
   set('past', filters.past ? '1' : undefined);
 }
 
@@ -196,6 +202,7 @@ export function filtersFromParams(
     open: params.get('open') === '1',
     multiDay: params.get('multi') === '1',
     starred: params.get('star') === '1',
+    interested: params.get('interested') === '1',
     past: params.get('past') === '1',
   };
 }

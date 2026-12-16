@@ -5,6 +5,7 @@ import { concat, fn } from '@ember/helper';
 import { t } from 'ember-intl';
 import { Button, Chip, Drawer, ExternalLink } from 'frontile';
 
+import InterestedButton from './interested-button.gts';
 import CalendarButtons from './calendar-buttons.gts';
 import GradeInfo from './grade-info.gts';
 import StarButton from './star-button.gts';
@@ -15,6 +16,7 @@ import { canSignUp } from '../events/filter.ts';
 import { formatDay, formatRange } from '../events/format.ts';
 import { AUSSCHREIBUNG_URL, SAC_PAGES } from '../events/types.ts';
 
+import type InterestedService from '../services/interested.ts';
 import type CalendarService from '../services/calendar.ts';
 import type EventsService from '../services/events.ts';
 import type LocaleService from '../services/locale.ts';
@@ -32,6 +34,7 @@ const WIDE = '(min-width: 768px)';
  */
 export default class EventDetail extends Component {
   @service declare calendar: CalendarService;
+  @service declare interested: InterestedService;
   @service declare events: EventsService;
   @service declare intl: IntlService;
   @service declare locale: LocaleService;
@@ -44,6 +47,10 @@ export default class EventDetail extends Component {
     window
       .matchMedia(WIDE)
       .addEventListener('change', (e) => (this.isWide = e.matches));
+  }
+
+  get isInterested() {
+    return this.event ? this.interested.has(this.event.id) : false;
   }
 
   /** The open one, or the last one while the drawer slides away. */
@@ -168,7 +175,10 @@ export default class EventDetail extends Component {
       {{#let this.event as |e|}}
         {{#if e}}
           <d.Header>
-            <div class="pe-8">
+            <div
+              class="pe-8
+                {{if this.isInterested 'border-s-4 border-success ps-3'}}"
+            >
               <p class="text-sm font-semibold text-primary" data-test-when>
                 {{this.when}}
                 {{#if e.startTime}}
@@ -209,6 +219,7 @@ export default class EventDetail extends Component {
 
           <d.Body>
             <div class="flex flex-col gap-6 pb-4">
+
               {{! What to do: the club's form first, then the rest }}
               <div class="flex flex-wrap gap-2" data-test-actions>
                 {{#if e.sacId}}
@@ -253,6 +264,7 @@ export default class EventDetail extends Component {
                   </Button>
                 {{/if}}
 
+                <InterestedButton @event={{e}} @withLabel={{true}} />
                 <StarButton @event={{e}} @withLabel={{true}} />
                 <CalendarButtons @event={{e}} />
                 <Button
