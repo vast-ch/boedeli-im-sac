@@ -4,7 +4,7 @@ import { LinkTo } from '@ember/routing';
 import { t } from 'ember-intl';
 import { Button } from 'frontile';
 
-import { ICON } from '../utils/icon-button.ts';
+import { ICON, VARIANT } from '../utils/icon-button.ts';
 import LanguagePicker from './language-picker.gts';
 import Logo from './logo.gts';
 import SubscribeDialog from './subscribe-dialog.gts';
@@ -44,8 +44,8 @@ export default class AppHeader extends Component {
 
         <div class="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <Button
-            @variant="outline"
             @size="sm"
+            @variant={{VARIANT}}
             @class={{ICON}}
             @onPress={{this.openSubscribe}}
             aria-label={{t "subscribe.button"}}
@@ -54,7 +54,7 @@ export default class AppHeader extends Component {
           >
             <span aria-hidden="true">📅</span>
           </Button>
-          <Button @isRenderless={{true}} @size="sm" @variant="outline" as |b|>
+          <Button @isRenderless={{true}} @size="sm" @variant={{VARIANT}} as |b|>
             <LinkTo
               @route="help"
               class="{{b.classNames}} {{ICON}}"

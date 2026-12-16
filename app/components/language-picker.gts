@@ -3,7 +3,7 @@ import { service } from '@ember/service';
 import { t } from 'ember-intl';
 import { Dropdown } from 'frontile';
 
-import { ICON } from '../utils/icon-button.ts';
+import { ICON, VARIANT } from '../utils/icon-button.ts';
 
 import type LocaleService from '../services/locale.ts';
 
@@ -25,7 +25,7 @@ export default class LanguagePicker extends Component {
     <Dropdown @placement="bottom-end" as |d|>
       <d.Trigger
         @size="sm"
-        @variant="outline"
+        @variant={{VARIANT}}
         @class={{ICON}}
         aria-label={{t "app.language"}}
         title={{t "app.language"}}
