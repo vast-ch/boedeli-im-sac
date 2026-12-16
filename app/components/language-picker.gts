@@ -1,32 +1,54 @@
 import Component from '@glimmer/component';
 import { service } from '@ember/service';
 import { t } from 'ember-intl';
-import { NativeSelect } from 'frontile';
+import { Dropdown } from 'frontile';
+
+import { ICON } from '../utils/icon-button.ts';
 
 import type LocaleService from '../services/locale.ts';
 
+/** The flag of the language in use; the menu names them all. */
 export default class LanguagePicker extends Component {
   @service declare locale: LocaleService;
 
-  get items() {
-    return this.locale.locales.map(({ code, flag, name }) => ({
-      key: code,
-      label: `${flag} ${name}`,
-    }));
+  get current() {
+    return this.locale.locales.find(({ code }) => code === this.locale.code);
   }
 
-  change = (code: string | null) => {
-    if (code) this.locale.use(code);
-  };
+  get selected() {
+    return [this.locale.code];
+  }
+
+  change = (code: string) => this.locale.use(code);
 
   <template>
-    <NativeSelect
-      @items={{this.items}}
-      @selectedKey={{this.locale.code}}
-      @onSelectionChange={{this.change}}
-      @size="sm"
-      aria-label={{t "app.language"}}
-      data-test-language
-    />
+    <Dropdown @placement="bottom-end" as |d|>
+      <d.Trigger
+        @size="sm"
+        @variant="outline"
+        @class={{ICON}}
+        aria-label={{t "app.language"}}
+        title={{t "app.language"}}
+        data-test-language
+      >
+        <span
+          aria-hidden="true"
+          class="text-base leading-none"
+        >{{this.current.flag}}</span>
+      </d.Trigger>
+      <d.Menu
+        @selectionMode="single"
+        @selectedKeys={{this.selected}}
+        @onAction={{this.change}}
+        as |Item|
+      >
+        {{#each this.locale.locales as |l|}}
+          <Item @key={{l.code}}>
+            {{l.flag}}
+            {{l.name}}
+          </Item>
+        {{/each}}
+      </d.Menu>
+    </Dropdown>
   </template>
 }

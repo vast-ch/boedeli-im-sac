@@ -284,4 +284,17 @@ module('Acceptance | the calendar', function (hooks) {
     await click('[data-test-back]');
     assert.dom('[data-test-event]').exists();
   });
+
+  test('language: the flag opens a menu of languages', async function (assert) {
+    await visit('/');
+    assert
+      .dom('[data-test-subscribe]')
+      .hasAttribute('aria-label', 'Abonnieren');
+
+    await click('[data-test-language]');
+    // The menu is a popover, rendered outside the app's root
+    await click(document.body.querySelector('[role="menu"] [data-key="en"]')!);
+    assert.dom('[data-test-subscribe]').hasAttribute('aria-label', 'Subscribe');
+    assert.strictEqual(search().get('lang'), 'en');
+  });
 });

@@ -4,6 +4,7 @@ import { LinkTo } from '@ember/routing';
 import { t } from 'ember-intl';
 import { Button } from 'frontile';
 
+import { ICON } from '../utils/icon-button.ts';
 import LanguagePicker from './language-picker.gts';
 import Logo from './logo.gts';
 import SubscribeDialog from './subscribe-dialog.gts';
@@ -19,11 +20,11 @@ export default class AppHeader extends Component {
       class="relative overflow-hidden bg-gradient-to-b from-sky-200 via-sky-100 to-stone-50 dark:from-slate-900 dark:via-slate-900 dark:to-stone-950"
     >
       <div
-        class="mx-auto flex max-w-5xl flex-col gap-3 px-4 pt-4 pb-10 sm:flex-row sm:items-center sm:gap-4 sm:px-6 sm:pt-8 sm:pb-14"
+        class="mx-auto flex max-w-5xl items-start gap-2 px-4 pt-4 pb-10 sm:items-center sm:gap-4 sm:px-6 sm:pt-8 sm:pb-14"
       >
         <LinkTo
           @route="index"
-          class="flex min-w-0 items-center gap-3 text-stone-900 no-underline sm:flex-1 dark:text-white"
+          class="flex min-w-0 items-center gap-3 text-stone-900 no-underline flex-1 dark:text-white"
           data-test-home
         >
           <Logo />
@@ -41,23 +42,26 @@ export default class AppHeader extends Component {
           </span>
         </LinkTo>
 
-        <div class="flex items-center gap-2 self-end sm:self-auto">
+        <div class="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <Button
-            @color="primary"
+            @variant="outline"
             @size="sm"
+            @class={{ICON}}
             @onPress={{this.openSubscribe}}
+            aria-label={{t "subscribe.button"}}
+            title={{t "subscribe.button"}}
             data-test-subscribe
           >
             <span aria-hidden="true">📅</span>
-            {{t "subscribe.button"}}
           </Button>
           <Button @isRenderless={{true}} @size="sm" @variant="outline" as |b|>
             <LinkTo
               @route="help"
-              class={{b.classNames}}
+              class="{{b.classNames}} {{ICON}}"
               aria-label={{t "help.link"}}
+              title={{t "help.link"}}
               data-test-help-link
-            >?<span class="hidden sm:inline">{{t "help.link"}}</span></LinkTo>
+            >?</LinkTo>
           </Button>
           <LanguagePicker />
         </div>
