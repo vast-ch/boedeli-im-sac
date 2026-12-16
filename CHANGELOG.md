@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Every filter chip shows its count, not just the activities: the groups,
+  "Anmeldung offen", "Mehrtägig", "Gemerkt" and "Interessiert", each how
+  many you'd see with it on. Chips with none stay, showing 0, instead of
+  disappearing.
 - Share your starred or interested events as a link: with ★ or ✓ on,
   "🔗 Diese 2 teilen" shares (or copies) a link to exactly those. Whoever
   opens it sees just that list, with "Alle merken", "Alle interessant" and

@@ -358,4 +358,15 @@ module('Acceptance | the calendar', function (hooks) {
     assert.strictEqual(search().get('ids'), null);
     assert.true(shown().length > 2);
   });
+
+  test('every filter chip counts what it would show', async function (assert) {
+    await visit('/');
+    await click('[data-test-event="1014"] [data-test-star]');
+
+    assert.dom('[data-test-quick="open"]').includesText('2');
+    assert.dom('[data-test-quick="multi"]').includesText('2');
+    assert.dom('[data-test-quick="starred"]').includesText('1');
+    assert.dom('[data-test-quick="interested"]').includesText('0');
+    assert.dom('[data-test-group="sektion"]').hasText(/\d/);
+  });
 });

@@ -54,28 +54,25 @@ export default class FilterBar extends Component {
     const counts = this.calendar.activityCounts;
     const on = this.calendar.filters.activities;
 
-    return ACTIVITIES.filter((a) => counts.get(a) || on.includes(a)).map(
-      (activity) => ({
-        activity,
-        icon: ACTIVITY_ICON[activity],
-        count: counts.get(activity) ?? 0,
-        isSelected: on.includes(activity),
-      }),
-    );
+    // All of them, always: a 0 says there's none with the other filters
+    return ACTIVITIES.map((activity) => ({
+      activity,
+      icon: ACTIVITY_ICON[activity],
+      count: counts.get(activity) ?? 0,
+      isSelected: on.includes(activity),
+    }));
   }
 
   get groups() {
     const counts = this.calendar.groupCounts;
     const on = this.calendar.filters.groups;
 
-    return GROUPS.filter((g) => counts.get(g) || on.includes(g)).map(
-      (group) => ({
-        group,
-        icon: GROUP_ICON[group],
-        count: counts.get(group) ?? 0,
-        isSelected: on.includes(group),
-      }),
-    );
+    return GROUPS.map((group) => ({
+      group,
+      icon: GROUP_ICON[group],
+      count: counts.get(group) ?? 0,
+      isSelected: on.includes(group),
+    }));
   }
 
   /**
@@ -227,6 +224,9 @@ export default class FilterBar extends Component {
         >
           <span aria-hidden="true">✍️</span>
           <span class="whitespace-nowrap">{{t "filters.open"}}</span>
+          <span
+            class="text-xs opacity-60"
+          >{{this.calendar.quickCounts.open}}</span>
         </ToggleButton>
         <ToggleButton
           @isSelected={{this.filters.multiDay}}
@@ -236,6 +236,9 @@ export default class FilterBar extends Component {
         >
           <span aria-hidden="true">🏕️</span>
           <span class="whitespace-nowrap">{{t "filters.multiDay"}}</span>
+          <span
+            class="text-xs opacity-60"
+          >{{this.calendar.quickCounts.multiDay}}</span>
         </ToggleButton>
         <ToggleButton
           @isSelected={{this.filters.starred}}
@@ -244,10 +247,10 @@ export default class FilterBar extends Component {
           data-test-quick="starred"
         >
           <span aria-hidden="true">★</span>
-          <span class="whitespace-nowrap">{{t
-              "filters.starred"
-              count=this.starred.ids.size
-            }}</span>
+          <span class="whitespace-nowrap">{{t "filters.starred"}}</span>
+          <span
+            class="text-xs opacity-60"
+          >{{this.calendar.quickCounts.starred}}</span>
         </ToggleButton>
         <ToggleButton
           @isSelected={{this.filters.interested}}
@@ -256,10 +259,10 @@ export default class FilterBar extends Component {
           data-test-quick="interested"
         >
           <span aria-hidden="true">✓</span>
-          <span class="whitespace-nowrap">{{t
-              "filters.interested"
-              count=this.interested.ids.size
-            }}</span>
+          <span class="whitespace-nowrap">{{t "filters.interested"}}</span>
+          <span
+            class="text-xs opacity-60"
+          >{{this.calendar.quickCounts.interested}}</span>
         </ToggleButton>
 
         <span
@@ -283,6 +286,7 @@ export default class FilterBar extends Component {
               <span class="whitespace-nowrap">{{t
                   (concat "group." g.group ".name")
                 }}</span>
+              <span class="text-xs opacity-60">{{g.count}}</span>
             </ToggleButton>
           {{/each}}
         </div>

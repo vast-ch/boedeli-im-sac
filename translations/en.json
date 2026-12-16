@@ -13,11 +13,11 @@
     "leaders": "Leader",
     "open": "Sign-up open",
     "multiDay": "Several days",
-    "starred": "Starred ({count})",
+    "starred": "Starred",
     "count": "{count, plural, =0 {no events} one {# event} other {# events}}",
     "showPast": "show past ones too",
     "reset": "Clear all filters",
-    "interested": "Interested ({count})"
+    "interested": "Interested"
   },
   "view": {
     "label": "View",

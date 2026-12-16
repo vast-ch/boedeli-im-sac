@@ -118,6 +118,25 @@ export default class CalendarService extends Service {
     return this.events.find(this.lastId);
   }
 
+  /** How many a quick filter would show switched on, the others as they are. */
+  countWith = (change: Partial<Filters>) =>
+    applyFilters(
+      this.events.all,
+      { ...this.filters, ...change },
+      this.events.today,
+      this.starred.ids,
+      this.interested.ids,
+    ).length;
+
+  get quickCounts() {
+    return {
+      open: this.countWith({ open: true }),
+      multiDay: this.countWith({ multiDay: true }),
+      starred: this.countWith({ starred: true }),
+      interested: this.countWith({ interested: true }),
+    };
+  }
+
   /** How many each activity chip would show, with the other filters on. */
   get activityCounts() {
     return countBy(
