@@ -1,7 +1,7 @@
 {
   "app": {
     "title": "Bödeli im SAC",
-    "tagline": "Alle Touren und Anlässe der SAC Sektion Interlaken: finden, merken, in den Kalender.",
+    "tagline": "Touren und Anlässe der SAC Sektion Interlaken",
     "language": "Sprache",
     "loadFailed": "Die Touren konnten nicht geladen werden. Bist du online? Lade die Seite neu, oder schau direkt auf sac-interlaken.ch."
   },

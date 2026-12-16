@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- The header's subtitle says what it shows, "Touren und Anlässe der SAC
+  Sektion Interlaken", without the list of what you can do.
+
 ## 0.3.0 (2026-12-16)
 
 - The leaders in the Leitung filter are listed A to Z, not busiest first.
