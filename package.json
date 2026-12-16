@@ -1,6 +1,6 @@
 {
   "name": "boedeli-im-sac",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Bödeli im SAC: the SAC Interlaken tours and events, findable, filterable and in your calendar.",
   "repository": "github:vast-ch/boedeli-im-sac",

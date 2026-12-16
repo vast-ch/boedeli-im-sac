@@ -1,7 +1,13 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (2026-12-16)
 
+- The header's buttons are icons only, all outline and the same size:
+  📅 subscribe, ? help, and the flag of the language, which opens a menu of
+  the languages. On a phone they sit next to the title.
+- The data is read from the club's site once a week (Monday morning)
+  instead of every day, and the subscribed calendars check once a day. The
+  help page says so, and that changes in between only show on the SAC site.
 - A help page ("? Hilfe" in the header) instead of the footer: up front and
   in red, that this is not the SAC, signs no one up and may be wrong, with a
   link to the club's calendar; then how it works, what each status colour
@@ -19,7 +25,7 @@
   subscribe dialog, and "In den Kalender" in an event, did nothing.
 - The subscribed calendars are named in German, e.g. "SAC Interlaken:
   Versammlung" instead of "meeting".
-- The footer says who made it: vast.ch.
+- The help page says who made it: vast.ch.
 - A new logo and app icon to match the name: an ibex (Steinbock, from the
   Interlaken and Unterseen arms) peeking out of a sack and looking right,
   with a white border so it shows on dark backgrounds.
