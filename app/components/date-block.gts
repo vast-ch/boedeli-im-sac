@@ -10,7 +10,10 @@ interface Signature {
   Args: { event: ClubEvent };
 }
 
-/** A tear-off calendar leaf: weekday, day, month. "15–17" for a few days. */
+/**
+ * A tear-off calendar leaf: weekday, day, month. "15–17" for a few days,
+ * "31–1" over "Dez–Jan" across a month's end.
+ */
 export default class DateBlock extends Component<Signature> {
   @service declare locale: LocaleService;
 
@@ -26,16 +29,18 @@ export default class DateBlock extends Component<Signature> {
 
     if (start === end) return String(first);
 
-    // Across a month's end the second number would mislead: just the first
-    return start.slice(0, 7) === end.slice(0, 7)
-      ? `${first}–${Number(end.slice(8))}`
-      : `${first}.–`;
+    return `${first}–${Number(end.slice(8))}`;
   }
 
+  /** Both months when it runs into the next one, so "31–1" reads right. */
   get month() {
-    return formatDay(this.locale.code, this.args.event.start, {
-      month: 'short',
-    }).replace(/\.$/, '');
+    const { start, end } = this.args.event;
+    const name = (day: string) =>
+      formatDay(this.locale.code, day, { month: 'short' }).replace(/\.$/, '');
+
+    return start.slice(0, 7) === end.slice(0, 7)
+      ? name(start)
+      : `${name(start)}–${name(end)}`;
   }
 
   get isRange() {

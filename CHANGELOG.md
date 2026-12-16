@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- An event over a month's end shows its whole span: "31–1" over "Dez–Jan"
+  instead of a puzzling "31.–" over "Dez".
 - Every filter chip shows its count, not just the activities: the groups,
   "Anmeldung offen", "Mehrtägig", "Gemerkt" and "Interessiert", each how
   many you'd see with it on. Chips with none stay, showing 0, instead of
