@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.0 (2026-12-16)
 
 - No more "auch vergangene zeigen": the list holds everything and opens at
   today, past events faded above a red "Heute" line (shown only when
