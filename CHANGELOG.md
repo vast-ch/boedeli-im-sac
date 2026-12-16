@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 (2026-12-16)
 
 - The leaders in the Leitung filter are listed A to Z, not busiest first.
 - An event over a month's end shows its whole span: "31–1" over "Dez–Jan"
