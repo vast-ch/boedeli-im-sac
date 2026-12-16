@@ -267,4 +267,21 @@ module('Acceptance | the calendar', function (hooks) {
       .hasText('Booked out');
     assert.true(currentURL().length > 0);
   });
+
+  test('help: the small print on its own page, and back', async function (assert) {
+    await visit('/');
+    assert.dom('footer').doesNotExist();
+
+    await click('[data-test-help-link]');
+    assert.strictEqual(currentURL(), '/help');
+    assert.dom('[data-test-help-section]').exists({ count: 8 });
+    assert
+      .dom('[data-test-help-section]')
+      .hasAttribute('data-test-help-section', 'disclaimer');
+    assert.dom('[data-test-vast]').hasAttribute('href', 'https://vast.ch');
+    assert.dom('[data-test-scraped-at]').exists();
+
+    await click('[data-test-back]');
+    assert.dom('[data-test-event]').exists();
+  });
 });

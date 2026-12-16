@@ -37,8 +37,12 @@ a ⋮. Bödeli im SAC puts them together in one place:
   calendar and the event (both only in this browser; filters for each).
 - German and English, light and dark, a phone first, installable (PWA),
   works offline with the last data it saw.
+- **A help page** (`/help`) with all the small print: how it works, what the
+  status colours mean, where the data comes from, privacy, the name, credits.
 
-It's unofficial: the club's announcements are what counts.
+It's unofficial and not affiliated with the SAC: nothing here signs you up,
+the data may be wrong, and the club's own calendar is what counts. The help
+page says so first, in red.
 
 ## How it works
 
@@ -79,8 +83,10 @@ pnpm screenshot    # remake docs/screenshots.jpg
 - `app/services/`: `events` (the data), `calendar` (filters, view and open
   event, synced to the URL), `starred` and `interested` (sets of ids in
   localStorage), `locale`.
+- `app/templates/`: `index` (the calendar) and `help`, inside `application`
+  (the header).
 - `app/components/`: the header, filter bar, list, calendar view, event card and
-  drawer, subscribe dialog.
+  drawer, subscribe dialog, help page.
 - `translations/`: `de.json` (the reference) and `en.json`.
 
 ## Made by

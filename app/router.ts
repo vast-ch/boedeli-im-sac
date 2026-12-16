@@ -7,6 +7,9 @@ export default class Router extends EmberRouter {
   rootURL = config.rootURL;
 }
 
-// One page: the calendar. Its state (filters, view, the open event) lives in
-// the URL's query string (app/services/calendar.ts), so a link can be shared.
-Router.map(function () {});
+// The calendar at /, its state (filters, view, the open event) in the URL's
+// query string (app/services/calendar.ts), so a link can be shared. /help:
+// what it is, how it works, where the data comes from, credits.
+Router.map(function () {
+  this.route('help');
+});

@@ -1,5 +1,6 @@
 import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
+import { LinkTo } from '@ember/routing';
 import { t } from 'ember-intl';
 import { Button } from 'frontile';
 
@@ -20,8 +21,8 @@ export default class AppHeader extends Component {
       <div
         class="mx-auto flex max-w-5xl flex-col gap-3 px-4 pt-4 pb-10 sm:flex-row sm:items-center sm:gap-4 sm:px-6 sm:pt-8 sm:pb-14"
       >
-        <a
-          href="./"
+        <LinkTo
+          @route="index"
           class="flex min-w-0 items-center gap-3 text-stone-900 no-underline sm:flex-1 dark:text-white"
           data-test-home
         >
@@ -38,7 +39,7 @@ export default class AppHeader extends Component {
               {{t "app.tagline"}}
             </span>
           </span>
-        </a>
+        </LinkTo>
 
         <div class="flex items-center gap-2 self-end sm:self-auto">
           <Button
@@ -49,6 +50,14 @@ export default class AppHeader extends Component {
           >
             <span aria-hidden="true">📅</span>
             {{t "subscribe.button"}}
+          </Button>
+          <Button @isRenderless={{true}} @size="sm" @variant="outline" as |b|>
+            <LinkTo
+              @route="help"
+              class={{b.classNames}}
+              aria-label={{t "help.link"}}
+              data-test-help-link
+            >?<span class="hidden sm:inline">{{t "help.link"}}</span></LinkTo>
           </Button>
           <LanguagePicker />
         </div>

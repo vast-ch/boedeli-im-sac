@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- A help page ("? Hilfe" in the header) instead of the footer: up front and
+  in red, that this is not the SAC, signs no one up and may be wrong, with a
+  link to the club's calendar; then how it works, what each status colour
+  means, where the data comes from and how fresh it is, privacy, the name
+  and the credits.
 - Tick the events you're interested in (✓ next to the star): they show with
   a green border and a ✓ in the list, the calendar and the event, and
   "Interessiert" filters to just those. Kept in this browser, like the stars.

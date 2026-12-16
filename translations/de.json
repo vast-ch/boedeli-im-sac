@@ -190,10 +190,89 @@
     "easy": "einfach",
     "star": "Zeichen des Clubs: was es heisst, steht in der Ausschreibung"
   },
-  "footer": {
-    "fresh": "Stand: {at}",
-    "unofficial": "Ein inoffizielles Hilfsmittel, nicht vom SAC. Verbindlich sind die Ausschreibungen auf",
-    "pdf": "Jahresprogramm als PDF",
-    "made": "Gemacht mit ❤️ und Ember.js von"
+  "help": {
+    "title": "Hilfe",
+    "link": "Hilfe",
+    "back": "Zurück zum Kalender",
+    "disclaimer": {
+      "title": "Inoffiziell: immer beim SAC nachschauen",
+      "notSac": "Bödeli im SAC ist nicht vom SAC und hat nichts mit der SAC Sektion Interlaken oder dem Schweizer Alpen-Club zu tun.",
+      "noBooking": "Nichts auf dieser Seite meldet dich an. Merken, Interessiert und Kalender bleiben bei dir; beim SAC kommt nichts an. Angemeldet bist du erst, wenn du dich beim SAC oder bei der Leitung angemeldet hast.",
+      "mayBeWrong": "Die Daten hier können jederzeit falsch, veraltet oder unvollständig sein: Daten, Anmeldeschluss, freie Plätze, alles.",
+      "check": "Verbindlich ist nur, was der Club selbst schreibt. Prüfe jeden Anlass im",
+      "checkLink": "Kalender des SAC Interlaken"
+    },
+    "what": {
+      "title": "Was ist das?",
+      "intro": "Bödeli im SAC zeigt alle Touren und Anlässe der SAC Sektion Interlaken an einem Ort: finden, filtern, merken, in den eigenen Kalender holen und mit einem Klick beim SAC anmelden.",
+      "why": "Auf der Website des Clubs sind die Termine auf sechs Seiten verteilt, jede anders aufgebaut, mit Details hinter Menüs. Hier stehen sie zusammen in einer Liste und einem Kalender, und auf dem Handy genauso gut wie am Computer."
+    },
+    "how": {
+      "title": "So geht's",
+      "filter": {
+        "title": "Filtern",
+        "text": "Oben nach Aktivität, Gruppe, Leitung oder Stichwort. Die Zahl auf jedem Filter zeigt, wie viele Anlässe es dazu gibt. Alles steht in der Adresse: ein Link teilt genau diese Auswahl."
+      },
+      "views": {
+        "title": "Liste oder Kalender",
+        "text": "Die Liste zeigt Monat für Monat, was kommt; vergangene Anlässe auf Wunsch. Der Kalender zeigt einen Monat, mit freien Wochenenden und Überschneidungen auf einen Blick."
+      },
+      "mine": {
+        "title": "☆ Merken und ✓ Interessiert",
+        "text": "Mit dem Stern merkst du dir Anlässe, mit dem Haken markierst du, was dich interessiert: diese sind überall grün umrandet. Beides bleibt in diesem Browser, und oben gibt es für beides einen Filter."
+      },
+      "signUp": {
+        "title": "Anmelden",
+        "text": "«Beim SAC anmelden» öffnet die Ausschreibung des Clubs mit dem Anmeldeformular. Die Anmeldung selbst läuft beim SAC: sein Formular ist gegen Spam geschützt und lässt sich nur auf seiner Website ausfüllen. Wo die Anmeldung bei der Leitung ist, stehen Mail und Telefon im Anlass."
+      },
+      "calendar": {
+        "title": "In den eigenen Kalender",
+        "text": "Ein Anlass: «In den Kalender» als Datei, oder direkt in Google Kalender. Unter «Abonnieren» alle Anlässe oder eine Aktivität als Abo, das dein Kalender jeden Tag selbst aktualisiert, oder eine Kopie der gemerkten oder gerade gezeigten Anlässe."
+      },
+      "install": {
+        "title": "Als App",
+        "text": "Im Browser «Zum Home-Bildschirm» oder «Installieren» wählen. Die App zeigt auch ohne Netz die zuletzt geladenen Anlässe."
+      }
+    },
+    "status": {
+      "title": "Was die Farben heissen",
+      "intro": "Jeder Anlass zeigt, ob und wie du noch mitkommen kannst:",
+      "online": "Ausgeschrieben, mit Online-Anmeldung beim SAC.",
+      "contact": "Ausgeschrieben, anmelden bei der Leitung (Mail oder Telefon im Anlass).",
+      "deadlineSoon": "Der Anmeldeschluss ist in den nächsten 14 Tagen.",
+      "deadlinePassed": "Der Anmeldeschluss ist vorbei.",
+      "waitlist": "Ausgebucht, aber es gibt eine Warteliste.",
+      "full": "Ausgebucht.",
+      "notYet": "Im Jahresprogramm, aber noch nicht ausgeschrieben.",
+      "noSignUp": "Keine Anmeldung nötig: einfach hingehen.",
+      "past": "Schon vorbei."
+    },
+    "data": {
+      "title": "Woher die Daten kommen",
+      "daily": "Jeden Morgen liest ein Programm diese sechs Seiten des Clubs und legt sie zusammen:",
+      "fresh": "Zuletzt gelesen: {at}.",
+      "activities": "Die Aktivität (Skitour, Wandern ...) kommt von den Symbolen des Clubs und, wo die fehlen, aus Kategorie und Titel. Das kann danebenliegen; im Zweifel gilt die Ausschreibung.",
+      "grades": "Die Kategorien (zum Beispiel S/WS, T3 oder WT2) sind nach den Skalen des SAC erklärt."
+    },
+    "privacy": {
+      "title": "Datenschutz",
+      "text": "Kein Konto, keine Cookies, keine Statistik. Was du merkst oder als interessant markierst, bleibt in deinem Browser und geht nirgends hin.",
+      "leaders": "Namen, Mails und Telefonnummern der Leitungen stehen hier so, wie der Club sie veröffentlicht."
+    },
+    "name": {
+      "title": "Der Name",
+      "boedeli": "Das Bödeli ist die Ebene zwischen Thuner- und Brienzersee, auf der Interlaken liegt.",
+      "sack": "Die Katze im Sack kaufen heisst, nicht zu wissen, was drin ist. Hier weisst du genau, was im SAC steckt.",
+      "ibex": "Statt einer Katze schaut ein Steinbock heraus, wie im Wappen von Interlaken und Unterseen."
+    },
+    "credits": {
+      "title": "Wer das gemacht hat",
+      "made": "Gemacht mit ❤️ von",
+      "tools": "Gebaut mit Ember.js, Tailwind CSS und Frontile.",
+      "code": "Der Code ist offen, auf",
+      "issues": "Fehler gefunden oder eine Idee?",
+      "issuesLink": "Hier melden",
+      "data": "Die Touren, Texte und Kontakte gehören der SAC Sektion Interlaken."
+    }
   }
 }

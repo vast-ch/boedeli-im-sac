@@ -190,10 +190,89 @@
     "easy": "easy",
     "star": "The club's mark: the announcement says what it means"
   },
-  "footer": {
-    "fresh": "As of {at}",
-    "unofficial": "An unofficial helper, not made by the SAC. What counts are the announcements on",
-    "pdf": "Annual programme as PDF",
-    "made": "Made with ❤️ and Ember.js by"
+  "help": {
+    "title": "Help",
+    "link": "Help",
+    "back": "Back to the calendar",
+    "disclaimer": {
+      "title": "Unofficial: always check with the SAC",
+      "notSac": "Bödeli im SAC is not made by the SAC and is not affiliated with SAC Sektion Interlaken or the Swiss Alpine Club.",
+      "noBooking": "Nothing on this page signs you up. Starring, Interested and calendars stay with you; nothing reaches the SAC. You're only signed up once you've signed up with the SAC or the leader.",
+      "mayBeWrong": "The data here may be wrong, out of date or incomplete at any time: dates, deadlines, free places, everything.",
+      "check": "Only what the club itself publishes counts. Check every event in the",
+      "checkLink": "SAC Interlaken calendar"
+    },
+    "what": {
+      "title": "What is this?",
+      "intro": "Bödeli im SAC shows every tour and event of SAC Sektion Interlaken in one place: find them, filter them, star them, put them in your own calendar and sign up with the SAC in one click.",
+      "why": "On the club's website the dates are spread over six pages, each laid out differently, with the details behind menus. Here they're together in one list and one calendar, as easy on a phone as on a computer."
+    },
+    "how": {
+      "title": "How it works",
+      "filter": {
+        "title": "Filter",
+        "text": "At the top, by activity, group, leader or keyword. The number on each filter shows how many events it has. It's all in the address: a link shares exactly this selection."
+      },
+      "views": {
+        "title": "List or calendar",
+        "text": "The list shows what's coming, month by month; past events on request. The calendar shows one month, with free weekends and clashes at a glance."
+      },
+      "mine": {
+        "title": "☆ Star and ✓ Interested",
+        "text": "Star events to remember them, tick the ones you're interested in: those have a green border everywhere. Both stay in this browser, and each has a filter at the top."
+      },
+      "signUp": {
+        "title": "Signing up",
+        "text": "\"Sign up with the SAC\" opens the club's announcement with its sign-up form. Signing up itself happens with the SAC: its form is protected against spam and can only be filled in on its website. Where you sign up with the leader, their email and phone are in the event."
+      },
+      "calendar": {
+        "title": "In your own calendar",
+        "text": "One event: \"Add to calendar\" as a file, or straight into Google Calendar. Under \"Subscribe\", all events or one activity as a subscription your calendar updates by itself every day, or a copy of the starred or currently shown events."
+      },
+      "install": {
+        "title": "As an app",
+        "text": "In your browser choose \"Add to Home Screen\" or \"Install\". The app also shows the last events it loaded when you're offline."
+      }
+    },
+    "status": {
+      "title": "What the colours mean",
+      "intro": "Every event shows whether and how you can still join:",
+      "online": "Announced, with online sign-up at the SAC.",
+      "contact": "Announced, sign up with the leader (email or phone in the event).",
+      "deadlineSoon": "The sign-up deadline is in the next 14 days.",
+      "deadlinePassed": "The sign-up deadline has passed.",
+      "waitlist": "Booked out, but there's a waiting list.",
+      "full": "Booked out.",
+      "notYet": "In the annual programme, but not announced yet.",
+      "noSignUp": "No sign-up needed: just come along.",
+      "past": "Already over."
+    },
+    "data": {
+      "title": "Where the data comes from",
+      "daily": "Every morning a program reads these six pages of the club and puts them together:",
+      "fresh": "Last read: {at}.",
+      "activities": "The activity (ski tour, hiking ...) comes from the club's icons and, where those are missing, from the grade and the title. That can be wrong; when in doubt, the announcement counts.",
+      "grades": "The grades (for example S/WS, T3 or WT2) are explained with the SAC's scales."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "text": "No account, no cookies, no analytics. What you star or mark as interesting stays in your browser and goes nowhere.",
+      "leaders": "The leaders' names, emails and phone numbers are shown here as the club publishes them."
+    },
+    "name": {
+      "title": "The name",
+      "boedeli": "The Bödeli is the plain between Lake Thun and Lake Brienz where Interlaken lies.",
+      "sack": "\"Die Katze im Sack kaufen\" (buying the cat in the sack) is German for a pig in a poke: not knowing what's inside. Here you know exactly what's in the SAC.",
+      "ibex": "Instead of a cat, an ibex peeks out, as in the coats of arms of Interlaken and Unterseen."
+    },
+    "credits": {
+      "title": "Who made it",
+      "made": "Made with ❤️ by",
+      "tools": "Built with Ember.js, Tailwind CSS and Frontile.",
+      "code": "The code is open, on",
+      "issues": "Found a bug or have an idea?",
+      "issuesLink": "Tell us here",
+      "data": "The tours, texts and contacts belong to SAC Sektion Interlaken."
+    }
   }
 }
